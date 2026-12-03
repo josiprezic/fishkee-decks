@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "id": "south-america-countries",
+  "version": 1,
+  "name": "South America Countries",
+  "description": "Learn South American countries by recognizing their flags",
+  "presentationEmoji": "🌎",
+  "presentationColorHex": "#00C853",
+  "cards": [
+    {"id": "argentina", "frontText": "🇦🇷", "backText": "Argentina"},
+    {"id": "bolivia", "frontText": "🇧🇴", "backText": "Bolivia"},
+    {"id": "brazil", "frontText": "🇧🇷", "backText": "Brazil"},
+    {"id": "chile", "frontText": "🇨🇱", "backText": "Chile"},
+    {"id": "colombia", "frontText": "🇨🇴", "backText": "Colombia"},
+    {"id": "ecuador", "frontText": "🇪🇨", "backText": "Ecuador"},
+    {"id": "guyana", "frontText": "🇬🇾", "backText": "Guyana"},
+    {"id": "paraguay", "frontText": "🇵🇾", "backText": "Paraguay"},
+    {"id": "peru", "frontText": "🇵🇪", "backText": "Peru"},
+    {"id": "suriname", "frontText": "🇸🇷", "backText": "Suriname"},
+    {"id": "uruguay", "frontText": "🇺🇾", "backText": "Uruguay"},
+    {"id": "venezuela", "frontText": "🇻🇪", "backText": "Venezuela"}
+  ]
+}
