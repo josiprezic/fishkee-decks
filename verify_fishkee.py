@@ -85,7 +85,9 @@ class Report:
         by_where = {}
         for level, where, msg in self.items:
             by_where.setdefault(where, []).append((level, msg))
-        for where in sorted(by_where):
+        def natural(key):  # "card 9" before "card 10"
+            return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", key)]
+        for where in sorted(by_where, key=natural):
             print(f"\n{where}")
             for level, msg in sorted(by_where[where], key=lambda x: x[0] != "ERROR"):
                 print(f"  {level:<5} {msg}")
