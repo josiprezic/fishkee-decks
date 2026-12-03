@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "id": "south-american-capitals",
+  "version": 1,
+  "name": "South American Capitals",
+  "description": "The 12 countries of South America and their capitals",
+  "presentationEmoji": "🌎",
+  "presentationColorHex": "#00C853",
+  "cards": [
+    {"id": "argentina", "frontText": "Argentina 🇦🇷", "backText": "Buenos Aires"},
+    {"id": "bolivia", "frontText": "Bolivia 🇧🇴", "backText": "Sucre (constitutional) and La Paz (seat of government)"},
+    {"id": "brazil", "frontText": "Brazil 🇧🇷", "backText": "Brasília"},
+    {"id": "chile", "frontText": "Chile 🇨🇱", "backText": "Santiago"},
+    {"id": "colombia", "frontText": "Colombia 🇨🇴", "backText": "Bogotá"},
+    {"id": "ecuador", "frontText": "Ecuador 🇪🇨", "backText": "Quito"},
+    {"id": "guyana", "frontText": "Guyana 🇬🇾", "backText": "Georgetown"},
+    {"id": "paraguay", "frontText": "Paraguay 🇵🇾", "backText": "Asunción"},
+    {"id": "peru", "frontText": "Peru 🇵🇪", "backText": "Lima"},
+    {"id": "suriname", "frontText": "Suriname 🇸🇷", "backText": "Paramaribo"},
+    {"id": "uruguay", "frontText": "Uruguay 🇺🇾", "backText": "Montevideo"},
+    {"id": "venezuela", "frontText": "Venezuela 🇻🇪", "backText": "Caracas"}
+  ]
+}

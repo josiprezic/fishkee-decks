@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "oceania-capitals",
+  "version": 1,
+  "name": "Oceania Capitals",
+  "description": "The 14 countries of Oceania and their capitals",
+  "presentationEmoji": "🏝️",
+  "presentationColorHex": "#64D2FF",
+  "cards": [
+    {"id": "australia", "frontText": "Australia 🇦🇺", "backText": "Canberra"},
+    {"id": "fiji", "frontText": "Fiji 🇫🇯", "backText": "Suva"},
+    {"id": "kiribati", "frontText": "Kiribati 🇰🇮", "backText": "South Tarawa"},
+    {"id": "marshall-islands", "frontText": "Marshall Islands 🇲🇭", "backText": "Majuro"},
+    {"id": "micronesia", "frontText": "Micronesia 🇫🇲", "backText": "Palikir"},
+    {"id": "nauru", "frontText": "Nauru 🇳🇷", "backText": "No official capital; government offices are in Yaren"},
+    {"id": "new-zealand", "frontText": "New Zealand 🇳🇿", "backText": "Wellington"},
+    {"id": "palau", "frontText": "Palau 🇵🇼", "backText": "Ngerulmud"},
+    {"id": "papua-new-guinea", "frontText": "Papua New Guinea 🇵🇬", "backText": "Port Moresby"},
+    {"id": "samoa", "frontText": "Samoa 🇼🇸", "backText": "Apia"},
+    {"id": "solomon-islands", "frontText": "Solomon Islands 🇸🇧", "backText": "Honiara"},
+    {"id": "tonga", "frontText": "Tonga 🇹🇴", "backText": "Nukuʻalofa"},
+    {"id": "tuvalu", "frontText": "Tuvalu 🇹🇻", "backText": "Funafuti"},
+    {"id": "vanuatu", "frontText": "Vanuatu 🇻🇺", "backText": "Port Vila"}
+  ]
+}
