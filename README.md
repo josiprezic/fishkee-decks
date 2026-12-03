@@ -7,10 +7,12 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 
 | Collection | Decks |
 |---|---|
-| Chemistry | Common Ions & Charges, Periodic Table, Periodic Table Atomic Numbers |
-| Computer Science | Computer Science History, Programming Definitions |
-| Geography | European Capitals, European Countries, South America Countries |
-| Languages | German, Italian, Japanese, Polish and Spanish Basics |
+| Languages | Dutch Basics, French Basics, German Basics, German Numbers & Time, Italian Basics, Italian Food & Drink, Japanese Basics, Polish Basics, Portuguese Basics, Spanish Basics, Spanish Travel Phrases |
+| Geography | African Capitals, Asian Capitals, European Capitals, European Countries, North & Central American Capitals, Oceania Capitals, South America Countries, South American Capitals, US States & Capitals |
+| Chemistry | Common Ions & Charges, Periodic Table Atomic Numbers, Periodic Table |
+| Physics | Physical Constants, SI Units |
+| Math | Math Formulas, Multiplication Table, Roman Numerals, Squares & Square Roots |
+| Computer Science | Big-O Complexity, Computer Science History, Git Commands, HTTP Status Codes, macOS Keyboard Shortcuts, Programming Definitions |
 
 ## Contributing
 
