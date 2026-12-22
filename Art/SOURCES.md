@@ -1,6 +1,6 @@
 # Image sources: Famous Paintings
 
-All images are from Wikimedia Commons, resized and placed on a square background.
+All images are from Wikimedia Commons, resized.
 
 | Card | File | Licence |
 |---|---|---|

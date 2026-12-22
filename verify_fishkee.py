@@ -406,14 +406,14 @@ def check_media_file(report, where, field, media_dir, file_name, digest, ext, ki
         size = image_size(data, sniffed)
         if size:
             w, h = size
-            if w != h:
-                report.warn(where, f"media/{file_name} is {w}×{h}; card images are shown as squares, so it will be "
-                                   "center-cropped. Use a square image (1200×1200 recommended).")
-            elif w > IMAGE_STANDARD_PX:
-                report.warn(where, f"media/{file_name} is {w}×{h}; 1200×1200 is enough and keeps downloads small.")
-            elif w < 600:
-                report.warn(where, f"media/{file_name} is only {w}×{h}; it may look blurry on cards (1200×1200 "
-                                   "recommended).")
+            if max(w, h) > 3 * min(w, h):
+                report.warn(where, f"media/{file_name} is {w}×{h}; such a long, narrow image will look tiny on a card.")
+            if max(w, h) > IMAGE_STANDARD_PX:
+                report.warn(where, f"media/{file_name} is {w}×{h}; 1200 pixels on the longer side is enough and keeps "
+                                   "downloads small.")
+            elif max(w, h) < 600:
+                report.warn(where, f"media/{file_name} is only {w}×{h}; it may look blurry on cards (1200 pixels on the "
+                                   "longer side recommended).")
     else:
         if sniffed not in ("mp4audio", "mpegaudio"):
             report.warn(where, f"media/{file_name} doesn't look like an M4A, AAC or MP3 sound.")

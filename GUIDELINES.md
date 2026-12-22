@@ -119,8 +119,8 @@ Every side of every card needs **text, an image, or a sound** (or a mix).
 | | |
 |---|---|
 | **Formats** | JPEG (`.jpg`, `.jpeg`), PNG (`.png`), HEIC (`.heic`) |
-| **Shape** | Square. Every card image is shown as a square; other shapes are cropped from the center. |
-| **Recommended size** | 1200 × 1200 pixels (images made in the app are exactly this). At least 600 × 600. |
+| **Shape** | Any. The whole image is shown as large as it fits, and its edge colors fill the rest of the card. Tall images (about 7:10) fill the card best. Don't add borders. |
+| **Recommended size** | 1200 pixels on the longer side (images made in the app are exactly this). At least 600. |
 | **File size** | Up to 2 MB each. A 1200 × 1200 JPEG at good quality is usually 150–300 KB. |
 | **Transparency** | PNG transparency is fine; the card background shows through. |
 | **Description** | Add `frontImageAlt` / `backImageAlt` so the image is accessible. Don't put the answer in the front image's description. |
@@ -212,7 +212,7 @@ How learners' progress is affected:
 | Edit a card's text, image or sound (same `id`) | Kept |
 | Add cards | Kept; the new cards are new material |
 | Reorder cards | Kept |
-| Remove a card | Lessons in which the learner studied that card are reset |
+| Remove a card | Progress on that card is lost; all other cards keep theirs |
 | Change a card's `id` | Same as removing the card and adding a new one |
 
 Changing the deck `id` makes it a different deck: people who added it won't get updates, and it will appear as a
@@ -267,7 +267,7 @@ Not checked: sound length, and whether your content follows the guidelines below
 - [ ] Decks are in collection folders; media is in the collection's `media/` folder.
 - [ ] Every deck has `formatVersion`, a permanent `id`, a `version`, a unique `name`, and a `description`.
 - [ ] Every card has a permanent `id`, and each side has text, an image or a sound.
-- [ ] Images are square JPEG/PNG/HEIC (1200 × 1200 recommended), sounds are M4A/AAC/MP3 up to 30 seconds, each file ≤ 2 MB.
+- [ ] Images are JPEG/PNG/HEIC (1200 pixels on the longer side recommended), sounds are M4A/AAC/MP3 up to 30 seconds, each file ≤ 2 MB.
 - [ ] Media files are named by their SHA-256 checksum and referenced with exactly that name.
 - [ ] Images have descriptions.
 - [ ] No Git LFS; no old copies of decks.
