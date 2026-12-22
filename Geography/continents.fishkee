@@ -1,0 +1,18 @@
+{
+  "formatVersion": 2,
+  "id": "continents",
+  "version": 1,
+  "name": "Continents",
+  "description": "Recognize the seven continents on a map",
+  "presentationEmoji": "🗺️",
+  "presentationColorHex": "#FF9F0A",
+  "cards": [
+    {"id": "africa", "frontText": "", "backText": "Africa", "frontImage": "media/f693c5f7bf6124289bfd3a5358bc3cd649ace5153da55781f0d1beaaadd9cd47.jpg", "frontImageAlt": "Map with one continent highlighted in orange"},
+    {"id": "antarctica", "frontText": "", "backText": "Antarctica", "frontImage": "media/96b18c8dc32f0b7fb271bfa329b43dc1f4e6755bbf07e159311c3dc9897c26fb.jpg", "frontImageAlt": "Map with one continent highlighted in orange"},
+    {"id": "asia", "frontText": "", "backText": "Asia", "frontImage": "media/176c941c23fd6f98559b312d13fba7a5e7efb687af222df1dac0fde5d1278ce5.jpg", "frontImageAlt": "Map with one continent highlighted in orange"},
+    {"id": "europe", "frontText": "", "backText": "Europe", "frontImage": "media/b3f92be4e82114984ef86979a82fecb1ab313e9243f1d9b05d564150e0c1b6bb.jpg", "frontImageAlt": "Map with one continent highlighted in orange"},
+    {"id": "north-america", "frontText": "", "backText": "North America", "frontImage": "media/83bb6ee825aaf69c099ee1da2dfc1246d0799f3177d8e4bc92a3dc247febd5aa.jpg", "frontImageAlt": "Map with one continent highlighted in orange"},
+    {"id": "oceania", "frontText": "", "backText": "Oceania", "frontImage": "media/c8d5dc9de92cbb9058bab112ffc85142b7146324d10d05b4e3c5807569a0b214.jpg", "frontImageAlt": "Map with one continent highlighted in orange"},
+    {"id": "south-america", "frontText": "", "backText": "South America", "frontImage": "media/6a03098f37cee332d1e6407a086b51ce936169389e25ddec07efeee00487199a.jpg", "frontImageAlt": "Map with one continent highlighted in orange"}
+  ]
+}
