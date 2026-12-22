@@ -119,8 +119,8 @@ Every side of every card needs **text, an image, or a sound** (or a mix).
 | | |
 |---|---|
 | **Formats** | JPEG (`.jpg`, `.jpeg`), PNG (`.png`), HEIC (`.heic`) |
-| **Shape** | Any. The whole image is shown as large as it fits, and its edge colors fill the rest of the card. Tall images (about 7:10) fill the card best. Don't add borders. |
-| **Recommended size** | 1200 pixels on the longer side (images made in the app are exactly this). At least 600. |
+| **Shape** | Best is 7:10, the card's shape: it covers the whole card. Images close to it are trimmed slightly to fit; square and wide ones are shown whole on a matching color. If the side also has text, the middle square of the image is shown above it, so keep the subject in the middle. Don't add borders. |
+| **Recommended size** | 840 × 1200 pixels, or 1200 on the longer side for other shapes. At least 600. |
 | **File size** | Up to 2 MB each. A 1200 × 1200 JPEG at good quality is usually 150–300 KB. |
 | **Transparency** | PNG transparency is fine; the card background shows through. |
 | **Description** | Add `frontImageAlt` / `backImageAlt` so the image is accessible. Don't put the answer in the front image's description. |

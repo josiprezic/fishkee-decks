@@ -1,6 +1,6 @@
 # Image sources: Planets & Moons
 
-All images are from Wikimedia Commons, resized and placed on a black square.
+All images are from Wikimedia Commons, resized and placed on a black background.
 
 | Card | File | Licence |
 |---|---|---|
