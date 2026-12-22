@@ -1,0 +1,172 @@
+{
+  "formatVersion": 2,
+  "id": "human-muscles",
+  "version": 1,
+  "name": "Muscles",
+  "description": "Name the highlighted muscle",
+  "presentationEmoji": "💪",
+  "presentationColorHex": "#FF6B35",
+  "cards": [
+    {
+      "id": "forehead-muscle",
+      "frontText": "",
+      "backText": "Forehead muscle (Frontalis)",
+      "frontImage": "media/cbc77c8a5a710aa694246def397bf0733a0ce1cd1f5a6e93d4b618e300a17b3a.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "temple-muscle",
+      "frontText": "",
+      "backText": "Temple muscle (Temporalis)",
+      "frontImage": "media/f5418b6da4af56c58463556a242bded9be29b64792a0ebec03b64c05c78a3626.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "eye-muscle",
+      "frontText": "",
+      "backText": "Ring muscle around the eye (Orbicularis oculi)",
+      "frontImage": "media/c72a49ac42ee4f72a182241382c8930b7e0e2fb8c25a541e8d4cf9e2521ad0d1.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "mouth-muscle",
+      "frontText": "",
+      "backText": "Ring muscle around the mouth (Orbicularis oris)",
+      "frontImage": "media/b830f5444c8a2f3ff19a290e353826314de464c10dc96b25606bde86c2df3a86.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "neck-muscle",
+      "frontText": "",
+      "backText": "Side neck muscle (Sternocleidomastoid)",
+      "frontImage": "media/09185e111e1d7c7c4cb02e82afcd2b02bcb1c25213adc11974ab3d622524e419.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "trapezius",
+      "frontText": "",
+      "backText": "Upper back and neck muscle (Trapezius)",
+      "frontImage": "media/a2eb24ed6be6eaab73bd09bb122b70e10674fe614cec7c2406e99a02f90166e3.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "shoulder-muscle",
+      "frontText": "",
+      "backText": "Shoulder muscle (Deltoid)",
+      "frontImage": "media/e5e8ff2a59ef3a6f8105af01e77524ca0b4d677f3fb622310819bc514b6c3c2e.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "chest-muscle",
+      "frontText": "",
+      "backText": "Chest muscle (Pectoralis major)",
+      "frontImage": "media/e92f2552da7a5efc516fa94f8a7af19d85bbaa9290070c4407fd2207ba46edb0.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "biceps",
+      "frontText": "",
+      "backText": "Biceps (Biceps brachii)",
+      "frontImage": "media/70445a6b380391ed10dc4e11bb1b58a736b8312fcd749343d0f24cfb03460c5a.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "brachioradialis",
+      "frontText": "",
+      "backText": "Thumb-side forearm muscle (Brachioradialis)",
+      "frontImage": "media/e1ef3a595f511e52fc5b5049aec0643012aa87176195184c7268a7c8da47dc55.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "pronator-teres",
+      "frontText": "",
+      "backText": "Muscle that turns the palm down (Pronator teres)",
+      "frontImage": "media/848f48c49c9fbb05e301886e1c40616e236a66d67893e7709c1abe0ff41a1fae.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "wrist-flexor",
+      "frontText": "",
+      "backText": "Muscle that bends the wrist (Flexor carpi radialis)",
+      "frontImage": "media/5f6006e87b95bf09fb0296471175b8f93c1a09846145b00f4ae422e332db970c.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "abs",
+      "frontText": "",
+      "backText": "Abs (Rectus abdominis)",
+      "frontImage": "media/cd8c411708addd81be9af3f17ce10243bc97f97d483772a8a7e2dedb305ddc0c.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "side-belly-muscle",
+      "frontText": "",
+      "backText": "Side belly muscle (External oblique)",
+      "frontImage": "media/c55b095223d90d2b308aeea2c8f13df358baa9125b999a05cf223577e65d3cce.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "outer-hip-muscle",
+      "frontText": "",
+      "backText": "Outer hip muscle (Tensor fasciae latae)",
+      "frontImage": "media/6d9effe0b0684326f200a375d9514159d37c299500c43e506b690c97ad7c3f25.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "sartorius",
+      "frontText": "",
+      "backText": "Long thigh strap muscle (Sartorius)",
+      "frontImage": "media/b5005b06e591941bab03f14174b01611799b91e690c482b27341d0a9147cc9fc.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "quadriceps",
+      "frontText": "",
+      "backText": "Front thigh muscles (Quadriceps femoris)",
+      "frontImage": "media/607bdcf99f84ed81fef08c720ad865b7e0d208c0a50cb71bd10e7c74f6a3d548.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "outer-thigh-muscle",
+      "frontText": "",
+      "backText": "Outer thigh muscle (Vastus lateralis)",
+      "frontImage": "media/7a565daeafb48cad942da6a1821422f1b36192e0251b76f9c5cdf0d2ac0403d2.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "teardrop-muscle",
+      "frontText": "",
+      "backText": "Teardrop muscle above the knee (Vastus medialis)",
+      "frontImage": "media/f92ab1b8c5018118e62d234604725fe671e28eda47fc37de78c249dea7b1b879.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "inner-thigh-muscles",
+      "frontText": "",
+      "backText": "Inner thigh muscles (Adductors)",
+      "frontImage": "media/de34f3194500a89a5041d91cf4e75a61deb44f802753d12028765b4f6abf6d12.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "shin-muscle",
+      "frontText": "",
+      "backText": "Shin muscle (Tibialis anterior)",
+      "frontImage": "media/03ff93a347a7ff3eb5e9d27f30264ec11b8bf4d8f008b25f1b3a64ab605f3d03.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "outer-lower-leg-muscle",
+      "frontText": "",
+      "backText": "Outer lower leg muscle (Fibularis longus)",
+      "frontImage": "media/6d327320bc15ae16d94fe71c957c850944dbf71558f4cd9638fc79e9d7eddb6d.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    },
+    {
+      "id": "calf-muscle",
+      "frontText": "",
+      "backText": "Calf muscle (Gastrocnemius)",
+      "frontImage": "media/207019bc13c0aab8c6f8252e58b31cbaf91aa3a780725a14b28a236eee0312a5.jpg",
+      "frontImageAlt": "Body with one muscle highlighted"
+    }
+  ]
+}

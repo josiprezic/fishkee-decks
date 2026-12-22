@@ -1,0 +1,256 @@
+{
+  "formatVersion": 2,
+  "id": "human-bones",
+  "version": 1,
+  "name": "Bones",
+  "description": "Name the highlighted bone",
+  "presentationEmoji": "🦴",
+  "presentationColorHex": "#FF9F0A",
+  "cards": [
+    {
+      "id": "skull",
+      "frontText": "",
+      "backText": "Skull",
+      "frontImage": "media/a76ba346970fab851d45d5927f590db24490f4618f181879d54de7aeafdc789a.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "collarbone",
+      "frontText": "",
+      "backText": "Collarbone (Clavicle)",
+      "frontImage": "media/29da28541088528b9fcd0e1a3955814a5f293ab35d763d24a666123ef33eb8d4.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "shoulder-blade",
+      "frontText": "",
+      "backText": "Shoulder blade (Scapula)",
+      "frontImage": "media/5d4053e9ed9328d19ad6608c01958a9b5f2e9127933fc0d2c6557b87490db76b.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "breastbone",
+      "frontText": "",
+      "backText": "Breastbone (Sternum)",
+      "frontImage": "media/7a4aa47fbcd160f4bbda8b683ffe176bf1dbdba66d931f792cd08d90d2fc2564.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "ribs",
+      "frontText": "",
+      "backText": "Ribs (Costae)",
+      "frontImage": "media/7a3139bd8a044bb2933f9f82c565bfd7a497568729ad62679545cebc06bdc5db.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "upper-arm-bone",
+      "frontText": "",
+      "backText": "Upper arm bone (Humerus)",
+      "frontImage": "media/27bab2a88a095010f3dd597f8b4b5fc13316f70e5b2c4f10f0b334ac0e0e098e.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "radius",
+      "frontText": "",
+      "backText": "Forearm bone, thumb side (Radius)",
+      "frontImage": "media/b24baee1979da3df724900ca5ab9816d6a2171db82c7901d6cd1d8637ef30ba3.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "ulna",
+      "frontText": "",
+      "backText": "Forearm bone, little finger side (Ulna)",
+      "frontImage": "media/67b267dcf50d14db1f00fbd29454a4ba518bf3479b0ce706888c401bab04d15f.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "neck-vertebrae",
+      "frontText": "",
+      "backText": "Neck vertebrae (Cervical spine)",
+      "frontImage": "media/a6e1fb6ebe539469e53fcd84812e57d2a960a89d763b768f2fd69b356caea7b8.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "chest-vertebrae",
+      "frontText": "",
+      "backText": "Chest vertebrae (Thoracic spine)",
+      "frontImage": "media/6dc35382c4ebaf8886ddc79e0d05ed5351bc8e00db0fe05392f716a784d45ed4.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "lower-back-vertebrae",
+      "frontText": "",
+      "backText": "Lower back vertebrae (Lumbar spine)",
+      "frontImage": "media/30583a58f281a04988838585fc3ea122315248db603cce742d2ce0c4cd9019db.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "sacrum",
+      "frontText": "",
+      "backText": "Sacrum",
+      "frontImage": "media/3a47a33751a62e55149a79648a5c14624a82e7c7b7e18e73a07b44ba5077510b.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "tailbone",
+      "frontText": "",
+      "backText": "Tailbone (Coccyx)",
+      "frontImage": "media/4f5c5673834d1e6ced1e9c87be019e4589f1b12485696d9e8bd9d999a0d64ac2.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "hip-bone",
+      "frontText": "",
+      "backText": "Hip bone (Pelvic girdle)",
+      "frontImage": "media/c431097f77fb4d53aa4408c6f601eb56317044133ce72932c8d6ebedcc851a4c.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "thigh-bone",
+      "frontText": "",
+      "backText": "Thigh bone (Femur)",
+      "frontImage": "media/60850ef94da896c931ed6d0bb315bd2e19309862636419e7b4855b6af5489238.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "kneecap",
+      "frontText": "",
+      "backText": "Kneecap (Patella)",
+      "frontImage": "media/d202c896c295714b7993ab21c08451aa470b7ebe13974747536ca8e2d8aeb483.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "shinbone",
+      "frontText": "",
+      "backText": "Shinbone (Tibia)",
+      "frontImage": "media/8ff651ab59aea5fb73adeb5f57c6809ba9b555162756634f08b68aa55429b0a1.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "calf-bone",
+      "frontText": "",
+      "backText": "Calf bone (Fibula)",
+      "frontImage": "media/2ab20f84d0cb5be755ad5903ecc2e3954f80cc1f808f5c2029bd7e64ede67ce5.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "ankle-bones",
+      "frontText": "",
+      "backText": "Ankle bones (Tarsals)",
+      "frontImage": "media/8de5db34abeccf9fb406c3f95c1e920b4af7d02a6b3e57e41bf88d9700e124ef.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "midfoot-bones",
+      "frontText": "",
+      "backText": "Midfoot bones (Metatarsals)",
+      "frontImage": "media/fafab8637a2f51d7fe9f3d0a7bfafb190a332df253c4dc507ef2313658d71b47.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "toe-bones",
+      "frontText": "",
+      "backText": "Toe bones (Phalanges of the foot)",
+      "frontImage": "media/ad394f17c2deb418fcc089bcbb4ee520f84b60deb6003a243af8e5e5851d3d4b.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "wrist-bones",
+      "frontText": "",
+      "backText": "Wrist bones (Carpals)",
+      "frontImage": "media/d0a5fa10484a24116d6be748bc1ae39947369309b19c6891a81a1fb6699c24cb.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "palm-bones",
+      "frontText": "",
+      "backText": "Palm bones (Metacarpals)",
+      "frontImage": "media/30298ec0319b0301604b5283d7e6bdb94b0bca021f7198e84190e80541ccd98d.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "finger-bones",
+      "frontText": "",
+      "backText": "Finger bones (Phalanges of the hand)",
+      "frontImage": "media/b028eb45469dac7e032ada2c447486d07ef5366b10c7a88f8775958029514454.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "forehead-bone",
+      "frontText": "",
+      "backText": "Forehead bone (Frontal bone)",
+      "frontImage": "media/ea1a78cfafe940bfa38175a07894b0d0f22d63b190d710620fabe77dc5b92894.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "parietal-bone",
+      "frontText": "",
+      "backText": "Upper side of the skull (Parietal bone)",
+      "frontImage": "media/10f8772ef8dd9c38de9901f512db5497e07e61fd5f46a1116e23b7929683060d.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "temporal-bone",
+      "frontText": "",
+      "backText": "Temple bone (Temporal bone)",
+      "frontImage": "media/fa439b6e93129ff02b1e413e8edb4f67cf8ee75a1a70b40933f959e10d33208e.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "occipital-bone",
+      "frontText": "",
+      "backText": "Back of the skull (Occipital bone)",
+      "frontImage": "media/66d9da1b938b750823ed9e2cfc9c11cee9d6e6001ceeda84f86260f94dae9be1.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "sphenoid-bone",
+      "frontText": "",
+      "backText": "Sphenoid bone",
+      "frontImage": "media/8a0c2b933a9e0f6d3151838f38f0b1b6c3fe00b9e1c0b40ec39decb165d8549d.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "ethmoid-bone",
+      "frontText": "",
+      "backText": "Ethmoid bone",
+      "frontImage": "media/772be19b7145a2d18738eeb11d49e337ccd1f20e34ef8546737959f07fb23d9f.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "lacrimal-bone",
+      "frontText": "",
+      "backText": "Tear bone (Lacrimal bone)",
+      "frontImage": "media/7796a4b1f00a63c01587706e3d0fc6a1c435db825ec71fb6393c214c27a2d0ca.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "nasal-bone",
+      "frontText": "",
+      "backText": "Nose bone (Nasal bone)",
+      "frontImage": "media/4591ea89ad6179072c36dadf98f735463b5951fdc1f307b41310799db145d0c3.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "cheekbone",
+      "frontText": "",
+      "backText": "Cheekbone (Zygomatic bone)",
+      "frontImage": "media/8fbaea4a6cb352c0a0507e388f38532513ca3c16bf7a53a57d43d14801b74bc4.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "upper-jaw",
+      "frontText": "",
+      "backText": "Upper jaw (Maxilla)",
+      "frontImage": "media/247384d991f3cb6a497c7b4a2af388efa2f02d177765271131a5e8033be43768.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    },
+    {
+      "id": "lower-jaw",
+      "frontText": "",
+      "backText": "Lower jaw (Mandible)",
+      "frontImage": "media/34b2f2ade64f21ae087169bbd1b53d3f6d31dae4fd6d1484b7b77047563ac54c.jpg",
+      "frontImageAlt": "Skeleton with one bone highlighted"
+    }
+  ]
+}

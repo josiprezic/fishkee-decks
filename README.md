@@ -12,11 +12,12 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Chemistry | Common Ions & Charges, Periodic Table Atomic Numbers, Periodic Table |
 | Physics | Physical Constants, SI Units |
 | Astronomy | Planets & Moons |
+| Human Body | Bones, Organs, Muscles |
 | Art | Famous Paintings |
 | Math | Math Formulas, Multiplication Table, Roman Numerals, Squares & Square Roots |
 | Computer Science | Big-O Complexity, Computer Science History, Git Commands, HTTP Status Codes, macOS Keyboard Shortcuts, Programming Definitions |
 
-Paintings and space photos are public domain or CC0; see `Art/SOURCES.md` and `Astronomy/SOURCES.md`.
+Paintings, space photos and body drawings are public domain or CC0; see `Art/SOURCES.md`, `Astronomy/SOURCES.md` and `Human Body/SOURCES.md`.
 
 Maps are drawn from [Natural Earth](https://www.naturalearthdata.com) data, which is in the public domain. Some borders
 are disputed; the maps are simplified for learning and don't express a view on them.
