@@ -1,0 +1,158 @@
+{
+  "formatVersion": 2,
+  "id": "planets-and-moons",
+  "version": 1,
+  "name": "Planets & Moons",
+  "description": "Recognize planets and moons from space photos",
+  "presentationEmoji": "🪐",
+  "presentationColorHex": "#5E5CE6",
+  "cards": [
+    {
+      "id": "sun",
+      "frontText": "",
+      "backText": "Sun",
+      "frontImage": "media/3463447764567094de285dd0d9c796f1f087a92a49f977d1e26683a40701b3a5.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "mercury",
+      "frontText": "",
+      "backText": "Mercury",
+      "frontImage": "media/7dca8834a01c1e94fdb68c4170603141d611a7947e0de94046cefea258d0b0ab.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "venus",
+      "frontText": "",
+      "backText": "Venus",
+      "frontImage": "media/c545e9b9deb9824ecfea1f37bbdaf0d454e80489392b8851815cb8e9b84eaca7.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "earth",
+      "frontText": "",
+      "backText": "Earth",
+      "frontImage": "media/ec21fe0246f0a86b8b5892992749b48d2d89f966f0643d2d24c72ff7efe74c76.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "moon",
+      "frontText": "",
+      "backText": "Moon",
+      "frontImage": "media/f747e79b99561380411c1c2d3795d6c486ebdcfe8cf6a289b5510d729096743a.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "mars",
+      "frontText": "",
+      "backText": "Mars",
+      "frontImage": "media/b8c31e1df0605a14c05930a36c8eab723b56553aea617d2f009999d73b59062b.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "jupiter",
+      "frontText": "",
+      "backText": "Jupiter",
+      "frontImage": "media/824b7705792e89232cb6c71a8fb7ea2befaee9c851b47c3cc147a8aba93ae3d6.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "saturn",
+      "frontText": "",
+      "backText": "Saturn",
+      "frontImage": "media/f22f4d46f10eb884948f131eebdce693cbb5bea59953679b372e3a1d77815254.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "uranus",
+      "frontText": "",
+      "backText": "Uranus",
+      "frontImage": "media/75ae848d93f98a8818feb74e68304b30adf6789d720670fd1bfadd3813d98eb4.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "neptune",
+      "frontText": "",
+      "backText": "Neptune",
+      "frontImage": "media/d75696b906558198c366546fa8cc0f40978340439d151de38dd29b814f0a5521.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "pluto",
+      "frontText": "",
+      "backText": "Pluto",
+      "frontImage": "media/6c5e298b357ccbb1d60e60e8979687658e5ad6a194da15668888540085c7887c.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "ceres",
+      "frontText": "",
+      "backText": "Ceres",
+      "frontImage": "media/66c05d650b6b5b9ff8143d23aee80545f766385f3e12b5a6690fa6a319eb08ff.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "io",
+      "frontText": "",
+      "backText": "Io",
+      "frontImage": "media/4755c75c6d10a7b2b4f6ec4636af649b6e5885d4738022154abf4f90db51d305.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "europa",
+      "frontText": "",
+      "backText": "Europa",
+      "frontImage": "media/27fd33d481ea67aaa259571a1ead0e3d2b0584064eafb40903981ec4bb1b3db4.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "ganymede",
+      "frontText": "",
+      "backText": "Ganymede",
+      "frontImage": "media/f38cad70a968151e5f800f1929ab73a55419a0b145113aeac727f768457b0299.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "callisto",
+      "frontText": "",
+      "backText": "Callisto",
+      "frontImage": "media/1a9f7cfaaa78eceef4627fa59a5773b3bbc3148205d2589843892bd7e49b9669.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "titan",
+      "frontText": "",
+      "backText": "Titan",
+      "frontImage": "media/f9e9028a1712f2d1b20ff1bb186626f7dacc2531145573c7a4756207657ac66f.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "enceladus",
+      "frontText": "",
+      "backText": "Enceladus",
+      "frontImage": "media/2d9ee3f474eca6c4a5760ccbecf81e4480c0d0e3816fa14ed9ecb227c674eb0a.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "triton",
+      "frontText": "",
+      "backText": "Triton",
+      "frontImage": "media/019a79933961a6f9ac34d8f880b8f073d5be3dcd22df6618a0dfbef9c1903842.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "mimas",
+      "frontText": "",
+      "backText": "Mimas",
+      "frontImage": "media/316b0ce4b16e944e6498ff42725ceff079443c0fc81060bde8598d85b6124c3e.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    },
+    {
+      "id": "phobos",
+      "frontText": "",
+      "backText": "Phobos",
+      "frontImage": "media/972ff56ce17df76f2cc88644554cf324032fc118f856e2f405aa576a11550d56.jpg",
+      "frontImageAlt": "Photo of an object in our solar system"
+    }
+  ]
+}

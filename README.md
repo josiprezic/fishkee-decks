@@ -11,8 +11,12 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Geography | Africa on the Map, African Capitals, Asia on the Map, Asian Capitals, Continents, Europe on the Map, European Capitals, European Countries, North & Central American Capitals, Oceania Capitals, South America Countries, South American Capitals, The Americas on the Map, US States & Capitals, US States on the Map |
 | Chemistry | Common Ions & Charges, Periodic Table Atomic Numbers, Periodic Table |
 | Physics | Physical Constants, SI Units |
+| Astronomy | Planets & Moons |
+| Art | Famous Paintings |
 | Math | Math Formulas, Multiplication Table, Roman Numerals, Squares & Square Roots |
 | Computer Science | Big-O Complexity, Computer Science History, Git Commands, HTTP Status Codes, macOS Keyboard Shortcuts, Programming Definitions |
+
+Paintings and space photos are public domain or CC0; see `Art/SOURCES.md` and `Astronomy/SOURCES.md`.
 
 Maps are drawn from [Natural Earth](https://www.naturalearthdata.com) data, which is in the public domain. Some borders
 are disputed; the maps are simplified for learning and don't express a view on them.
