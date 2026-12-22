@@ -8,13 +8,14 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Collection | Decks |
 |---|---|
 | Languages | Dutch Basics, French Basics, German Basics, German Numbers & Time, Italian Basics, Italian Food & Drink, Japanese Basics, Polish Basics, Portuguese Basics, Spanish Basics, Spanish Travel Phrases |
-| Geography | African Capitals, Asian Capitals, Continents, European Capitals, European Countries, North & Central American Capitals, Oceania Capitals, South America Countries, South American Capitals, US States & Capitals |
+| Geography | Africa on the Map, African Capitals, Asia on the Map, Asian Capitals, Continents, Europe on the Map, European Capitals, European Countries, North & Central American Capitals, Oceania Capitals, South America Countries, South American Capitals, The Americas on the Map, US States & Capitals, US States on the Map |
 | Chemistry | Common Ions & Charges, Periodic Table Atomic Numbers, Periodic Table |
 | Physics | Physical Constants, SI Units |
 | Math | Math Formulas, Multiplication Table, Roman Numerals, Squares & Square Roots |
 | Computer Science | Big-O Complexity, Computer Science History, Git Commands, HTTP Status Codes, macOS Keyboard Shortcuts, Programming Definitions |
 
-Maps are drawn from [Natural Earth](https://www.naturalearthdata.com) data, which is in the public domain.
+Maps are drawn from [Natural Earth](https://www.naturalearthdata.com) data, which is in the public domain. Some borders
+are disputed; the maps are simplified for learning and don't express a view on them.
 
 ## Contributing
 
