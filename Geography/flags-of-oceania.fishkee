@@ -1,0 +1,25 @@
+{
+  "formatVersion": 2,
+  "id": "flags-of-oceania",
+  "version": 1,
+  "name": "Flags of Oceania",
+  "description": "Recognize the flags of the 14 countries of Oceania",
+  "presentationEmoji": "🚩",
+  "presentationColorHex": "#0E9CB5",
+  "cards": [
+    {"id": "australia", "frontText": "", "backText": "Australia", "frontImage": "media/75f3d074906302f8a671e3f9404a593f078aa39534fe568240f09c04248a7e7a.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "fiji", "frontText": "", "backText": "Fiji", "frontImage": "media/79c2c25b38943832ed1bc600dd9d8be4c8119d1bd566bb45ca9673f58d862971.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "kiribati", "frontText": "", "backText": "Kiribati", "frontImage": "media/4c2637a99851dee78b0e738cfea8bf9781fdcc30d28b7201409178c062266b6c.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "marshall-islands", "frontText": "", "backText": "Marshall Islands", "frontImage": "media/612be9ac0ec17e6b0fb023eb0928e5439600a842077869e59285f11a4bba0b57.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "micronesia", "frontText": "", "backText": "Micronesia", "frontImage": "media/9db949bc799071b3ac3c301c49c7dd7472c9b14a77ca55532376db95df4be422.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "nauru", "frontText": "", "backText": "Nauru", "frontImage": "media/46d20beb7e1c941553240c04abd77269532a7a8e078e6dbac5cf97ee24028287.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "new-zealand", "frontText": "", "backText": "New Zealand", "frontImage": "media/2979ff33ae1e878190db833c2af77e408afa8ad3ff9bb55cdebc2ee5c1a26787.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "palau", "frontText": "", "backText": "Palau", "frontImage": "media/20ad6bfc255e2bd24ed04ce3f869ad1ea675317f12a33026c3e9b87e2fe03bc6.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "papua-new-guinea", "frontText": "", "backText": "Papua New Guinea", "frontImage": "media/e475141725e5dfacd1ec40c2f9d2cf315fcfecc6ebd1d982392541504f7c4a5c.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "samoa", "frontText": "", "backText": "Samoa", "frontImage": "media/91e8006cb52d434f4f601554e5097865ab675665e7f17dc6d8370d1409c5580d.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "solomon-islands", "frontText": "", "backText": "Solomon Islands", "frontImage": "media/038235cefb26ccae45567af23e9b22487df1dc5532625a9d17029b4559ea020c.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "tonga", "frontText": "", "backText": "Tonga", "frontImage": "media/0f1dcb3819a2a78311111e94fbd02a06eda155fdbc7feb7483e1c5df6fe5fce6.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "tuvalu", "frontText": "", "backText": "Tuvalu", "frontImage": "media/1736422e1d3574f1058266e4da5fbedca4eb0d29541a5c5679c55fd013c79a02.jpg", "frontImageAlt": "National flag of one country"},
+    {"id": "vanuatu", "frontText": "", "backText": "Vanuatu", "frontImage": "media/8b10045ecb2791f85bd9a20e70b4aac0c41e6e593c74f69be089b9415fa802da.jpg", "frontImageAlt": "National flag of one country"}
+  ]
+}
