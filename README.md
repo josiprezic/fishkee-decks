@@ -12,7 +12,7 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Chemistry | Common Ions & Charges, Periodic Table Atomic Numbers, Periodic Table |
 | Physics | Physical Constants, SI Units |
 | Astronomy | Constellations, Planets & Moons, Space Missions |
-| Animals | Animals, Birds |
+| Animals | Animals, Birds, Dog Breeds |
 | Human Body | Bones, Organs, Muscles |
 | Music | Reading Music |
 | Art | Famous Paintings |

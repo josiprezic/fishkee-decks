@@ -116,3 +116,46 @@ CC0 photos from iNaturalist, cropped and resized.
 | Striped Skunk | [iNaturalist observation 348346162](https://www.inaturalist.org/observations/348346162) | CC0 |
 | Asian Elephant | [iNaturalist observation 152300775](https://www.inaturalist.org/observations/152300775) | CC0 |
 | Capybara | [iNaturalist observation 144606312](https://www.inaturalist.org/observations/144606312) | CC0 |
+
+# Image sources: Dog Breeds
+
+Photos from Wikimedia Commons, cropped and resized.
+
+| Card | File | Licence |
+|---|---|---|
+| Labrador Retriever | [Beautiful Labrador Retriever.jpg](https://commons.wikimedia.org/wiki/File%3ABeautiful_Labrador_Retriever.jpg) | CC0 |
+| Golden Retriever | [Golden-retriever-dog-1362597631o6g.jpg](https://commons.wikimedia.org/wiki/File%3AGolden-retriever-dog-1362597631o6g.jpg) | CC0 |
+| German Shepherd | [German-shepherd-4040871920.jpg](https://commons.wikimedia.org/wiki/File%3AGerman-shepherd-4040871920.jpg) | CC0 |
+| French Bulldog | [French Bulldog Puppy (Unsplash).jpg](https://commons.wikimedia.org/wiki/File%3AFrench_Bulldog_Puppy_%28Unsplash%29.jpg) | CC0 |
+| Bulldog | [English Bulldog -Dog-220489-1280 (cropped).jpg](https://commons.wikimedia.org/wiki/File%3AEnglish_Bulldog_-Dog-220489-1280_%28cropped%29.jpg) | CC0 |
+| Poodle | [Poodle.jpg](https://commons.wikimedia.org/wiki/File%3APoodle.jpg) | CC0 |
+| Beagle | [Fat Beagle.jpg](https://commons.wikimedia.org/wiki/File%3AFat_Beagle.jpg) | CC0 |
+| Rottweiler | [Rottweiler -52773841920.jpg](https://commons.wikimedia.org/wiki/File%3ARottweiler_-52773841920.jpg) | CC0 |
+| Dachshund | [Dachshund-waits-for-the-host.jpg](https://commons.wikimedia.org/wiki/File%3ADachshund-waits-for-the-host.jpg) | CC0 |
+| Boxer | [Boxer Dog.jpg](https://commons.wikimedia.org/wiki/File%3ABoxer_Dog.jpg) | CC0 |
+| Siberian Husky | [Siberian Husky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File%3ASiberian_Husky_%28Unsplash%29.jpg) | CC0 |
+| Great Dane | [Great-dane-dog-1365445651zZJ.jpg](https://commons.wikimedia.org/wiki/File%3AGreat-dane-dog-1365445651zZJ.jpg) | CC0 |
+| Dobermann | [01. Adult Dobermann.jpg](https://commons.wikimedia.org/wiki/File%3A01._Adult_Dobermann.jpg) | CC0 |
+| Australian Shepherd | [Australian Shepherd in snow.jpg](https://commons.wikimedia.org/wiki/File%3AAustralian_Shepherd_in_snow.jpg) | CC0 |
+| Border Collie | [Border collie sitting on the grass.jpg](https://commons.wikimedia.org/wiki/File%3ABorder_collie_sitting_on_the_grass.jpg) | CC0 |
+| Shih Tzu | [Shih tzu dog.jpg](https://commons.wikimedia.org/wiki/File%3AShih_tzu_dog.jpg) | CC0 |
+| Boston Terrier | [Brutus, a Boston terrier, poses for a photograph on Joint Base Myer-Henderson Hall, Va., June 11, 2013 130611-D-NT551-001.jpg](https://commons.wikimedia.org/wiki/File%3ABrutus%2C_a_Boston_terrier%2C_poses_for_a_photograph_on_Joint_Base_Myer-Henderson_Hall%2C_Va.%2C_June_11%2C_2013_130611-D-NT551-001.jpg) | Public domain |
+| Pomeranian | [Aww... Cute pomeranian!.jpg](https://commons.wikimedia.org/wiki/File%3AAww..._Cute_pomeranian%21.jpg) | CC0 |
+| Chihuahua | [Chihuahua 2.jpg](https://commons.wikimedia.org/wiki/File%3AChihuahua_2.jpg) | CC0 |
+| Pug | [A fawn pug lying down (2004).jpg](https://commons.wikimedia.org/wiki/File%3AA_fawn_pug_lying_down_%282004%29.jpg) | CC0 |
+| Cocker Spaniel | [Tihany English Cocker Spaniel Georg 1.jpg](https://commons.wikimedia.org/wiki/File%3ATihany_English_Cocker_Spaniel_Georg_1.jpg) | CC0 |
+| Bernese Mountain Dog | [Bernese-mountain-dog.jpg](https://commons.wikimedia.org/wiki/File%3ABernese-mountain-dog.jpg) | CC0 |
+| Dalmatian | [Yawning Dalmatian.jpg](https://commons.wikimedia.org/wiki/File%3AYawning_Dalmatian.jpg) | CC0 |
+| Akita | [IMG-20240401-WA0009~2. Jitsuko Petaki Kensha Akita Inu Fuji No Shibuya.jpg](https://commons.wikimedia.org/wiki/File%3AIMG-20240401-WA0009~2._Jitsuko_Petaki_Kensha_Akita_Inu_Fuji_No_Shibuya.jpg) | CC0 |
+| Shiba Inu | [Picography-shiba-inu-dog-forest-walk-sm-1.jpg](https://commons.wikimedia.org/wiki/File%3APicography-shiba-inu-dog-forest-walk-sm-1.jpg) | CC0 |
+| Samoyed | [Samoyed in the woods (54052050412).jpg](https://commons.wikimedia.org/wiki/File%3ASamoyed_in_the_woods_%2854052050412%29.jpg) | CC0 |
+| Chow Chow | [Cream Chow Chow dog sitting Christmas.jpg](https://commons.wikimedia.org/wiki/File%3ACream_Chow_Chow_dog_sitting_Christmas.jpg) | CC0 |
+| Basset Hound | [Basset Hound Relaxing.jpg](https://commons.wikimedia.org/wiki/File%3ABasset_Hound_Relaxing.jpg) | CC0 |
+| Greyhound | [Greyhound smiling.JPG](https://commons.wikimedia.org/wiki/File%3AGreyhound_smiling.JPG) | CC0 |
+| Rhodesian Ridgeback | [Rhodesian Ridgeback Livernose female.jpg](https://commons.wikimedia.org/wiki/File%3ARhodesian_Ridgeback_Livernose_female.jpg) | CC0 |
+| Jack Russell Terrier | [Alert Jack Russell Terrier.jpg](https://commons.wikimedia.org/wiki/File%3AAlert_Jack_Russell_Terrier.jpg) | CC0 |
+| Yorkshire Terrier | [Mini Yorkshire Terrier 1.jpg](https://commons.wikimedia.org/wiki/File%3AMini_Yorkshire_Terrier_1.jpg) | CC0 |
+| West Highland White Terrier | [West-highland-white-terrier-dog.jpg](https://commons.wikimedia.org/wiki/File%3AWest-highland-white-terrier-dog.jpg) | CC0 |
+| Maltese | [Maltese at NZ National Dog Show.jpg](https://commons.wikimedia.org/wiki/File%3AMaltese_at_NZ_National_Dog_Show.jpg) | CC0 |
+| Pembroke Welsh Corgi | [Pembroke Welsh Corgi. My dog. (9288847355).jpg](https://commons.wikimedia.org/wiki/File%3APembroke_Welsh_Corgi._My_dog._%289288847355%29.jpg) | CC0 |
+| Whippet | [Resting whippet.jpg](https://commons.wikimedia.org/wiki/File%3AResting_whippet.jpg) | CC0 |

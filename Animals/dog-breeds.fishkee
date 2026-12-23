@@ -1,0 +1,263 @@
+{
+  "formatVersion": 2,
+  "id": "dog-breeds",
+  "version": 1,
+  "name": "Dog Breeds",
+  "description": "Recognize popular dog breeds from photos",
+  "presentationEmoji": "🐶",
+  "presentationColorHex": "#B07B4F",
+  "cards": [
+    {
+      "id": "labrador-retriever",
+      "frontText": "",
+      "backText": "Labrador Retriever",
+      "frontImage": "media/0deb478ab834be068dd80e4479aaf6efa1f940b17212496447d4b5cec6baf5db.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "golden-retriever",
+      "frontText": "",
+      "backText": "Golden Retriever",
+      "frontImage": "media/a22ba4e077019eae8ecf2df259641b48ba19038d9175bfe763a1e4a7ff9d917c.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "german-shepherd",
+      "frontText": "",
+      "backText": "German Shepherd",
+      "frontImage": "media/e26761d5e297a6c364c41a1219c560ff5273958afc515a2e41cbac86df4e5096.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "french-bulldog",
+      "frontText": "",
+      "backText": "French Bulldog",
+      "frontImage": "media/9945c5c513cec5f82e861c802b6ea6ea85006262d7fa337963d511133178dede.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "bulldog",
+      "frontText": "",
+      "backText": "Bulldog",
+      "frontImage": "media/86f455b9c329359e8dc728295d237c2fe08809c3bb3ccb5da632fca3dc4732a1.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "poodle",
+      "frontText": "",
+      "backText": "Poodle",
+      "frontImage": "media/f698d260d505f1294e496b6adee67e1570555b450300d27c95099a6e2f893dfe.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "beagle",
+      "frontText": "",
+      "backText": "Beagle",
+      "frontImage": "media/bedca5d2ac9a6b39d6a0f8654de4920382d71854ec972c99c0e53b0f42b7dbb8.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "rottweiler",
+      "frontText": "",
+      "backText": "Rottweiler",
+      "frontImage": "media/170c6b4659e4667876a681f00edc7862928c4a2a892c6982368b132199bc515d.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "dachshund",
+      "frontText": "",
+      "backText": "Dachshund",
+      "frontImage": "media/ddd7aa6a3bf69af464827e4b75677e63382af96779c1fc3a318bf0dd6ac2fe09.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "boxer",
+      "frontText": "",
+      "backText": "Boxer",
+      "frontImage": "media/b5bc172c2434321dd84f5437f226d2473f479243bf4546b6f70a344cf444d7cc.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "siberian-husky",
+      "frontText": "",
+      "backText": "Siberian Husky",
+      "frontImage": "media/f2544704b3d6bef4abebd90c40c3ec84d472e0953a6401a7b0de897ce335cf38.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "great-dane",
+      "frontText": "",
+      "backText": "Great Dane",
+      "frontImage": "media/d5edf9f21294578f20764ec70398463b2afd02c98e99e3b3131c98947b0ebe0e.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "dobermann",
+      "frontText": "",
+      "backText": "Dobermann",
+      "frontImage": "media/bd71068a82f590d92ff462efffdaa6b2e02b5d087f7a8817f18ff6172b369ef1.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "australian-shepherd",
+      "frontText": "",
+      "backText": "Australian Shepherd",
+      "frontImage": "media/319007e3bbe11de80d55db4c3f65a2257778aa30f2905454a677d2f053f25da4.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "border-collie",
+      "frontText": "",
+      "backText": "Border Collie",
+      "frontImage": "media/6c31c3d32a1fd70fc8a659033919a42a2e9b2b41808f1d9a7f2e08c8761799a3.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "shih-tzu",
+      "frontText": "",
+      "backText": "Shih Tzu",
+      "frontImage": "media/a61b7d3e34c071aadb7960759f486fbb8377793dbe2edc6cdba23f960ec611ea.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "boston-terrier",
+      "frontText": "",
+      "backText": "Boston Terrier",
+      "frontImage": "media/5bc1598ebe1468f88ca1aaad1d5cc44c6b166b136d859f11d55e2bc6fdcfb591.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "pomeranian",
+      "frontText": "",
+      "backText": "Pomeranian",
+      "frontImage": "media/3a5002f57ba6893a328d546f514354fc7eb7017fcd3cca09174702d855946f50.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "chihuahua",
+      "frontText": "",
+      "backText": "Chihuahua",
+      "frontImage": "media/8650e861a3ad428c8e4412fe9e951c309bafc86ab310c622627ce407a8c7925d.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "pug",
+      "frontText": "",
+      "backText": "Pug",
+      "frontImage": "media/d5de3a00fd8668cc777d39edd99fb7474009fad66dd012af0eedd8af068a0422.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "cocker-spaniel",
+      "frontText": "",
+      "backText": "Cocker Spaniel",
+      "frontImage": "media/69f61c30a968e543065161bcb82d687088bd353f0b752378358e66c5ba5c7359.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "bernese-mountain-dog",
+      "frontText": "",
+      "backText": "Bernese Mountain Dog",
+      "frontImage": "media/c1403a84568a36bdbf1c6e2dc17c3d85f6b50c88271c07e80bb17d0a16555367.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "dalmatian",
+      "frontText": "",
+      "backText": "Dalmatian",
+      "frontImage": "media/e916255628e47ef7085dd462db6bc0d33b109f5428e0d4497d7c87a6f56f700c.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "akita",
+      "frontText": "",
+      "backText": "Akita",
+      "frontImage": "media/8c8260421a05fcc829d0418ade6c8234ed364ffd1d50c51da570013ed0d71c5d.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "shiba-inu",
+      "frontText": "",
+      "backText": "Shiba Inu",
+      "frontImage": "media/51641ac42f8e40beccc3d349db548fc939e1b674423e3016d3ccfd35c6a938e6.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "samoyed",
+      "frontText": "",
+      "backText": "Samoyed",
+      "frontImage": "media/5f6430a4660d9f286516bada1c43eaf9cac1fffe287f12a0554e4c00be2265b7.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "chow-chow",
+      "frontText": "",
+      "backText": "Chow Chow",
+      "frontImage": "media/4bf910529756a87edc72b8e4e68ab98055fdb8b96a1f31baf2f1a4dc75690805.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "basset-hound",
+      "frontText": "",
+      "backText": "Basset Hound",
+      "frontImage": "media/ff2cac3c3ba07802b0371bf1b0e83bd653f505d6a40442094b0ef4f1cd985468.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "greyhound",
+      "frontText": "",
+      "backText": "Greyhound",
+      "frontImage": "media/b1cc1a869a4d57cf0c6e2616d4518e170e658e46daa5374541ae320c034333cb.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "rhodesian-ridgeback",
+      "frontText": "",
+      "backText": "Rhodesian Ridgeback",
+      "frontImage": "media/524bf12f93676593db61875372c57ce68d51c2b09a0484d068a16c0b78db1909.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "jack-russell-terrier",
+      "frontText": "",
+      "backText": "Jack Russell Terrier",
+      "frontImage": "media/4a4c360b5007fe30b380e15dcde3beec56dce903da90c502cafcad65f9cabe4b.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "yorkshire-terrier",
+      "frontText": "",
+      "backText": "Yorkshire Terrier",
+      "frontImage": "media/79cef3a64aec7210a8cf4fde0fa3f97d5e3c36ea10ecf739e232b696c454b540.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "west-highland-white-terrier",
+      "frontText": "",
+      "backText": "West Highland White Terrier",
+      "frontImage": "media/e2120befbd7c13ccd73756eeed66c88353346899a1fbf80435811f260d6b43f5.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "maltese",
+      "frontText": "",
+      "backText": "Maltese",
+      "frontImage": "media/4357e81f0e2c21b0cb7490db7bc252280529fc407690ba8cb3cb8e0fd8686249.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "pembroke-welsh-corgi",
+      "frontText": "",
+      "backText": "Pembroke Welsh Corgi",
+      "frontImage": "media/23cc894c88f15e79d0075be4f1bd5e286736e46cfa78ea717ea5750cae42ee75.jpg",
+      "frontImageAlt": "Photo of a dog"
+    },
+    {
+      "id": "whippet",
+      "frontText": "",
+      "backText": "Whippet",
+      "frontImage": "media/e3b0de57e741c8cfff767905d030810f12298d30ff26d56c647bebb1197802e3.jpg",
+      "frontImageAlt": "Photo of a dog"
+    }
+  ]
+}
