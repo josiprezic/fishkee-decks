@@ -1,0 +1,445 @@
+{
+  "formatVersion": 2,
+  "id": "reading-music",
+  "version": 1,
+  "name": "Reading Music",
+  "description": "Notes, rests and symbols. Notes are named with their octave: middle C is C4.",
+  "presentationEmoji": "🎼",
+  "presentationColorHex": "#2F62D8",
+  "cards": [
+    {
+      "id": "treble-clef",
+      "frontText": "",
+      "backText": "Treble clef",
+      "frontImage": "media/73ff957fddbdc01df4e7a63c6ab902ad7a41abc755e33e0896f07632e6beb0a5.png",
+      "frontImageAlt": "A symbol at the start of a staff"
+    },
+    {
+      "id": "bass-clef",
+      "frontText": "",
+      "backText": "Bass clef",
+      "frontImage": "media/5c9333deab9d2ee2739f35ffc955d45a1dd23f99c6860978cd58866509bd2c87.png",
+      "frontImageAlt": "A symbol at the start of a staff"
+    },
+    {
+      "id": "alto-clef",
+      "frontText": "",
+      "backText": "Alto clef",
+      "frontImage": "media/0b1846fec73f4d3c1b4718b76dca1bf4f1fd4a8c526bd4c9906473d76e30bc20.png",
+      "frontImageAlt": "A symbol at the start of a staff"
+    },
+    {
+      "id": "whole-note",
+      "frontText": "",
+      "backText": "Whole note (semibreve)",
+      "frontImage": "media/2e2516d9c83d15d6654af27c05136ce118eee98e45c02ac3579afb79ef2dc94f.png",
+      "frontImageAlt": "A note"
+    },
+    {
+      "id": "half-note",
+      "frontText": "",
+      "backText": "Half note (minim)",
+      "frontImage": "media/2ca71a9ea956f9cba29c1e06e978a87a4d297a9ec208db022a5dc8736001a60c.png",
+      "frontImageAlt": "A note"
+    },
+    {
+      "id": "dotted-half-note",
+      "frontText": "",
+      "backText": "Dotted half note (dotted minim)",
+      "frontImage": "media/0ac8f8ab861ab1a17cc0b2784757a13e8fd51e04f8bb008defc99ac7952c945b.png",
+      "frontImageAlt": "A note"
+    },
+    {
+      "id": "quarter-note",
+      "frontText": "",
+      "backText": "Quarter note (crotchet)",
+      "frontImage": "media/f1ed95de098ff5ca37d1845727f51ada2b0630b25c5519ca1a3eb66869cc4bb5.png",
+      "frontImageAlt": "A note"
+    },
+    {
+      "id": "dotted-quarter-note",
+      "frontText": "",
+      "backText": "Dotted quarter note (dotted crotchet)",
+      "frontImage": "media/b1c83561c23cb5307778891167605eb63be3dcf23568ffae7d1636a33d7033db.png",
+      "frontImageAlt": "A note"
+    },
+    {
+      "id": "eighth-note",
+      "frontText": "",
+      "backText": "Eighth note (quaver)",
+      "frontImage": "media/5467018308e427f76db84eb5ce4f67a286e8ecaa1de0d98f19a718dc24e365b2.png",
+      "frontImageAlt": "A note"
+    },
+    {
+      "id": "sixteenth-note",
+      "frontText": "",
+      "backText": "Sixteenth note (semiquaver)",
+      "frontImage": "media/5bd32606c0bd6c2120b7a802e5e0845136572950c8103c3ebb54d577cc0732a1.png",
+      "frontImageAlt": "A note"
+    },
+    {
+      "id": "whole-rest",
+      "frontText": "",
+      "backText": "Whole rest (semibreve rest)",
+      "frontImage": "media/65303ee79d1f604f127a9e474dadb8d8b85cd5400b1e0fa7767c9d3ad76cb210.png",
+      "frontImageAlt": "A rest on a staff"
+    },
+    {
+      "id": "half-rest",
+      "frontText": "",
+      "backText": "Half rest (minim rest)",
+      "frontImage": "media/bd3cfedb3ff5df8af5cb3fd861f1d891365f4fcf594cc360d041a91918a9f22e.png",
+      "frontImageAlt": "A rest on a staff"
+    },
+    {
+      "id": "quarter-rest",
+      "frontText": "",
+      "backText": "Quarter rest (crotchet rest)",
+      "frontImage": "media/fdec80b3ae0800eab43176c3bfd9bdc066eef457fe80080c61f9f6e7809effd0.png",
+      "frontImageAlt": "A rest on a staff"
+    },
+    {
+      "id": "eighth-rest",
+      "frontText": "",
+      "backText": "Eighth rest (quaver rest)",
+      "frontImage": "media/39644dc2a7a39013e8bc359080aad58aae0f693e9f4b04386e72de30e1fe15e3.png",
+      "frontImageAlt": "A rest on a staff"
+    },
+    {
+      "id": "sixteenth-rest",
+      "frontText": "",
+      "backText": "Sixteenth rest (semiquaver rest)",
+      "frontImage": "media/1095f0fa132a83f248823a3deacd380c65118d0667e935aa2be2b136afbea520.png",
+      "frontImageAlt": "A rest on a staff"
+    },
+    {
+      "id": "treble-c4",
+      "frontText": "",
+      "backText": "C4 (middle C)",
+      "frontImage": "media/c9293138ffb817b637a7f791aa15a9b61ab28088d1a0b917d0c9d79e2caa00c3.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-d4",
+      "frontText": "",
+      "backText": "D4",
+      "frontImage": "media/eb2ebc2fbb1c467e49270f123fe2a61a2c43a655c884118449a1e5f03eaf368e.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-e4",
+      "frontText": "",
+      "backText": "E4",
+      "frontImage": "media/1ded6f96357a752918c9f1dc5916f782420a9c6845a47ea6adec686397807425.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-f4",
+      "frontText": "",
+      "backText": "F4",
+      "frontImage": "media/51dccd454ac1283f65aeda8191f5220384a26e5573db7058eeb95b5d8b573011.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-g4",
+      "frontText": "",
+      "backText": "G4",
+      "frontImage": "media/e2d3fc68c1c59746ef364aca2c1ae5e6face2b17c31ec0be6a3941eb0b362110.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-a4",
+      "frontText": "",
+      "backText": "A4",
+      "frontImage": "media/47991c016173d50f028a8ffd3000ea15d973b4f213793235a1ae757fb65ddadf.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-b4",
+      "frontText": "",
+      "backText": "B4",
+      "frontImage": "media/9bbd3a5e7418b7300805e1fb1f617ff188d9b056172261c8ae33a1214a9a9c5b.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-c5",
+      "frontText": "",
+      "backText": "C5",
+      "frontImage": "media/e3b8c103dd9237fd5a77b572f93d16d159badcbf4e840a072ca4019b094c676c.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-d5",
+      "frontText": "",
+      "backText": "D5",
+      "frontImage": "media/0945b1320562eb36af05d50da81ecdb99813a88e56aefc7f4aa71bc4ebb34857.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-e5",
+      "frontText": "",
+      "backText": "E5",
+      "frontImage": "media/c565d68ef0b8f64001a9dcc6723a1749296cbcf8f7f87c736ecdafa74295bc68.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-f5",
+      "frontText": "",
+      "backText": "F5",
+      "frontImage": "media/d8f9985e4210886193786e5796d5469ac5c39f335d856d547313e0e18f92ff89.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-g5",
+      "frontText": "",
+      "backText": "G5",
+      "frontImage": "media/b3c5d2c8d49b8ec07fa4f053118bdcecacfdd86d746a60ebae3a8e37be238441.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "treble-a5",
+      "frontText": "",
+      "backText": "A5",
+      "frontImage": "media/893a6d4ecaf011407dd81569f8aa09b33bda1143a8f01efcd4f6ff87e930acd5.png",
+      "frontImageAlt": "A note on a staff with a treble clef"
+    },
+    {
+      "id": "bass-g2",
+      "frontText": "",
+      "backText": "G2",
+      "frontImage": "media/95681a91b4e379ca377acb8b6a92d0bf4a41470215335930f1001c1517c281c6.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "bass-a2",
+      "frontText": "",
+      "backText": "A2",
+      "frontImage": "media/abc9e3eb99020cadc3b5137eafd5e334a7c00208558827600cbd41e635ac75db.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "bass-b2",
+      "frontText": "",
+      "backText": "B2",
+      "frontImage": "media/c7168831f54aeac48a534cc8b464ccd3ee0e07827e8e802885fd44bbe1b8525a.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "bass-c3",
+      "frontText": "",
+      "backText": "C3",
+      "frontImage": "media/d0f99ea41e3af160719768634b6f115eef4d8e1662cc32d4f6f2e29266dad0c3.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "bass-d3",
+      "frontText": "",
+      "backText": "D3",
+      "frontImage": "media/dea2b079591aa1375cc2990084ec44d18552522245e386892e77b26c4f5c3706.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "bass-e3",
+      "frontText": "",
+      "backText": "E3",
+      "frontImage": "media/5c08b4b8b8f233767c2df685d7638ba897d127d52d75800064e3ae6e973cbc46.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "bass-f3",
+      "frontText": "",
+      "backText": "F3",
+      "frontImage": "media/051e01c60bbb238fc603481b3931266e034a46aad2e51e12cb4fbb4196f00e6f.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "bass-g3",
+      "frontText": "",
+      "backText": "G3",
+      "frontImage": "media/a10e3f476f1b6d89ac141d674d3e4ef5815a0c6fb532a327bc8d7fc042fb27df.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "bass-a3",
+      "frontText": "",
+      "backText": "A3",
+      "frontImage": "media/044769ea6663d0daf9e29875498f18d28abbba9366077a23caab79e0b97d7890.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "bass-b3",
+      "frontText": "",
+      "backText": "B3",
+      "frontImage": "media/78b48fc7ed0952a1154332fb4b3d1f431c26356f7c62e4673401588110a82756.png",
+      "frontImageAlt": "A note on a staff with a bass clef"
+    },
+    {
+      "id": "sharp",
+      "frontText": "",
+      "backText": "Sharp (a half step higher)",
+      "frontImage": "media/c8ec24bbe37e466a715d36c8cd5feabca294a92644f7ea888b554d1fa7ae6679.png",
+      "frontImageAlt": "A symbol in front of a note"
+    },
+    {
+      "id": "flat",
+      "frontText": "",
+      "backText": "Flat (a half step lower)",
+      "frontImage": "media/7c9fbe7244c203abbe6663f159d23d51d54c28865ff746ae8f25e13f82430f1e.png",
+      "frontImageAlt": "A symbol in front of a note"
+    },
+    {
+      "id": "natural",
+      "frontText": "",
+      "backText": "Natural (cancels a sharp or flat)",
+      "frontImage": "media/9f75befc03eb9b928c0c8abb0e9d66bd6657f916949c68d0b0cdd79a8831ba4d.png",
+      "frontImageAlt": "A symbol in front of a note"
+    },
+    {
+      "id": "double-sharp",
+      "frontText": "",
+      "backText": "Double sharp (a whole step higher)",
+      "frontImage": "media/abf2a7ef6a90a464153ad96344938585399ec96ab87688d2abc3c0f4739d1ab8.png",
+      "frontImageAlt": "A symbol in front of a note"
+    },
+    {
+      "id": "pianissimo",
+      "frontText": "",
+      "backText": "Pianissimo (very soft)",
+      "frontImage": "media/a886f0c1d8066d242f15774dfbefdfafbca597664236420dcddd21860a1dd327.png",
+      "frontImageAlt": "A sign for how loud to play"
+    },
+    {
+      "id": "piano",
+      "frontText": "",
+      "backText": "Piano (soft)",
+      "frontImage": "media/60894156a0dae261e7d4c005ec0cf8d0d51e9fa2e0ef3afaeba63722f5302225.png",
+      "frontImageAlt": "A sign for how loud to play"
+    },
+    {
+      "id": "mezzo-piano",
+      "frontText": "",
+      "backText": "Mezzo piano (medium soft)",
+      "frontImage": "media/99ffc88a458dedc57f38f6a8cd5af4634a023b24341976b3c9e8c8b6b35704b4.png",
+      "frontImageAlt": "A sign for how loud to play"
+    },
+    {
+      "id": "mezzo-forte",
+      "frontText": "",
+      "backText": "Mezzo forte (medium loud)",
+      "frontImage": "media/74adcfdfb8c42d9c6d97103358e42b818f18e899ac05ccc0e309395e2f534fc4.png",
+      "frontImageAlt": "A sign for how loud to play"
+    },
+    {
+      "id": "forte",
+      "frontText": "",
+      "backText": "Forte (loud)",
+      "frontImage": "media/bff239dbe8065c638f1bc0e345f1cfc49f682885618cd9395ca9f012e9311037.png",
+      "frontImageAlt": "A sign for how loud to play"
+    },
+    {
+      "id": "fortissimo",
+      "frontText": "",
+      "backText": "Fortissimo (very loud)",
+      "frontImage": "media/d068adad73e53f85fb7d883c592319c1896a1a8ee67241fe589dbdf32e5f8cc6.png",
+      "frontImageAlt": "A sign for how loud to play"
+    },
+    {
+      "id": "crescendo",
+      "frontText": "",
+      "backText": "Crescendo (getting louder)",
+      "frontImage": "media/e326f4adbdb8105fbc9235c44db9ba68bbdf9f736515e52d7c4d0a472d23cebe.png",
+      "frontImageAlt": "A sign for how loud to play"
+    },
+    {
+      "id": "diminuendo",
+      "frontText": "",
+      "backText": "Diminuendo (getting softer)",
+      "frontImage": "media/484698510e0f0383f640986ce3a0705d086aa9980524e9eaa4c83f651fd23af9.png",
+      "frontImageAlt": "A sign for how loud to play"
+    },
+    {
+      "id": "staccato",
+      "frontText": "",
+      "backText": "Staccato (short)",
+      "frontImage": "media/254ef8cc94f85d1fb46a08928a0648281e99da0c0427c6ccb02f4a31f57cfcf7.png",
+      "frontImageAlt": "A sign above a note"
+    },
+    {
+      "id": "accent",
+      "frontText": "",
+      "backText": "Accent (stressed)",
+      "frontImage": "media/6492591f9fd3a9e61f3bb2b2970965139dc84a2f977d17817c6a4a746b982f25.png",
+      "frontImageAlt": "A sign above a note"
+    },
+    {
+      "id": "tenuto",
+      "frontText": "",
+      "backText": "Tenuto (held full length)",
+      "frontImage": "media/1408a63b2666b293aab9adc3274df3463be33e00b0d9c64c00cac3eab227bb57.png",
+      "frontImageAlt": "A sign above a note"
+    },
+    {
+      "id": "fermata",
+      "frontText": "",
+      "backText": "Fermata (hold longer)",
+      "frontImage": "media/f4b83b7a013679b3dfbb881e5b083c81218e7bac777dda1d7d68f9f6b0ff94cb.png",
+      "frontImageAlt": "A sign above a note"
+    },
+    {
+      "id": "three-four-time",
+      "frontText": "",
+      "backText": "3/4 time (three quarter notes per bar)",
+      "frontImage": "media/957f4f531d5df77d76a63d0c2ac69dd0ad5d37d81c7ecadafd676221303a327d.png",
+      "frontImageAlt": "Two numbers on a staff"
+    },
+    {
+      "id": "six-eight-time",
+      "frontText": "",
+      "backText": "6/8 time (six eighth notes per bar)",
+      "frontImage": "media/190bc615c714618b4c211a5daf09afe7a58e6eb316b0df3a84ed517cc09ff8d3.png",
+      "frontImageAlt": "Two numbers on a staff"
+    },
+    {
+      "id": "common-time",
+      "frontText": "",
+      "backText": "Common time (4/4)",
+      "frontImage": "media/19d1f5698d9a6140d1b8449f887710de5b772b55e0e3ddaec8928bf3499e62f9.png",
+      "frontImageAlt": "A symbol on a staff"
+    },
+    {
+      "id": "cut-time",
+      "frontText": "",
+      "backText": "Cut time (2/2)",
+      "frontImage": "media/a413b43305ad7e1125f6ab01a18c2bb81291ca8d16bfba5e3c9d88a33a4ba719.png",
+      "frontImageAlt": "A symbol on a staff"
+    },
+    {
+      "id": "repeat",
+      "frontText": "",
+      "backText": "Repeat sign",
+      "frontImage": "media/0156866055f8d47d872971936d44f202528d1afccd10a9df4b217f972a78935f.png",
+      "frontImageAlt": "A sign at the end of a staff"
+    },
+    {
+      "id": "segno",
+      "frontText": "",
+      "backText": "Segno (go back to this sign)",
+      "frontImage": "media/3961c4df1130db8e4c3ea2bc24c3c96479af1051bd133d61c04bf4d4221eb9a9.png",
+      "frontImageAlt": "A music symbol"
+    },
+    {
+      "id": "coda",
+      "frontText": "",
+      "backText": "Coda (jump to the ending)",
+      "frontImage": "media/684e39f37fcfe06a3de9eaef697c27f98b503ae4eb45e62c8b6df717d74d2f3b.png",
+      "frontImageAlt": "A music symbol"
+    },
+    {
+      "id": "trill",
+      "frontText": "",
+      "backText": "Trill (switch quickly with the note above)",
+      "frontImage": "media/6ad82cbc3489be66fb2b27e5419a47dc1ffba4ec20d880fb40cf7f5081f9127c.png",
+      "frontImageAlt": "A music symbol"
+    }
+  ]
+}

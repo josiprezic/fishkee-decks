@@ -14,6 +14,7 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Astronomy | Constellations, Planets & Moons |
 | Animals | Birds |
 | Human Body | Bones, Organs, Muscles |
+| Music | Reading Music |
 | Art | Famous Paintings |
 | Math | Math Formulas, Multiplication Table, Roman Numerals, Squares & Square Roots |
 | Computer Science | Big-O Complexity, Computer Science History, Git Commands, HTTP Status Codes, macOS Keyboard Shortcuts, Programming Definitions |
@@ -22,6 +23,8 @@ Paintings, bird plates, space photos and body drawings are public domain or CC0;
 
 Maps are drawn from [Natural Earth](https://www.naturalearthdata.com) data, which is in the public domain. Some borders
 are disputed; the maps are simplified for learning and don't express a view on them.
+
+Music symbols are drawn with the open font Bravura; see `Music/SOURCES.md`.
 
 Flags are in the public domain; see `Geography/SOURCES.md`.
 
