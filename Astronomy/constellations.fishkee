@@ -1,0 +1,249 @@
+{
+  "formatVersion": 2,
+  "id": "constellations",
+  "version": 1,
+  "name": "Constellations",
+  "description": "Name the constellation from its star pattern",
+  "presentationEmoji": "✨",
+  "presentationColorHex": "#1D3A8A",
+  "cards": [
+    {
+      "id": "orion",
+      "frontText": "",
+      "backText": "Orion, the Hunter",
+      "frontImage": "media/1c5d19175f946fe10420dce031e23aa50f2fa5e949437c62deaa362877b324a4.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "ursa-major",
+      "frontText": "",
+      "backText": "Ursa Major, the Great Bear",
+      "frontImage": "media/deff912e4adc4739c0a49fbe4df73b289609a04f873d64610b87059c2ae9a3a8.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "ursa-minor",
+      "frontText": "",
+      "backText": "Ursa Minor, the Little Bear",
+      "frontImage": "media/9093b80d5dcb51bd1e51af9aba43ee84062f90e0e1ce292c94e017a89ea44115.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "cassiopeia",
+      "frontText": "",
+      "backText": "Cassiopeia, the Queen",
+      "frontImage": "media/ffcf7b306ab52a20e07aa009b189cfaf5c2997c94d413f59406d9a1f0e768a45.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "cepheus",
+      "frontText": "",
+      "backText": "Cepheus, the King",
+      "frontImage": "media/337fd0cf3cd8da5c5993695d567ecdf837eac50cc2a9283717d3c172862de78e.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "draco",
+      "frontText": "",
+      "backText": "Draco, the Dragon",
+      "frontImage": "media/067d918663c4045d27510efcbb3c948659e8c9f82714ddcb04ae6c47778f7422.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "cygnus",
+      "frontText": "",
+      "backText": "Cygnus, the Swan",
+      "frontImage": "media/c7d81f96789b150ab87425148d405631cd3635658c3c3bfe2545f463b733ad39.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "lyra",
+      "frontText": "",
+      "backText": "Lyra, the Lyre",
+      "frontImage": "media/fb2ec759bb961b4d45dddfded6aaefa2e0a5adeeebef7a01ef816bea31f9fc9e.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "aquila",
+      "frontText": "",
+      "backText": "Aquila, the Eagle",
+      "frontImage": "media/062502e0a25b77e26a843b8169f3c2d4fbceb8aa3aa93d20ae6ffd2a5c678888.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "pegasus",
+      "frontText": "",
+      "backText": "Pegasus, the Winged Horse",
+      "frontImage": "media/097c79d817488f7663889e206748dd73ac35ffa03009e0147dbbc411676c8f6f.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "andromeda",
+      "frontText": "",
+      "backText": "Andromeda, the Princess",
+      "frontImage": "media/b2febdb11a775847b4ed09cd7bd81e1771e314741cb21c324a48d01d68528898.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "perseus",
+      "frontText": "",
+      "backText": "Perseus, the Hero",
+      "frontImage": "media/9f09d0822b7673b383d4603217122b40a8e73c5c1c91735e9e1e7001b33dac8e.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "auriga",
+      "frontText": "",
+      "backText": "Auriga, the Charioteer",
+      "frontImage": "media/91b6ba398d85372b0eb2f2b99930fd672539bdfd91171a9e6004ee6a5da75c30.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "bootes",
+      "frontText": "",
+      "backText": "Boötes, the Herdsman",
+      "frontImage": "media/495cf557b08020ad2323a2a7a9b29e163cbd74b66258cf1f3d0eb044ed0101fb.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "corona-borealis",
+      "frontText": "",
+      "backText": "Corona Borealis, the Northern Crown",
+      "frontImage": "media/c2b433afa3619ad0b9873b5c8928de2d7c3b819d13d44bca3d50d774b21b72a2.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "hercules",
+      "frontText": "",
+      "backText": "Hercules, the Hero",
+      "frontImage": "media/b92fe09e4da94283865893e177ac3aee5553871de15b2d69d773b17d66c984cc.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "ophiuchus",
+      "frontText": "",
+      "backText": "Ophiuchus, the Serpent Bearer",
+      "frontImage": "media/711b424f826345f239ee8854ce4a64e0c3c3c74585b8c3a23adc301a1ae66b3a.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "delphinus",
+      "frontText": "",
+      "backText": "Delphinus, the Dolphin",
+      "frontImage": "media/a056d0e442818c6c3a139efb81e2ae8d10a530415d278b3674c28c360fdcf71b.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "canis-major",
+      "frontText": "",
+      "backText": "Canis Major, the Great Dog",
+      "frontImage": "media/137d685dc9843d1f4173ff42333a25e105b452281bbbe9dd20fc40af6e4c0c0c.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "corvus",
+      "frontText": "",
+      "backText": "Corvus, the Crow",
+      "frontImage": "media/945de7b5baa542142b0d8253f25377c310ef505e68e0aaae1d3f9c2f89274b9d.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "centaurus",
+      "frontText": "",
+      "backText": "Centaurus, the Centaur",
+      "frontImage": "media/cb3b9bc72091abf2d6c74af9a9cb901235e693bba717b6177bcffb8dbac6a2f4.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "crux",
+      "frontText": "",
+      "backText": "Crux, the Southern Cross",
+      "frontImage": "media/8f64e7b7b1b78a7f65c21714a15f947d88abe99af2cc20cae69b831765aee0ed.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "aries",
+      "frontText": "",
+      "backText": "Aries, the Ram",
+      "frontImage": "media/72772ee79b757e96d633088d2636b73904a52663dba18d5358577eb4853e3a63.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "taurus",
+      "frontText": "",
+      "backText": "Taurus, the Bull",
+      "frontImage": "media/9150736d7c80d49fc82972cbb81c448b8620c8422fb3186e68d571868f5e0dc1.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "gemini",
+      "frontText": "",
+      "backText": "Gemini, the Twins",
+      "frontImage": "media/64d61825aabe673e3933079cf39b4a88ea96b7e88f69671520c94919e8c3b680.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "cancer",
+      "frontText": "",
+      "backText": "Cancer, the Crab",
+      "frontImage": "media/3db431d8aa9cc5d8c563c9000278bdeefbb6f012a67b6fda435f6d42e6077eda.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "leo",
+      "frontText": "",
+      "backText": "Leo, the Lion",
+      "frontImage": "media/964f6d57a033dc2b26d3016ff0e524784352ab0cfebd4631c18b0f609e02822e.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "virgo",
+      "frontText": "",
+      "backText": "Virgo, the Maiden",
+      "frontImage": "media/ee8ed12fc924cca769c7f732cde3f25d95e1edade8ba6dcfa51a073be33b3627.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "libra",
+      "frontText": "",
+      "backText": "Libra, the Scales",
+      "frontImage": "media/9b1cbdda2123e9886d505d371ff60a01d761f12682ae1d3ce8fc8fe0ad11dd68.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "scorpius",
+      "frontText": "",
+      "backText": "Scorpius, the Scorpion",
+      "frontImage": "media/e129d0da80daeeaad7cb8775919f3304ebd6535175704a45acacc46e149c19f2.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "sagittarius",
+      "frontText": "",
+      "backText": "Sagittarius, the Archer",
+      "frontImage": "media/8146d3faa06dc5f48be158320b7d019299a38948f62435b3274d27e41cb956bd.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "capricornus",
+      "frontText": "",
+      "backText": "Capricornus, the Sea Goat",
+      "frontImage": "media/a1b3a204d5f97aba0c0d8d9452ca25d4b32ae04aca1c0636e04c3bf099bbccb0.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "aquarius",
+      "frontText": "",
+      "backText": "Aquarius, the Water Bearer",
+      "frontImage": "media/ac6d8f96858482754c3494353621b89b77962cc7f64dd7e4e7b28367b3051b26.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    },
+    {
+      "id": "pisces",
+      "frontText": "",
+      "backText": "Pisces, the Fishes",
+      "frontImage": "media/034c90a684af60e64bf6ad3d99ae8d5e3ff9115c702873fb9cb33eb94260bf17.jpg",
+      "frontImageAlt": "Star pattern of one constellation on a night sky"
+    }
+  ]
+}

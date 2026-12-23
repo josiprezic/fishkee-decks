@@ -11,7 +11,7 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Geography | Africa on the Map, African Capitals, Asia on the Map, Asian Capitals, Continents, Europe on the Map, European Capitals, Flags of Africa, Flags of Asia, Flags of Europe, Flags of Oceania, Flags of the Americas, North & Central American Capitals, Oceania Capitals, South America Countries, South American Capitals, The Americas on the Map, US States & Capitals, US States on the Map |
 | Chemistry | Common Ions & Charges, Periodic Table Atomic Numbers, Periodic Table |
 | Physics | Physical Constants, SI Units |
-| Astronomy | Planets & Moons |
+| Astronomy | Constellations, Planets & Moons |
 | Human Body | Bones, Organs, Muscles |
 | Art | Famous Paintings |
 | Math | Math Formulas, Multiplication Table, Roman Numerals, Squares & Square Roots |
