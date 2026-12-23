@@ -1,0 +1,305 @@
+{
+  "formatVersion": 2,
+  "id": "space-missions",
+  "version": 1,
+  "name": "Space Missions",
+  "description": "Spacecraft, stations and telescopes that made history",
+  "presentationEmoji": "🚀",
+  "presentationColorHex": "#3D4E9E",
+  "cards": [
+    {
+      "id": "sputnik-1",
+      "frontText": "",
+      "backText": "Sputnik 1 (first satellite, 1957)",
+      "frontImage": "media/775aa89e6ef9b973cc46e46ae0c96941aee5b07b4d40b7640dbb44a8038fde2b.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "explorer-1",
+      "frontText": "",
+      "backText": "Explorer 1 (first US satellite, 1958)",
+      "frontImage": "media/8d78eeb87490e8fd2e69696bcffa24e047a56e39b061dc2d0cbf6327c80cf7eb.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "freedom-7",
+      "frontText": "",
+      "backText": "Freedom 7 (first American in space, 1961)",
+      "frontImage": "media/f394559c0477ced8abbc22e3277ee36fee8a954ea27e2d6659d0699ed5c6afe2.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "friendship-7",
+      "frontText": "",
+      "backText": "Friendship 7 (first American in orbit, 1962)",
+      "frontImage": "media/e6dba164e13bdd337c0fd3b89a850362de809c38e1fe71041f52e7f66a87b3bf.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "gemini-4",
+      "frontText": "",
+      "backText": "Gemini 4 (first American spacewalk, 1965)",
+      "frontImage": "media/3db36cd981199389c780d437ab8188b6c152e30b5dca0e94551d57f404f5f070.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "saturn-v",
+      "frontText": "",
+      "backText": "Saturn V (rocket that took people to the Moon)",
+      "frontImage": "media/59ccc99e09ecc07c51dcec997d6c8d44fbfc085381d18254a27622cfe35eae47.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "apollo-8",
+      "frontText": "",
+      "backText": "Apollo 8 (Earthrise, first people around the Moon, 1968)",
+      "frontImage": "media/8c160f485e19dc5fe14380d06edf3de9c673711056f10c4b1b28cd993a02aaab.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "apollo-11",
+      "frontText": "",
+      "backText": "Apollo 11 (first Moon landing, 1969)",
+      "frontImage": "media/aa0921689e0715c6e47c175d37a31509913cfab53cf1b1722403656a6f97b346.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "apollo-13",
+      "frontText": "",
+      "backText": "Apollo 13 (damaged on the way to the Moon, 1970)",
+      "frontImage": "media/6e986420f743bc10441b3ac8e6bd61c5dd87b60873dac5e99f8048fbb9757bd1.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "apollo-17",
+      "frontText": "",
+      "backText": "Apollo 17 (last Apollo Moon landing, 1972)",
+      "frontImage": "media/fa81fb33d46192a27fc10f94de7f75da3537910a8ae66910d58450451a52c042.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "skylab",
+      "frontText": "",
+      "backText": "Skylab (first US space station, 1973)",
+      "frontImage": "media/eff8a235d63b050177cb5d98a5ec521a7da2801fbbd2756228b23f1c7a30a920.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "apollo-soyuz",
+      "frontText": "",
+      "backText": "Apollo-Soyuz (US and Soviet docking, 1975)",
+      "frontImage": "media/bb11e951ef4f1326daf9d0a493e80b86a486b0d758707d265ddc5f2e8529769a.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "space-shuttle",
+      "frontText": "",
+      "backText": "Space Shuttle (flew 1981 to 2011)",
+      "frontImage": "media/7c11c0e3a621cb3f760e1fc15ce8b81ce4e8d5600ee8cf916f3ad5e38d8d5a8a.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "mir",
+      "frontText": "",
+      "backText": "Mir (Soviet and Russian station, 1986 to 2001)",
+      "frontImage": "media/3bccc42d38201da46f12f51a5904aced52b9a9f5a4db09b969511d85750abc4b.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "soyuz",
+      "frontText": "",
+      "backText": "Soyuz (carrying crews since 1967)",
+      "frontImage": "media/a6145ad003483bd5a8fa2bd70e54c2c85f197b7b16ac1d30899d5f917be05085.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "international-space-station",
+      "frontText": "",
+      "backText": "International Space Station (lived in since 2000)",
+      "frontImage": "media/ac7f7930f8a3a27a91fc18b0b4887a756e3d43322f3674e0d543fb51b1e62604.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "crew-dragon",
+      "frontText": "",
+      "backText": "Crew Dragon (first crew in 2020)",
+      "frontImage": "media/09c740678820682ff6e8585f3899caacdb5d54538953252acbc61d7c456bc9fc.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "artemis-i",
+      "frontText": "",
+      "backText": "Artemis I (Moon rocket test flight, 2022)",
+      "frontImage": "media/1e9dc560ddd82b49f16e32239cbc2f656fe813f63a31a1d8f011843d14beb0f6.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "hubble-space-telescope",
+      "frontText": "",
+      "backText": "Hubble Space Telescope (launched 1990)",
+      "frontImage": "media/d8f77dba06098da3d9934d1d5205b60724fa5a393ba5416ccf65ae5ef0df3ab2.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "chandra-x-ray-observatory",
+      "frontText": "",
+      "backText": "Chandra X-ray Observatory (launched 1999)",
+      "frontImage": "media/a90dd6b34fe852895253c27cb8f1e5b25772c9c03fe9c528ae4e0d17f8bdfe48.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "spitzer-space-telescope",
+      "frontText": "",
+      "backText": "Spitzer Space Telescope (infrared telescope, launched 2003)",
+      "frontImage": "media/680fcb1759ddcb307b8a5e141709aca47a9a2a91490a891e77a15fc9b9df060e.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "kepler",
+      "frontText": "",
+      "backText": "Kepler (planet hunter, launched 2009)",
+      "frontImage": "media/db91c2cc86c68c82aefd48e17bc31849aba7a0b225d72bf48f06c37064c9d302.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "james-webb-space-telescope",
+      "frontText": "",
+      "backText": "James Webb Space Telescope (launched 2021)",
+      "frontImage": "media/a26952b112db8ae96b15caa9ee8a2850dce97a85fd2b5c8cebf939659b491397.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "pioneer-10",
+      "frontText": "",
+      "backText": "Pioneer 10 (first to fly past Jupiter, 1973)",
+      "frontImage": "media/1dfb268074501362d733459beda5e25449ab390397d9053510de05a5baa1b1b6.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "voyager",
+      "frontText": "",
+      "backText": "Voyager (two probes, launched 1977)",
+      "frontImage": "media/abb158529e50257fc05824453374c026169a00c6daf7de35aad575d482abcaff.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "magellan",
+      "frontText": "",
+      "backText": "Magellan (mapped Venus, 1990 to 1994)",
+      "frontImage": "media/5ab696b3acf8ccccf15249c4c4822cd4788d85fb7dfe0f6130eb1bbf86892601.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "galileo",
+      "frontText": "",
+      "backText": "Galileo (orbited Jupiter, 1995 to 2003)",
+      "frontImage": "media/a9e11e76924e00afcceff7874ce26383cbdf79526414f93c4b00f6b113d0917b.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "cassini",
+      "frontText": "",
+      "backText": "Cassini (orbited Saturn, 2004 to 2017)",
+      "frontImage": "media/1f5fd871b1dc77720bf873697f05ddfe204bb852ffb904769fd64e30adc9e9d0.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "dawn",
+      "frontText": "",
+      "backText": "Dawn (visited Vesta and Ceres)",
+      "frontImage": "media/e556d0f0b7113cbbd6c1b238b3eb64cf85d13d06a3b79acfb7804118363d755d.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "new-horizons",
+      "frontText": "",
+      "backText": "New Horizons (flew past Pluto, 2015)",
+      "frontImage": "media/46cfb97a2ee3a5ec16b803363deb99bda3cbb00ff58d2004b4fe2e1d0a980167.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "juno",
+      "frontText": "",
+      "backText": "Juno (orbiting Jupiter since 2016)",
+      "frontImage": "media/9bc1af7a5254f15a55e512be8a8e0e1d7e17960fb37e1f788e5b1d1256b0314e.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "lunar-reconnaissance-orbiter",
+      "frontText": "",
+      "backText": "Lunar Reconnaissance Orbiter (mapping the Moon since 2009)",
+      "frontImage": "media/46e36f88ff435b84809c4f5983c17ddd16876cf7fed445e5fae4a635485f0d46.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "europa-clipper",
+      "frontText": "",
+      "backText": "Europa Clipper (on its way to a moon of Jupiter)",
+      "frontImage": "media/c8044c7cca2922253db4763cdb54e6b527bc400e0d3c70180e8e9c3817edaefe.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "parker-solar-probe",
+      "frontText": "",
+      "backText": "Parker Solar Probe (flies closest to the Sun)",
+      "frontImage": "media/0339970de8b65eea6c8f100ba45619dce0e8c1618710b00db8160efaccc9b451.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "osiris-rex",
+      "frontText": "",
+      "backText": "OSIRIS-REx (brought back asteroid samples, 2023)",
+      "frontImage": "media/491d91b89986be8d7eed619c2c5869d2830319ad555d98c152c3377ef953bc09.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "sojourner",
+      "frontText": "",
+      "backText": "Sojourner (first Mars rover, 1997)",
+      "frontImage": "media/42b30442c7757aa609966e68da08f4ec8f1953f11cdcb01bf19d0dacbf823883.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "spirit-and-opportunity",
+      "frontText": "",
+      "backText": "Spirit and Opportunity (twin Mars rovers, 2004)",
+      "frontImage": "media/96e2cc0d401ef861613a9f09c48c0854e41b0eebf0b78577b50af815eda4bcaf.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "mars-reconnaissance-orbiter",
+      "frontText": "",
+      "backText": "Mars Reconnaissance Orbiter (orbiting Mars since 2006)",
+      "frontImage": "media/f8a05817f95871637e48b13fca3f47996170e85f403160c1a7ecf23d58b90eed.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "curiosity",
+      "frontText": "",
+      "backText": "Curiosity (Mars rover, landed 2012)",
+      "frontImage": "media/0a33ad55199b926ebdbf2a88b49e9ae3c38ce53c9e7facfa8d485ce076776642.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "insight",
+      "frontText": "",
+      "backText": "InSight (Mars lander, listened for quakes, 2018)",
+      "frontImage": "media/ecbd088a5509a92f52822de7fc88094dfe9bfcf37c5d1206119434d6ef1749a0.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "perseverance",
+      "frontText": "",
+      "backText": "Perseverance (Mars rover, landed 2021)",
+      "frontImage": "media/d4a16d10e0a9da5eda94b9ab07a9e59cf02742e253aa91f3d670a053fde25a9e.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    },
+    {
+      "id": "ingenuity",
+      "frontText": "",
+      "backText": "Ingenuity (first helicopter on Mars, 2021)",
+      "frontImage": "media/392c40bbc9ccb7a8c64f057f8e3fc1df6bb2dd8f2fdf6d77dccba240e294fe2f.jpg",
+      "frontImageAlt": "Picture of a space mission"
+    }
+  ]
+}
