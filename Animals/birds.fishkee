@@ -1,0 +1,319 @@
+{
+  "formatVersion": 2,
+  "id": "birds",
+  "version": 1,
+  "name": "Birds",
+  "description": "Recognize birds in the famous paintings by John James Audubon",
+  "presentationEmoji": "🦉",
+  "presentationColorHex": "#8A6D3B",
+  "cards": [
+    {
+      "id": "american-flamingo",
+      "frontText": "",
+      "backText": "American Flamingo",
+      "frontImage": "media/074d235d276dd7b12091be143dda1138f73c8c621bf872decca5b860b6179af4.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "bald-eagle",
+      "frontText": "",
+      "backText": "Bald Eagle",
+      "frontImage": "media/1881ec15c9d2cbf182c5bfdb9fcdbc571774572c1f7730f3f649efa7854b12ab.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "snowy-owl",
+      "frontText": "",
+      "backText": "Snowy Owl",
+      "frontImage": "media/f468b533e3dff218e450d9a0fd5323a71ffdd97b6d6a4a3e3f25c00be86dbf49.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "barn-owl",
+      "frontText": "",
+      "backText": "Barn Owl",
+      "frontImage": "media/0216843ebfc09e0b7026b9ab0283881f6ccf0b945468c878f597febe9403dc42.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "great-horned-owl",
+      "frontText": "",
+      "backText": "Great Horned Owl",
+      "frontImage": "media/7ef3c4c75b02480b24a9b2453a69fa7ec56702f948301f389d09e46e2be2660a.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "great-blue-heron",
+      "frontText": "",
+      "backText": "Great Blue Heron",
+      "frontImage": "media/42cd649fbb60c8893f26e2408a1d706b549fe7bff08b690febdc52a4accea2af.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "snowy-egret",
+      "frontText": "",
+      "backText": "Snowy Egret",
+      "frontImage": "media/121183028b10ffe0cf1206726dea4db820b12b7710b757e70c62f21384128d53.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "brown-pelican",
+      "frontText": "",
+      "backText": "Brown Pelican",
+      "frontImage": "media/d5f36137212c32e1cc7477ea3640c6a1de2d7ec35b67c0cabc16b44cc508b180.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "american-white-pelican",
+      "frontText": "",
+      "backText": "American White Pelican",
+      "frontImage": "media/727b681ded907b01f0fd3f92a2a2705ca86c84393e0b957bdc2bde340974249f.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "atlantic-puffin",
+      "frontText": "",
+      "backText": "Atlantic Puffin",
+      "frontImage": "media/d42ccc28744d6ea7e955b66a69b176e7be00ac87ac200f6a470a4f4845dee215.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "blue-jay",
+      "frontText": "",
+      "backText": "Blue Jay",
+      "frontImage": "media/99dd52ef21d43527b5f5a1e5d4e06768f48a79fb98d72d9c9ed02772ab8090eb.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "northern-cardinal",
+      "frontText": "",
+      "backText": "Northern Cardinal",
+      "frontImage": "media/b127535452f98447c78f654fac4e159fc78d85df46e210aaabc88a28ddc3384a.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "american-robin",
+      "frontText": "",
+      "backText": "American Robin",
+      "frontImage": "media/a319fc52dd32de8e1372580787933ae5066b5ba6365dade3afa2ad64d464b5d6.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "northern-mockingbird",
+      "frontText": "",
+      "backText": "Northern Mockingbird",
+      "frontImage": "media/2be9576c4947c89f30d3fde77a5d258448289de5d6f64cf053f63a43a9b9fdeb.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "roseate-spoonbill",
+      "frontText": "",
+      "backText": "Roseate Spoonbill",
+      "frontImage": "media/dd72b871d41274c4941c18e26753bc37e37ff436e753aaf969ce516f8ce8c12b.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "carolina-parakeet",
+      "frontText": "",
+      "backText": "Carolina Parakeet",
+      "frontImage": "media/08d1d858e9f9ac7b24307e1a69a41570d7d5ead9f0b90fd81cd5e3801e32cfcc.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "ivory-billed-woodpecker",
+      "frontText": "",
+      "backText": "Ivory-billed Woodpecker",
+      "frontImage": "media/4e45669802d4ead6219ea7a85475fea3b1d7fdc43613ae3386547eb734023c17.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "pileated-woodpecker",
+      "frontText": "",
+      "backText": "Pileated Woodpecker",
+      "frontImage": "media/44e993108e1a49b684a9d2b2df6282882793a9aa5dfd7b2d75fd3c8e418b023e.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "belted-kingfisher",
+      "frontText": "",
+      "backText": "Belted Kingfisher",
+      "frontImage": "media/907a4326896547cec1c9a0ce8701551278140845ab2e483fd67553eb5f2b25d8.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "wood-duck",
+      "frontText": "",
+      "backText": "Wood Duck",
+      "frontImage": "media/74c873f9306e5c51d059761abbfda2de9144e304844988412e714830029a9360.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "mallard",
+      "frontText": "",
+      "backText": "Mallard",
+      "frontImage": "media/26e970ec6786c4f0000aaea58eec86f8908e43b0069112db17628d08b77b3171.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "canada-goose",
+      "frontText": "",
+      "backText": "Canada Goose",
+      "frontImage": "media/12a64228ce038d6b2d46561367d5c441887f36695ccf9056237a70c282db9853.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "trumpeter-swan",
+      "frontText": "",
+      "backText": "Trumpeter Swan",
+      "frontImage": "media/9185343f679acac26f3996126dabc8dd2371c691444668cf0e0058b15b98368e.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "osprey",
+      "frontText": "",
+      "backText": "Osprey",
+      "frontImage": "media/2791cd776b5628ff2e877260ecc7febfde5428893f4f3bef18726cb032097100.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "peregrine-falcon",
+      "frontText": "",
+      "backText": "Peregrine Falcon",
+      "frontImage": "media/357328cce7d911567d43ffd42d05e7b9f94d3d7b5a55c8deee24bee3919c65f2.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "common-raven",
+      "frontText": "",
+      "backText": "Common Raven",
+      "frontImage": "media/e07457a61d8aa06e388dd2bf1ed7ed60f26ccdad0e6c3288be3a9f563ca8dcb9.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "magpie",
+      "frontText": "",
+      "backText": "Magpie",
+      "frontImage": "media/444a5730fb9c5f7b9fb048f8805fcceb56135609e7881c169cf9b6835c285532.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "barn-swallow",
+      "frontText": "",
+      "backText": "Barn Swallow",
+      "frontImage": "media/e14935302d460c2fcf4749d50df7e1bdaf58e1b590d4875ef43f672552522dee.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "baltimore-oriole",
+      "frontText": "",
+      "backText": "Baltimore Oriole",
+      "frontImage": "media/8b5c456114f7f398acb8d6f036b6e50ae8197146b708da4fd9612c652b27c63e.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "ruby-throated-hummingbird",
+      "frontText": "",
+      "backText": "Ruby-throated Hummingbird",
+      "frontImage": "media/2692c39ec360068b272592a3b63e75a4430d10ae20e6a69c565c342b5565c684.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "american-avocet",
+      "frontText": "",
+      "backText": "American Avocet",
+      "frontImage": "media/324972ef43a436a260147a015d3bc6e177913b8b010792207a9e97b01e81cfe5.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "whooping-crane",
+      "frontText": "",
+      "backText": "Whooping Crane",
+      "frontImage": "media/593daaa118925e88fe109ee332743ff5f504b536e137bf73d1378f5285a9cd03.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "scarlet-ibis",
+      "frontText": "",
+      "backText": "Scarlet Ibis",
+      "frontImage": "media/4b85a91f0dc97512da169017c4f11111793eb53a396a9150cb84026b159878d1.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "magnificent-frigatebird",
+      "frontText": "",
+      "backText": "Magnificent Frigatebird",
+      "frontImage": "media/bd5b67ee324bae9342ad3b0953eb9b5d7988d91cf685659bdc0d0c7d4a91cd8b.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "common-loon",
+      "frontText": "",
+      "backText": "Common Loon",
+      "frontImage": "media/4bc72e9ec91c94d28a747947754d3994b4812a095390d931b83b4cbf366a6538.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "wild-turkey",
+      "frontText": "",
+      "backText": "Wild Turkey",
+      "frontImage": "media/ce61251b6b263b66c63782ef275086bc71ec6230fe27c44f3a3323772739a6ba.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "great-auk",
+      "frontText": "",
+      "backText": "Great Auk",
+      "frontImage": "media/09ee1855afcfee98055522058b21781eaa29d2d19080067133defd972acf82de.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "golden-eagle",
+      "frontText": "",
+      "backText": "Golden Eagle",
+      "frontImage": "media/79f5c0341209742c5ed602b7ca292f6203a6cce5ffcae40a83669f778d1a8868.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "cedar-waxwing",
+      "frontText": "",
+      "backText": "Cedar Waxwing",
+      "frontImage": "media/ab53e3fb84db45c750dda3bfdd977776de546b7e6e738bdd670d9fe9fc84f239.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "american-goldfinch",
+      "frontText": "",
+      "backText": "American Goldfinch",
+      "frontImage": "media/0426ea6769e4efcba0e5e3b6a98c80e14c7fea0c2ced68c7722198a3f4db3982.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "passenger-pigeon",
+      "frontText": "",
+      "backText": "Passenger Pigeon",
+      "frontImage": "media/946615c56824c5144ef1c8cf03d44373ddbdca183c5ebe6034fce725e6e3e104.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "california-condor",
+      "frontText": "",
+      "backText": "California Condor",
+      "frontImage": "media/b87337357fc46c0813060eb9b8e999f1b8d3756409c5c6f07db675f8d4487e4f.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "king-eider",
+      "frontText": "",
+      "backText": "King Eider",
+      "frontImage": "media/3c38b626d11cfaf37943aae07f2c31b6a52135a7c3c1cae7a6d7a0493297ffa4.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    },
+    {
+      "id": "rose-breasted-grosbeak",
+      "frontText": "",
+      "backText": "Rose-breasted Grosbeak",
+      "frontImage": "media/d2aa89bcbdc8a55fa56ea054c29ffca5e16a036293b535c9cc4d7aea55989b8c.jpg",
+      "frontImageAlt": "Old painting of a bird"
+    }
+  ]
+}
