@@ -8,6 +8,7 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Collection | Decks |
 |---|---|
 | Languages | Dutch Basics, French Basics, German Basics, German Numbers & Time, Italian Basics, Italian Food & Drink, Japanese Basics, Polish Basics, Portuguese Basics, Spanish Basics, Spanish Travel Phrases |
+| Food | Fruits & Vegetables |
 | Geography | Africa on the Map, African Capitals, Asia on the Map, Asian Capitals, Continents, Europe on the Map, European Capitals, Flags of Africa, Flags of Asia, Flags of Europe, Flags of Oceania, Flags of the Americas, North & Central American Capitals, Oceania Capitals, South America Countries, South American Capitals, The Americas on the Map, US States & Capitals, US States on the Map, World Landmarks |
 | Chemistry | Common Ions & Charges, Periodic Table Atomic Numbers, Periodic Table |
 | Physics | Physical Constants, SI Units |
@@ -19,7 +20,7 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Math | Math Formulas, Multiplication Table, Roman Numerals, Squares & Square Roots |
 | Computer Science | Big-O Complexity, Computer Science History, Git Commands, HTTP Status Codes, macOS Keyboard Shortcuts, Programming Definitions |
 
-Paintings, animal photos, bird plates, space photos and body drawings are public domain or CC0; see `Animals/SOURCES.md`, `Art/SOURCES.md`, `Astronomy/SOURCES.md` and `Human Body/SOURCES.md`.
+Paintings, animal photos, bird plates, space photos, food photos and body drawings are public domain or CC0; see `Animals/SOURCES.md`, `Art/SOURCES.md`, `Astronomy/SOURCES.md`, `Food/SOURCES.md` and `Human Body/SOURCES.md`.
 
 Maps are drawn from [Natural Earth](https://www.naturalearthdata.com) data, which is in the public domain. Some borders
 are disputed; the maps are simplified for learning and don't express a view on them.

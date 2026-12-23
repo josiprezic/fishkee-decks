@@ -1,0 +1,368 @@
+{
+  "formatVersion": 2,
+  "id": "fruits-vegetables",
+  "version": 1,
+  "name": "Fruits & Vegetables",
+  "description": "Recognize fruits and vegetables from photos",
+  "presentationEmoji": "🥝",
+  "presentationColorHex": "#5E9E3E",
+  "cards": [
+    {
+      "id": "dragon-fruit",
+      "frontText": "",
+      "backText": "Dragon Fruit",
+      "frontImage": "media/3cd441fc46d1db6330da3f3ef919c18938d442007e5fb3290448fc51159b44ff.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "mango",
+      "frontText": "",
+      "backText": "Mango",
+      "frontImage": "media/cc9611850df9216e1fe0075b31bf6e51e881475c9bc0f9aba7d633c6b9dfa568.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "papaya",
+      "frontText": "",
+      "backText": "Papaya",
+      "frontImage": "media/45e6f81a0037f57f8c116055a38eefbf87154f183eceefc806b1665c0b650881.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "pomegranate",
+      "frontText": "",
+      "backText": "Pomegranate",
+      "frontImage": "media/f7385ec658ac687f36a29f1af647f3b47eefddde4135330b17df4e41119a06ee.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "fig",
+      "frontText": "",
+      "backText": "Fig",
+      "frontImage": "media/d1e957f0e80a96ad547ed0ed8dc8369a6620e46a04e2de8f1844e9b5edc98609.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "kiwi",
+      "frontText": "",
+      "backText": "Kiwi",
+      "frontImage": "media/2cdbe7afc7b6f32a1b9311e717246d267aa688ca9a23d866574d8881c076f75a.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "lychee",
+      "frontText": "",
+      "backText": "Lychee",
+      "frontImage": "media/353816bd1c7efc4034a109eb5226021f2c5f22f9feefe3d753cea8cd76a3d193.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "rambutan",
+      "frontText": "",
+      "backText": "Rambutan",
+      "frontImage": "media/9b811ffd8a6e6e8c481c054ab4ba7dca1fb97536e2f7aa7a98acc28ec369e55f.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "star-fruit",
+      "frontText": "",
+      "backText": "Star Fruit",
+      "frontImage": "media/e2119b2b1ad8cfc1c82e2e0209c70ac46dca13fa56d86cfa06982a015773f7f6.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "durian",
+      "frontText": "",
+      "backText": "Durian",
+      "frontImage": "media/c015551106085b0c04e804ea767d915c18f33e3994631916eba3dce4bd38b0ec.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "jackfruit",
+      "frontText": "",
+      "backText": "Jackfruit",
+      "frontImage": "media/b5cecd312cd3d03a25ff59c441e97c177f4798fbdab0ed56030cc7b5facdc59e.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "persimmon",
+      "frontText": "",
+      "backText": "Persimmon",
+      "frontImage": "media/afbaa456d88abacff9b3162bea9783b8fc931f7e3cc70f03387036277ea17d0a.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "guava",
+      "frontText": "",
+      "backText": "Guava",
+      "frontImage": "media/52f3dd62d205bb10f17b051e0a6e770654142f085b2eed65ebe9ca82706c078f.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "coconut",
+      "frontText": "",
+      "backText": "Coconut",
+      "frontImage": "media/b64308baedf70e056077b7c7623cfaff2a2f51038d331e365a49be8527a8775b.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "pineapple",
+      "frontText": "",
+      "backText": "Pineapple",
+      "frontImage": "media/c569030b036e2953035288e5cb56f92696f6eda3ae82a70a766bc821b882f391.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "avocado",
+      "frontText": "",
+      "backText": "Avocado",
+      "frontImage": "media/5ae726611bc6548dc5f998c228fdc849902f6c87aa36c08c9d9b84081ba70acb.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "blackberry",
+      "frontText": "",
+      "backText": "Blackberry",
+      "frontImage": "media/a28b626ba429bae8dd8f55dff2d53b4134423a358a5703fc3f2c528397aa84e2.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "raspberry",
+      "frontText": "",
+      "backText": "Raspberry",
+      "frontImage": "media/d05a7d634eab017a8a580adfef90becf143e991f1b06c937ebb96926e383197f.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "blueberry",
+      "frontText": "",
+      "backText": "Blueberry",
+      "frontImage": "media/acd5ae4166fa97fb96d2cb88b02fd4ddd74623dd419ffa680605a49f4b2598f3.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "redcurrant",
+      "frontText": "",
+      "backText": "Redcurrant",
+      "frontImage": "media/f82e46d47d755854ca2213db9f507bd4146b5d41d26702623e4a96613f1a31e9.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "quince",
+      "frontText": "",
+      "backText": "Quince",
+      "frontImage": "media/ffd12cb9fa63244f9939f7151b5401949fe2ad2d08b19c44f6c95d80c218779a.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "apricot",
+      "frontText": "",
+      "backText": "Apricot",
+      "frontImage": "media/5be7bafb311b4d5b68cf28ce3fda015139b2615f20dbf180f86285321208fb89.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "plum",
+      "frontText": "",
+      "backText": "Plum",
+      "frontImage": "media/fcae07cc23f992f6a29230539c60a3ff39c45c61524a143d26251de9f7cfd23c.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "cherry",
+      "frontText": "",
+      "backText": "Cherry",
+      "frontImage": "media/4102e88b24be8b75917be006695bdbe1ba36d94ca62cfe4898c0a66478ddf72f.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "watermelon",
+      "frontText": "",
+      "backText": "Watermelon",
+      "frontImage": "media/372e1ed29b6ebf8bfcfaad7a9c3f7674b355d2ce2c1761121878ab53b6ff6df9.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "grapefruit",
+      "frontText": "",
+      "backText": "Grapefruit",
+      "frontImage": "media/c7034056137a4a5aeecf26612e65e9c88e9de585e8595c9383e141d02bc9f2cc.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "lime",
+      "frontText": "",
+      "backText": "Lime",
+      "frontImage": "media/fd615f9d85c679cd51dafaf57b2e867922fdb62313d57efc6ac9a83b7e7d5c69.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "artichoke",
+      "frontText": "",
+      "backText": "Artichoke",
+      "frontImage": "media/8e3a2738e994eefd8510e32403bac1fa60956a01e2836ee1964117f3b8b66170.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "asparagus",
+      "frontText": "",
+      "backText": "Asparagus",
+      "frontImage": "media/231c030109e389ab3ff9daf081c8903c026ebef3e0132ca00348f9fb450402b1.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "eggplant",
+      "frontText": "",
+      "backText": "Eggplant",
+      "frontImage": "media/4394d83d425cf0cb3a83c7f4c7896a3b91d23eb422f18d4abe7916af8e4f1584.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "beetroot",
+      "frontText": "",
+      "backText": "Beetroot",
+      "frontImage": "media/16e3def04a9d871cfae69b8fc4cc0c7bb47949935b631453bd97f45061f48a14.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "broccoli",
+      "frontText": "",
+      "backText": "Broccoli",
+      "frontImage": "media/3bb814df13a50ebad37093b9d648e3d8a34c6edfcfc9537d46e1c7fc4ed606c9.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "romanesco",
+      "frontText": "",
+      "backText": "Romanesco",
+      "frontImage": "media/1d5f7a687331187449ebffc3957563b66566df19b81e12d0e17266f1f52287f9.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "brussels-sprouts",
+      "frontText": "",
+      "backText": "Brussels Sprouts",
+      "frontImage": "media/8f0a1f3bcfd5ca42150f650c6a0a2a17c35d89dd0b20e19ff2b24d7380f2de5b.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "cauliflower",
+      "frontText": "",
+      "backText": "Cauliflower",
+      "frontImage": "media/56568385536dc3b5ead37fc75d2f8ec1bb11e2f98f5871db367e6e97bb5b1392.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "kohlrabi",
+      "frontText": "",
+      "backText": "Kohlrabi",
+      "frontImage": "media/18bf17805e131d95c7835da2e98505b1aec019c7376d6dbd40ba9dfa1a6a52a1.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "leek",
+      "frontText": "",
+      "backText": "Leek",
+      "frontImage": "media/e43eb958ffa14882bafb61b3cf92c0e9007f0af65afd31b407618e0477ef3f76.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "okra",
+      "frontText": "",
+      "backText": "Okra",
+      "frontImage": "media/fabb8216a561a969884d6b83c086ac7b65c6cec6e2151b7a32b284290f0359f5.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "fennel",
+      "frontText": "",
+      "backText": "Fennel",
+      "frontImage": "media/05e2c41c830e12fc909d1140e497b6685ec058aa41d3261286a443cf351d4b31.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "radish",
+      "frontText": "",
+      "backText": "Radish",
+      "frontImage": "media/a0dc398236a28dae2fe06ac39f1403638b70cbad8a443a1e75aa170b2855a8da.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "turnip",
+      "frontText": "",
+      "backText": "Turnip",
+      "frontImage": "media/4db41f1ff568cae188531495d4f4b6372f61ce19a7f3434f782f05f3a26aae9f.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "parsnip",
+      "frontText": "",
+      "backText": "Parsnip",
+      "frontImage": "media/2c834b9017a6c684ffad02dcd9b8501d2fd918f0dcce05f27f525c74d43fd435.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "celery",
+      "frontText": "",
+      "backText": "Celery",
+      "frontImage": "media/70a70dd56dff027a1f206a4774c14f8dccb7cf35563e98c7553815a40b055744.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "zucchini",
+      "frontText": "",
+      "backText": "Zucchini",
+      "frontImage": "media/57900dc3da1f2d10770d7c53e107df93906a5869a550dc38a463ac935b5f677b.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "pumpkin",
+      "frontText": "",
+      "backText": "Pumpkin",
+      "frontImage": "media/7001ccf308a832795ec32a9c6e7be09d6833307c58654789cab48cf6c4025ed6.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "butternut-squash",
+      "frontText": "",
+      "backText": "Butternut Squash",
+      "frontImage": "media/4c968f575ae37f1e44745005e320f3fa781732b6d825edda0ca44ebdf71a3e73.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "sweet-potato",
+      "frontText": "",
+      "backText": "Sweet Potato",
+      "frontImage": "media/189863bf08b169aff821238ebad4c7e1e6c8fb8ff1a9ed34091c8cf479e1c9dc.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "chard",
+      "frontText": "",
+      "backText": "Chard",
+      "frontImage": "media/5a04c6d5dd331d802c16e79946aa29e2974b8134b9ee7549995bd4b5ecd620bc.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "ginger",
+      "frontText": "",
+      "backText": "Ginger",
+      "frontImage": "media/33fdb9519cdfca4d6339c9b7ed26ed3e9f4944a39b06e373c874b3c178314e94.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "garlic",
+      "frontText": "",
+      "backText": "Garlic",
+      "frontImage": "media/0af6ed8b0b3c45903f93a0028e822254dc21857ae23d0bf499f570fe4852d4b6.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    },
+    {
+      "id": "kale",
+      "frontText": "",
+      "backText": "Kale",
+      "frontImage": "media/36ee977bd4ed72760e955f47cc371a574d310e16ec122d45f23743df39c4ecb1.jpg",
+      "frontImageAlt": "Photo of a fruit or vegetable"
+    }
+  ]
+}
