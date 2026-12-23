@@ -8,7 +8,7 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Collection | Decks |
 |---|---|
 | Languages | Dutch Basics, French Basics, German Basics, German Numbers & Time, Italian Basics, Italian Food & Drink, Japanese Basics, Polish Basics, Portuguese Basics, Spanish Basics, Spanish Travel Phrases |
-| Geography | Africa on the Map, African Capitals, Asia on the Map, Asian Capitals, Continents, Europe on the Map, European Capitals, Flags of Africa, Flags of Asia, Flags of Europe, Flags of Oceania, Flags of the Americas, North & Central American Capitals, Oceania Capitals, South America Countries, South American Capitals, The Americas on the Map, US States & Capitals, US States on the Map |
+| Geography | Africa on the Map, African Capitals, Asia on the Map, Asian Capitals, Continents, Europe on the Map, European Capitals, Flags of Africa, Flags of Asia, Flags of Europe, Flags of Oceania, Flags of the Americas, North & Central American Capitals, Oceania Capitals, South America Countries, South American Capitals, The Americas on the Map, US States & Capitals, US States on the Map, World Landmarks |
 | Chemistry | Common Ions & Charges, Periodic Table Atomic Numbers, Periodic Table |
 | Physics | Physical Constants, SI Units |
 | Astronomy | Constellations, Planets & Moons |
@@ -26,7 +26,7 @@ are disputed; the maps are simplified for learning and don't express a view on t
 
 Music symbols are drawn with the open font Bravura; see `Music/SOURCES.md`.
 
-Flags are in the public domain; see `Geography/SOURCES.md`.
+Flags are in the public domain and landmark photos are public domain or CC0; see `Geography/SOURCES.md`.
 
 ## Contributing
 

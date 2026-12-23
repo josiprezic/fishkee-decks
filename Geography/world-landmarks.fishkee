@@ -1,0 +1,305 @@
+{
+  "formatVersion": 2,
+  "id": "world-landmarks",
+  "version": 1,
+  "name": "World Landmarks",
+  "description": "Recognize famous buildings and places",
+  "presentationEmoji": "🗽",
+  "presentationColorHex": "#E07A2F",
+  "cards": [
+    {
+      "id": "colosseum",
+      "frontText": "",
+      "backText": "Colosseum (Rome)",
+      "frontImage": "media/1f3d8afebe430fe8733a9f1c18584aa8d365f5c0989119984950abadf5a4c33f.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "eiffel-tower",
+      "frontText": "",
+      "backText": "Eiffel Tower (Paris)",
+      "frontImage": "media/c3831573551f9eb40dcd4ee8baa6b347fcf388b48092301aa9391e7205e6820a.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "leaning-tower-of-pisa",
+      "frontText": "",
+      "backText": "Leaning Tower of Pisa (Italy)",
+      "frontImage": "media/8bea3f58c0961bc7d40f4a12936bef49b49184bef039c9622a3408facfab3e9f.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "big-ben",
+      "frontText": "",
+      "backText": "Big Ben (London)",
+      "frontImage": "media/c2c0eb7113656a7604e7611247ebaaa4de78cf67afef4893a0bb676b9bcb9443.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "tower-bridge",
+      "frontText": "",
+      "backText": "Tower Bridge (London)",
+      "frontImage": "media/bff876bcc6648ea94e9dd4e90c12ad3519a88bd1cc56458c14fb012dfd474d90.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "stonehenge",
+      "frontText": "",
+      "backText": "Stonehenge (England)",
+      "frontImage": "media/784894da071dcbfee47b1fc0d8cbed461d175635a30c95991faf7b19d178e73d.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "great-wall-of-china",
+      "frontText": "",
+      "backText": "Great Wall of China (China)",
+      "frontImage": "media/594c8be0ff5700bcb5477441c03bbd482dcc66d5a57f4f556c38d075662b5d1c.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "petra",
+      "frontText": "",
+      "backText": "Petra (Jordan)",
+      "frontImage": "media/7e526413e66ead0644143bcf55852f1aedfddfd19032f38f82df9051c2c86f52.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "statue-of-liberty",
+      "frontText": "",
+      "backText": "Statue of Liberty (New York)",
+      "frontImage": "media/aeefc893e910a6f24605676d5f9028381f110748d40f8bcc6933f68032522b86.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "sagrada-familia",
+      "frontText": "",
+      "backText": "Sagrada Família (Barcelona)",
+      "frontImage": "media/5e30962984d8485e587b273012526280148b922550b5859dfa797459c79f65ae.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "brandenburg-gate",
+      "frontText": "",
+      "backText": "Brandenburg Gate (Berlin)",
+      "frontImage": "media/87cfdafb32a4ac883dc7a4fd4c9a24b44463e38d3391412ecb61b76d63a561e1.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "trevi-fountain",
+      "frontText": "",
+      "backText": "Trevi Fountain (Rome)",
+      "frontImage": "media/98e699ba7264d48a29e983881d4ba3f620c42512629c0d6be3f6c893e8633766.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "alhambra",
+      "frontText": "",
+      "backText": "Alhambra (Granada, Spain)",
+      "frontImage": "media/cba052af4b7b686e4f5f9de5e39933849812a17275a7dba57e69e0d9a7173524.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "edinburgh-castle",
+      "frontText": "",
+      "backText": "Edinburgh Castle (Scotland)",
+      "frontImage": "media/b8ee68d8e0ee6ccba53aaab9875be6df48cef31030f05075e4099c850e78774c.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "mont-saint-michel",
+      "frontText": "",
+      "backText": "Mont-Saint-Michel (France)",
+      "frontImage": "media/9952045f968186126f8af83edbc92dec377be95b99a18e0bfb1f345a86da73ef.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "fushimi-inari-shrine",
+      "frontText": "",
+      "backText": "Fushimi Inari Shrine (Kyoto)",
+      "frontImage": "media/d87fd433e33071cb3129ff5d1410cf67b03820c338ef4ca49a1edca65657a921.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "borobudur",
+      "frontText": "",
+      "backText": "Borobudur (Indonesia)",
+      "frontImage": "media/595f6af1aad7194cc3bd0f22ddc8be29ce74c583132ae8aa14425748ebe3bf10.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "great-sphinx",
+      "frontText": "",
+      "backText": "Great Sphinx (Giza, Egypt)",
+      "frontImage": "media/d07bb9beb8f523a1c8447f24473ea61b3494e5aefec361f6828e1d377f1bb9a4.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "sydney-opera-house",
+      "frontText": "",
+      "backText": "Sydney Opera House (Australia)",
+      "frontImage": "media/7893f4c3b8867e8c43a02e491eb56713ef4ee9ae894702b0f37bf142327cbef6.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "parthenon",
+      "frontText": "",
+      "backText": "Parthenon (Athens)",
+      "frontImage": "media/f2e8b4021edc863a5be54aca814469bf82a32e01048ab1f7ff955260a44304a7.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "white-house",
+      "frontText": "",
+      "backText": "White House (Washington, D.C.)",
+      "frontImage": "media/299de197dfefb7ef05d5373c9bc3ab08b70b0d970f629d93f89372501b5c2e4e.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "christ-the-redeemer",
+      "frontText": "",
+      "backText": "Christ the Redeemer (Rio de Janeiro)",
+      "frontImage": "media/eabf1e49eb87df0f4f21bb298d010cf5b992a5bc32c5bf449970aca33706e6bd.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "neuschwanstein-castle",
+      "frontText": "",
+      "backText": "Neuschwanstein Castle (Germany)",
+      "frontImage": "media/98c90a3be69d5d0dbc48a1d8262daa4a0f5b6aa724fa354e2fdd22f1ca8dae34.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "saint-basil-s-cathedral",
+      "frontText": "",
+      "backText": "Saint Basil's Cathedral (Moscow)",
+      "frontImage": "media/758640472335a00a54cc2ede0c136b6c0fb74225d44c4fc2bf35f1d428914211.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "notre-dame",
+      "frontText": "",
+      "backText": "Notre-Dame (Paris)",
+      "frontImage": "media/cac8c8928d9c489a845c3212595174f70d41dbe52fe2afa3efb9b3c0db446b21.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "victoria-falls",
+      "frontText": "",
+      "backText": "Victoria Falls (Zambia and Zimbabwe)",
+      "frontImage": "media/86791ab13b4cc2cc64f28eb218fba741278d5a72a2fa566a0a7ef7aa03693a6c.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "niagara-falls",
+      "frontText": "",
+      "backText": "Niagara Falls (Canada and USA)",
+      "frontImage": "media/d8263ed528929eb9ebf9fff7ea6de6bdb312fa2946ff17487026b4d8d7e33915.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "taj-mahal",
+      "frontText": "",
+      "backText": "Taj Mahal (Agra, India)",
+      "frontImage": "media/48a2193687eb258858685051d01a277c9d02fd2e9eecebb36ef7a3bf15a3d86b.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "chichen-itza",
+      "frontText": "",
+      "backText": "Chichén Itzá (Mexico)",
+      "frontImage": "media/9a2c46f03c147bb82b29a8ee2ba580e25eaeac4937353ff11b23b98397765a66.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "forbidden-city",
+      "frontText": "",
+      "backText": "Forbidden City (Beijing)",
+      "frontImage": "media/268fd7e79f1762891ae9459eec24b4684eb83b75713eba52e330c7ca3ec5ff79.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "grand-canyon",
+      "frontText": "",
+      "backText": "Grand Canyon (Arizona)",
+      "frontImage": "media/096339ce1211315072f64e8a7588903bdd708fbcdcade42f620a95b084a57173.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "hagia-sophia",
+      "frontText": "",
+      "backText": "Hagia Sophia (Istanbul)",
+      "frontImage": "media/1fb2064167739a06d8fbb37a795dd824a217044846d495bd77011af47652a1a1.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "mount-rushmore",
+      "frontText": "",
+      "backText": "Mount Rushmore (South Dakota)",
+      "frontImage": "media/1605742880ed6f6b7b77476600b439c1688daf2cdd2d0357f5157d077b06d500.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "table-mountain",
+      "frontText": "",
+      "backText": "Table Mountain (Cape Town)",
+      "frontImage": "media/abed5a02e41c4bb0a39730216fee0f335f3d6f65edf93411793bc13d797f0794.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "angkor-wat",
+      "frontText": "",
+      "backText": "Angkor Wat (Cambodia)",
+      "frontImage": "media/3eabfe4fea3a2c42faf07641cc96aaa5818d63c52587f4f881eb59669134842c.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "pyramids-of-giza",
+      "frontText": "",
+      "backText": "Pyramids of Giza (Egypt)",
+      "frontImage": "media/2e38eac08286a4bca69e208ea3aa1153798e077dd91da64ba2e7bd3bc144abb7.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "arc-de-triomphe",
+      "frontText": "",
+      "backText": "Arc de Triomphe (Paris)",
+      "frontImage": "media/967f51aefe0f55e14a399b74617ad1836f405ba97a8cfbf2404bcda72e1a3411.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "matterhorn",
+      "frontText": "",
+      "backText": "Matterhorn (Switzerland and Italy)",
+      "frontImage": "media/51fb11d499fb87a56ad0e27bf890e0a2f11ffbf95a04af7a0bacf5a8454e6dbb.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "machu-picchu",
+      "frontText": "",
+      "backText": "Machu Picchu (Peru)",
+      "frontImage": "media/c5385837f2b31f045d2f910fcdc1d53bb98d65056c58e8040bebb8e43fb48e15.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "moai",
+      "frontText": "",
+      "backText": "Moai (Easter Island)",
+      "frontImage": "media/bf0edf2189662620506014c372703122d86a13ac533a12d063eff13583d53a98.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "mount-fuji",
+      "frontText": "",
+      "backText": "Mount Fuji (Japan)",
+      "frontImage": "media/a116c7c1c3dd8d5bfb9738dad5ff7dd3772349b6d81d4558370754f615274a4c.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    },
+    {
+      "id": "golden-gate-bridge",
+      "frontText": "",
+      "backText": "Golden Gate Bridge (San Francisco)",
+      "frontImage": "media/2d86462502efa4d9f1e4d901c889cc31fb079738f8a1aa37913398ca6307f27b.jpg",
+      "frontImageAlt": "Photo of a famous landmark"
+    }
+  ]
+}
