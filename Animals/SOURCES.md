@@ -48,3 +48,71 @@ Plates from *The Birds of America* (1827–1838) by John James Audubon, from Wik
 | California Condor | [426 Californian Vulture.jpg](https://commons.wikimedia.org/wiki/File%3A426_Californian_Vulture.jpg) | Public domain |
 | King Eider | [276 King Duck.jpg](https://commons.wikimedia.org/wiki/File%3A276_King_Duck.jpg) | Public domain |
 | Rose-breasted Grosbeak | [127 Rose-breasted Grosbeak.jpg](https://commons.wikimedia.org/wiki/File%3A127_Rose-breasted_Grosbeak.jpg) | Public domain |
+
+# Image sources: Animals
+
+CC0 photos from iNaturalist, cropped and resized.
+
+| Card | File | Licence |
+|---|---|---|
+| Lion | [iNaturalist observation 95286309](https://www.inaturalist.org/observations/95286309) | CC0 |
+| Tiger | [iNaturalist observation 368498398](https://www.inaturalist.org/observations/368498398) | CC0 |
+| Leopard | [iNaturalist observation 108292969](https://www.inaturalist.org/observations/108292969) | CC0 |
+| Cheetah | [iNaturalist observation 295043279](https://www.inaturalist.org/observations/295043279) | CC0 |
+| African Elephant | [iNaturalist observation 9007458](https://www.inaturalist.org/observations/9007458) | CC0 |
+| Giraffe | [iNaturalist observation 68205321](https://www.inaturalist.org/observations/68205321) | CC0 |
+| Zebra | [iNaturalist observation 24376711](https://www.inaturalist.org/observations/24376711) | CC0 |
+| Hippopotamus | [iNaturalist observation 198786138](https://www.inaturalist.org/observations/198786138) | CC0 |
+| White Rhinoceros | [iNaturalist observation 302994169](https://www.inaturalist.org/observations/302994169) | CC0 |
+| Gorilla | [iNaturalist observation 385482795](https://www.inaturalist.org/observations/385482795) | CC0 |
+| Chimpanzee | [iNaturalist observation 198410009](https://www.inaturalist.org/observations/198410009) | CC0 |
+| Orangutan | [iNaturalist observation 220629141](https://www.inaturalist.org/observations/220629141) | CC0 |
+| Ring-tailed Lemur | [iNaturalist observation 67184821](https://www.inaturalist.org/observations/67184821) | CC0 |
+| Kangaroo | [iNaturalist observation 270980698](https://www.inaturalist.org/observations/270980698) | CC0 |
+| Koala | [iNaturalist observation 190585782](https://www.inaturalist.org/observations/190585782) | CC0 |
+| Giant Panda | [iNaturalist observation 290623791](https://www.inaturalist.org/observations/290623791) | CC0 |
+| Red Panda | [iNaturalist observation 406279208](https://www.inaturalist.org/observations/406279208) | CC0 |
+| Polar Bear | [iNaturalist observation 220944810](https://www.inaturalist.org/observations/220944810) | CC0 |
+| Brown Bear | [iNaturalist observation 228535861](https://www.inaturalist.org/observations/228535861) | CC0 |
+| Gray Wolf | [iNaturalist observation 5165451](https://www.inaturalist.org/observations/5165451) | CC0 |
+| Red Fox | [iNaturalist observation 327531235](https://www.inaturalist.org/observations/327531235) | CC0 |
+| Raccoon | [iNaturalist observation 119810642](https://www.inaturalist.org/observations/119810642) | CC0 |
+| Beaver | [iNaturalist observation 370232835](https://www.inaturalist.org/observations/370232835) | CC0 |
+| Sea Otter | [iNaturalist observation 245514925](https://www.inaturalist.org/observations/245514925) | CC0 |
+| Porcupine | [iNaturalist observation 48257102](https://www.inaturalist.org/observations/48257102) | CC0 |
+| Sloth | [iNaturalist observation 175854964](https://www.inaturalist.org/observations/175854964) | CC0 |
+| Giant Anteater | [iNaturalist observation 194927871](https://www.inaturalist.org/observations/194927871) | CC0 |
+| Armadillo | [iNaturalist observation 255903503](https://www.inaturalist.org/observations/255903503) | CC0 |
+| Meerkat | [iNaturalist observation 311141612](https://www.inaturalist.org/observations/311141612) | CC0 |
+| Spotted Hyena | [iNaturalist observation 208631970](https://www.inaturalist.org/observations/208631970) | CC0 |
+| Warthog | [iNaturalist observation 68323681](https://www.inaturalist.org/observations/68323681) | CC0 |
+| Reindeer | [iNaturalist observation 410615648](https://www.inaturalist.org/observations/410615648) | CC0 |
+| Dromedary | [iNaturalist observation 67720143](https://www.inaturalist.org/observations/67720143) | CC0 |
+| Llama | [iNaturalist observation 272769353](https://www.inaturalist.org/observations/272769353) | CC0 |
+| Humpback Whale | [iNaturalist observation 394340231](https://www.inaturalist.org/observations/394340231) | CC0 |
+| Orca | [iNaturalist observation 163442610](https://www.inaturalist.org/observations/163442610) | CC0 |
+| Bottlenose Dolphin | [iNaturalist observation 155425521](https://www.inaturalist.org/observations/155425521) | CC0 |
+| Sea Lion | [iNaturalist observation 147788929](https://www.inaturalist.org/observations/147788929) | CC0 |
+| Komodo Dragon | [iNaturalist observation 363007681](https://www.inaturalist.org/observations/363007681) | CC0 |
+| Sea Turtle | [iNaturalist observation 268847538](https://www.inaturalist.org/observations/268847538) | CC0 |
+| Giant Tortoise | [iNaturalist observation 9836418](https://www.inaturalist.org/observations/9836418) | CC0 |
+| Alligator | [iNaturalist observation 166169637](https://www.inaturalist.org/observations/166169637) | CC0 |
+| Cobra | [iNaturalist observation 213747349](https://www.inaturalist.org/observations/213747349) | CC0 |
+| Poison Dart Frog | [iNaturalist observation 169432](https://www.inaturalist.org/observations/169432) | CC0 |
+| Axolotl | [iNaturalist observation 189999196](https://www.inaturalist.org/observations/189999196) | CC0 |
+| Octopus | [iNaturalist observation 184933472](https://www.inaturalist.org/observations/184933472) | CC0 |
+| Clownfish | [iNaturalist observation 381910764](https://www.inaturalist.org/observations/381910764) | CC0 |
+| Platypus | [iNaturalist observation 345064585](https://www.inaturalist.org/observations/345064585) | CC0 |
+| Tasmanian Devil | [iNaturalist observation 252394685](https://www.inaturalist.org/observations/252394685) | CC0 |
+| Arctic Fox | [iNaturalist observation 22344406](https://www.inaturalist.org/observations/22344406) | CC0 |
+| Hedgehog | [iNaturalist observation 412687955](https://www.inaturalist.org/observations/412687955) | CC0 |
+| Manatee | [iNaturalist observation 258149812](https://www.inaturalist.org/observations/258149812) | CC0 |
+| Chameleon | [iNaturalist observation 110248146](https://www.inaturalist.org/observations/110248146) | CC0 |
+| Green Iguana | [iNaturalist observation 58704129](https://www.inaturalist.org/observations/58704129) | CC0 |
+| Seahorse | [iNaturalist observation 10048474](https://www.inaturalist.org/observations/10048474) | CC0 |
+| Walrus | [iNaturalist observation 173182823](https://www.inaturalist.org/observations/173182823) | CC0 |
+| Moose | [iNaturalist observation 26361046](https://www.inaturalist.org/observations/26361046) | CC0 |
+| American Bison | [iNaturalist observation 171672860](https://www.inaturalist.org/observations/171672860) | CC0 |
+| Striped Skunk | [iNaturalist observation 348346162](https://www.inaturalist.org/observations/348346162) | CC0 |
+| Asian Elephant | [iNaturalist observation 152300775](https://www.inaturalist.org/observations/152300775) | CC0 |
+| Capybara | [iNaturalist observation 144606312](https://www.inaturalist.org/observations/144606312) | CC0 |

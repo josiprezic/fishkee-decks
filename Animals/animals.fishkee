@@ -1,0 +1,438 @@
+{
+  "formatVersion": 2,
+  "id": "animals",
+  "version": 1,
+  "name": "Animals",
+  "description": "Recognize 61 wild animals from photos",
+  "presentationEmoji": "🦁",
+  "presentationColorHex": "#D98324",
+  "cards": [
+    {
+      "id": "lion",
+      "frontText": "",
+      "backText": "Lion",
+      "frontImage": "media/eccccb7c8c66457ee8db40e9f90882d6ce3a804a4e8686e7804640b0bf80d244.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "tiger",
+      "frontText": "",
+      "backText": "Tiger",
+      "frontImage": "media/ad2f215c43ab709b7a5877c94a28572718a2e5037df05e567d218dc4f3d21542.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "leopard",
+      "frontText": "",
+      "backText": "Leopard",
+      "frontImage": "media/2147953229d99d8fd6013d45b45451b540974298ecefd8539c0bfa804e7773c4.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "cheetah",
+      "frontText": "",
+      "backText": "Cheetah",
+      "frontImage": "media/89448d308d9305fe5124f4876aa87034a7aebf4c55989fef6ee471da09830801.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "african-elephant",
+      "frontText": "",
+      "backText": "African Elephant",
+      "frontImage": "media/004dd8eea17e0be18a33a626a1712072eafc36e2be2853f9d197ce920949acef.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "giraffe",
+      "frontText": "",
+      "backText": "Giraffe",
+      "frontImage": "media/445745cfa55dec75a4cbc71091f78d6279069930a43ef8d5cc0a7207286051dd.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "zebra",
+      "frontText": "",
+      "backText": "Zebra",
+      "frontImage": "media/fdf9147e643c678d6528a79f8d649d322c1b7b6adcc4c42816f83a86042d6ece.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "hippopotamus",
+      "frontText": "",
+      "backText": "Hippopotamus",
+      "frontImage": "media/c34b7c60708edcacf01326958c4c7cf7d4d9e762fcc54a2b23e15d00858ad5da.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "white-rhinoceros",
+      "frontText": "",
+      "backText": "White Rhinoceros",
+      "frontImage": "media/eefb2789bcde9ad73c1c39d72697f65bdb7116ab1906da8b16a519d05244d9b6.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "gorilla",
+      "frontText": "",
+      "backText": "Gorilla",
+      "frontImage": "media/6a994701a5c96f00c7bed16d41514cbf7f2c140bbb4309825639b625cef3895d.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "chimpanzee",
+      "frontText": "",
+      "backText": "Chimpanzee",
+      "frontImage": "media/a72d0a2e7054f8def8e58b6f67aeeab6cccf60d5f31a1989feed3d09b37086e7.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "orangutan",
+      "frontText": "",
+      "backText": "Orangutan",
+      "frontImage": "media/dd1f1ff0a74ed86a1392b4cc2e2966c09013afb029f7f221a06f65ac5cde260c.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "ring-tailed-lemur",
+      "frontText": "",
+      "backText": "Ring-tailed Lemur",
+      "frontImage": "media/a7dcdfd1ff4698109caae37713f35de148defd610bc858ac4190a047a90e78af.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "kangaroo",
+      "frontText": "",
+      "backText": "Kangaroo",
+      "frontImage": "media/fcf9067c7ddc28a723b3afa2c5ef9e2eecb96c3d8183e7207f2ccadd3ac3325b.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "koala",
+      "frontText": "",
+      "backText": "Koala",
+      "frontImage": "media/75869cffc54ba0702ea11b5798bbdf973524ac23e06a62a59468e453792506a8.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "giant-panda",
+      "frontText": "",
+      "backText": "Giant Panda",
+      "frontImage": "media/5b334e9f10035b765c498cc5c062677a876f6cd51281b63ef5e15a02500d3980.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "red-panda",
+      "frontText": "",
+      "backText": "Red Panda",
+      "frontImage": "media/e563041efd3325e45b9f530e82b0170a2feb09ce19e8599ac9695bd9cbbd70b5.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "polar-bear",
+      "frontText": "",
+      "backText": "Polar Bear",
+      "frontImage": "media/6c78501212a7e2a17d2974de005c5872c4f6ae255cc9eeda71da8629292f027e.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "brown-bear",
+      "frontText": "",
+      "backText": "Brown Bear",
+      "frontImage": "media/59d4c2642561c2db90c3cfc07d1672e02b741476fc4aef0828efcb09236ea984.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "gray-wolf",
+      "frontText": "",
+      "backText": "Gray Wolf",
+      "frontImage": "media/18fa55def5c864fe75b55a10969cf6755dbdce9242d14b16277839b124eea93e.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "red-fox",
+      "frontText": "",
+      "backText": "Red Fox",
+      "frontImage": "media/14d3be6c324099f35f3a0e65886240358e6923b01992f9468486e45b2b1560af.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "raccoon",
+      "frontText": "",
+      "backText": "Raccoon",
+      "frontImage": "media/a3721559c8494e23730120c849a2e926de628649bbbc2ba3d6300d1dc8dcb181.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "beaver",
+      "frontText": "",
+      "backText": "Beaver",
+      "frontImage": "media/bdb1ebc94b5818a97867fa2a5ca1850cd4a2dee6c0f1d19f30888c40ddf352c3.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "sea-otter",
+      "frontText": "",
+      "backText": "Sea Otter",
+      "frontImage": "media/6753048493b3f8f30760ea04b6aabe14707998baea209c129b7da40e786cd54d.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "porcupine",
+      "frontText": "",
+      "backText": "Porcupine",
+      "frontImage": "media/2a9208e90ecd15aad3ea345bf48f84e21eccfa6bc2dfbf725d6b2ce85235c3df.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "sloth",
+      "frontText": "",
+      "backText": "Sloth",
+      "frontImage": "media/e46d98474855d2ae890b0643a201360df2c4072f12cbcc84c4b413431148ceac.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "giant-anteater",
+      "frontText": "",
+      "backText": "Giant Anteater",
+      "frontImage": "media/59c748dc1927d3960d56c8a1ab3a3ec2f109297c547bacb3aab7bcac1dd8f92a.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "armadillo",
+      "frontText": "",
+      "backText": "Armadillo",
+      "frontImage": "media/e08b7f37630c43be73bea7f512390cb837b26c2d790346f3d104c6c295c7c0d4.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "meerkat",
+      "frontText": "",
+      "backText": "Meerkat",
+      "frontImage": "media/0173257f161fad6d7642604b1cb2fc243f12807eb9390fcbb3fa4f63f6b4deaa.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "spotted-hyena",
+      "frontText": "",
+      "backText": "Spotted Hyena",
+      "frontImage": "media/a0c9d3d3c13dc4bdf4938dd334d6c0a562ceeb0ab60c33006e21b7811071a11b.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "warthog",
+      "frontText": "",
+      "backText": "Warthog",
+      "frontImage": "media/47907affaad8390a988413969f94b8c64308d345374f83eb5061af8ca4dd02c3.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "reindeer",
+      "frontText": "",
+      "backText": "Reindeer",
+      "frontImage": "media/3ccada6a3510fcf6ba0873fcf90542532e122353c8561114989f03ab50c2ffc7.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "dromedary",
+      "frontText": "",
+      "backText": "Dromedary",
+      "frontImage": "media/1125cdda69ca5c2a2185824210638c171a0cbacf3bf651ff06282e795decd7b7.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "llama",
+      "frontText": "",
+      "backText": "Llama",
+      "frontImage": "media/d3ef3c05737be68be755eaaf1f7c8831304156b34051245e2a40ca14111f8954.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "humpback-whale",
+      "frontText": "",
+      "backText": "Humpback Whale",
+      "frontImage": "media/041f9f3faef024fd75bca4bebee27b6f6fe6e0c12b3ed67d6c3f84a6b84ac9d1.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "orca",
+      "frontText": "",
+      "backText": "Orca",
+      "frontImage": "media/323b92bcb363a81d27aa28bbc5fc4ff69e083c7fc66a90ebfb616320328f40b6.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "bottlenose-dolphin",
+      "frontText": "",
+      "backText": "Bottlenose Dolphin",
+      "frontImage": "media/10b1fe31b279a57b89a0ee4edd32c664ddef5b95bc4800bcaca3fb82c1623284.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "sea-lion",
+      "frontText": "",
+      "backText": "Sea Lion",
+      "frontImage": "media/e60c448e9722d45cc4b7de15749fe6b9283520fa266f497ad13cfcf7718ef70b.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "komodo-dragon",
+      "frontText": "",
+      "backText": "Komodo Dragon",
+      "frontImage": "media/4b636d4352bead84665ef451ae713e5ba41fdc19d023d1eb421f86ad7d9caa0f.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "sea-turtle",
+      "frontText": "",
+      "backText": "Sea Turtle",
+      "frontImage": "media/b21123d42552aa115a1da991460447096a84c84dfef532eef78704ecb33e47a6.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "giant-tortoise",
+      "frontText": "",
+      "backText": "Giant Tortoise",
+      "frontImage": "media/ea697549471fbb8094b00b08285dead952693dad59802a2b4e36086cde4a8691.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "alligator",
+      "frontText": "",
+      "backText": "Alligator",
+      "frontImage": "media/fa3c0941c3e59c21d406508d6ace6c15693ebfa45e44bd26e2c22533c58b4162.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "cobra",
+      "frontText": "",
+      "backText": "Cobra",
+      "frontImage": "media/c745dac27824b82a8c86f085378b08371c9c57ba696de2bb1d82aa065f644e26.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "poison-dart-frog",
+      "frontText": "",
+      "backText": "Poison Dart Frog",
+      "frontImage": "media/2acd1dfb0fb729d56b63578a3e569c419347c1824911c75103bb29243ff7a268.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "axolotl",
+      "frontText": "",
+      "backText": "Axolotl",
+      "frontImage": "media/4ba38394855d408d7642d7e7dc0b47c2ba53bb20a1d41c287faa2401880d9e87.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "octopus",
+      "frontText": "",
+      "backText": "Octopus",
+      "frontImage": "media/3f7d2bae7899bf27c301dc6121e3f013fa568c9d71294209ae13570c2c02b86c.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "clownfish",
+      "frontText": "",
+      "backText": "Clownfish",
+      "frontImage": "media/e6169064aed2e84792a192a83f53ad78e90b311e45631f1834e0c878ad44701e.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "platypus",
+      "frontText": "",
+      "backText": "Platypus",
+      "frontImage": "media/c9c529fcaea820d0629cf315602c7a20e47652223b5c88c654b64cc8decc719e.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "tasmanian-devil",
+      "frontText": "",
+      "backText": "Tasmanian Devil",
+      "frontImage": "media/9876078a869f2f89a0905ccd32478262eaceacf31574ec7e4eb72ff63787405c.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "arctic-fox",
+      "frontText": "",
+      "backText": "Arctic Fox",
+      "frontImage": "media/35ebff0ea1d4a29d08a0438ec5e427c2b935dbbddef87d468d509b9378718ea2.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "hedgehog",
+      "frontText": "",
+      "backText": "Hedgehog",
+      "frontImage": "media/5ed51d4e8c3b3f498ec096c1157e2ab8feb813b97d0e050c5ff811575c467e00.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "manatee",
+      "frontText": "",
+      "backText": "Manatee",
+      "frontImage": "media/eec6fc71a0f8d87d56d4d6f21e380dd9014a729077d594f1b7382f3703839f6f.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "chameleon",
+      "frontText": "",
+      "backText": "Chameleon",
+      "frontImage": "media/74504487efcf617d57add043f27eef645a993749bf80f6a6a320c650bfd3fd88.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "green-iguana",
+      "frontText": "",
+      "backText": "Green Iguana",
+      "frontImage": "media/96700a67d90859d5d4cbf3e17b5c63b2f4e7b782bfed0e624b181b887b48b70b.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "seahorse",
+      "frontText": "",
+      "backText": "Seahorse",
+      "frontImage": "media/e9a3b20923d00a980fbca6edd0e6e71c97a8cf72d8dd1f89c10fffd75944a8e0.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "walrus",
+      "frontText": "",
+      "backText": "Walrus",
+      "frontImage": "media/f0fc7d500aee4225ad853303f65070e971f3307aee3f51ebbf6d468d14bb9eb5.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "moose",
+      "frontText": "",
+      "backText": "Moose",
+      "frontImage": "media/05f701e6db2ed5d0bcfb4e6834dc30c1d71aa61bbcaecb14fb6745374fee0a91.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "american-bison",
+      "frontText": "",
+      "backText": "American Bison",
+      "frontImage": "media/2381c0253a6032023d310f9f1c4d93ebfde1eec1eb444e1cd246f0295a3ddbab.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "striped-skunk",
+      "frontText": "",
+      "backText": "Striped Skunk",
+      "frontImage": "media/1ed4daf6dd250962d755b36573b0277ff2f04b7952a7a505a332708162ce8ef5.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "asian-elephant",
+      "frontText": "",
+      "backText": "Asian Elephant",
+      "frontImage": "media/bf1f1806d906c39f1ba9c0533e27c3ddb89e8711b2ed90d8acf1b8cb5732b943.jpg",
+      "frontImageAlt": "Photo of an animal"
+    },
+    {
+      "id": "capybara",
+      "frontText": "",
+      "backText": "Capybara",
+      "frontImage": "media/3bee9ad0524b1c954af7e11e928d594c948703d3a1927eb835b113948a20dbd1.jpg",
+      "frontImageAlt": "Photo of an animal"
+    }
+  ]
+}
