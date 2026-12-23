@@ -1,9 +1,9 @@
 {
   "formatVersion": 2,
   "id": "birds",
-  "version": 1,
+  "version": 2,
   "name": "Birds",
-  "description": "Recognize birds in the famous paintings by John James Audubon",
+  "description": "Name the birds in Audubon's famous paintings",
   "presentationEmoji": "🦉",
   "presentationColorHex": "#8A6D3B",
   "cards": [
