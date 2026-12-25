@@ -1,0 +1,179 @@
+{
+  "formatVersion": 2,
+  "id": "piano-chords",
+  "version": 1,
+  "name": "Piano Chords",
+  "description": "Name the chord from the highlighted keys",
+  "presentationEmoji": "🎹",
+  "presentationColorHex": "#3A86FF",
+  "cards": [
+    {
+      "id": "c-major",
+      "frontText": "",
+      "backText": "C major",
+      "frontImage": "media/a4f75a6499775ae3a0dd05209a14022a8c82c4df66efa215e209a31109d6e146.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "d-flat-major",
+      "frontText": "",
+      "backText": "D♭ major",
+      "frontImage": "media/d3a8ca23d1c647a17a8560ffed7f445a17f7f2cadb5e733ee299b8b6d934fa9a.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "d-major",
+      "frontText": "",
+      "backText": "D major",
+      "frontImage": "media/5d69e02887204f5aed58ce64bbe15172bfdb88a71b44e8b2d6bf113220581314.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "e-flat-major",
+      "frontText": "",
+      "backText": "E♭ major",
+      "frontImage": "media/383da0768a0440b0483908ec1fe7e0580e622bf212d767cfac53f83aa5aa4a81.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "e-major",
+      "frontText": "",
+      "backText": "E major",
+      "frontImage": "media/1451020a84c47b61222e7707892404486c5faffb8ebd7ab49c9cc3b3953a0cad.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "f-major",
+      "frontText": "",
+      "backText": "F major",
+      "frontImage": "media/d7733a1ef267ed3b866ddfd491f8fd4eb2f5e715274bec23ad720d90cf5e7051.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "f-sharp-major",
+      "frontText": "",
+      "backText": "F♯ major",
+      "frontImage": "media/78a189d2f793c73b607bd1cf73da8933863b60de2f0a4ac02fe6c675d7f071a4.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "g-major",
+      "frontText": "",
+      "backText": "G major",
+      "frontImage": "media/3c292820ed7902c48a27c338da7043dd7188a2819f0d8a3934ebf7abe3f022de.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "a-flat-major",
+      "frontText": "",
+      "backText": "A♭ major",
+      "frontImage": "media/94859059c3ee54331f140df9e2b8fed076b3da20d007994a68e6854409a99c92.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "a-major",
+      "frontText": "",
+      "backText": "A major",
+      "frontImage": "media/480a5263724b9a2cf71ef8d6cc4f660935dcc88d731011c107511b8053c4f438.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "b-flat-major",
+      "frontText": "",
+      "backText": "B♭ major",
+      "frontImage": "media/49c6d542b43e579ea88211b5f7b0f5be709b879dddd91d9755b1d9e16316ae95.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "b-major",
+      "frontText": "",
+      "backText": "B major",
+      "frontImage": "media/56306f06747db9be73cc6a12dd09864be0adcdacf99050e739cd29c3d578c3dd.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "c-minor",
+      "frontText": "",
+      "backText": "C minor",
+      "frontImage": "media/8467521f256ac30d887b754e378a9b257d76ccc9a14e9be91d8a4a783b1409d6.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "c-sharp-minor",
+      "frontText": "",
+      "backText": "C♯ minor",
+      "frontImage": "media/dd969c28b7acd520eb97fa40db1e4508c9190ce19fcc50003ee9d8b1f3204a55.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "d-minor",
+      "frontText": "",
+      "backText": "D minor",
+      "frontImage": "media/e87124e1acd0a9ce3bcd41f985a16c190ad9789afe10f0014710115ec758d07a.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "e-flat-minor",
+      "frontText": "",
+      "backText": "E♭ minor",
+      "frontImage": "media/a925a139be2abb223f7aa0100b668b4cad31e127272f46352bc09ce77b41b248.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "e-minor",
+      "frontText": "",
+      "backText": "E minor",
+      "frontImage": "media/456cf2cba2efdfa1d73677fd26e8c61ca6cb8f9b8aaf1ad857e537f61e54d3c5.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "f-minor",
+      "frontText": "",
+      "backText": "F minor",
+      "frontImage": "media/06a665eab5092553fad27945aa7fd0924a1aebd8896de26e1bbc82eec5c00a21.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "f-sharp-minor",
+      "frontText": "",
+      "backText": "F♯ minor",
+      "frontImage": "media/63efad723549625f9ba240ff7de2f15f4973e3b3289c63e58ca01dffcb2e2d28.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "g-minor",
+      "frontText": "",
+      "backText": "G minor",
+      "frontImage": "media/ea0d5f64caea233dad99d209290c31ed0b403efb7de2b049feb725a0177bf6f1.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "g-sharp-minor",
+      "frontText": "",
+      "backText": "G♯ minor",
+      "frontImage": "media/6fb06fd733eb1df7c264ca2101cdf84218bbe302b08c6dfc4cb5791398c78c94.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "a-minor",
+      "frontText": "",
+      "backText": "A minor",
+      "frontImage": "media/95e2f646b9e9bdb98e206601893f3a7724b9ea59a0797f0130548be45b0f6efb.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "b-flat-minor",
+      "frontText": "",
+      "backText": "B♭ minor",
+      "frontImage": "media/739d917c39c95c00a1014d980dfc22da0ebf060b068abfc0a423ae59a4638003.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    },
+    {
+      "id": "b-minor",
+      "frontText": "",
+      "backText": "B minor",
+      "frontImage": "media/06ef7e12a9db935f13fa3a93916483172f22736c5e51c44692ccbb23285ac509.jpg",
+      "frontImageAlt": "Two octaves of piano keys starting at C, with three keys highlighted"
+    }
+  ]
+}

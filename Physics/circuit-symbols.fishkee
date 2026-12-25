@@ -1,0 +1,270 @@
+{
+  "formatVersion": 2,
+  "id": "circuit-symbols",
+  "version": 1,
+  "name": "Circuit Symbols",
+  "description": "Name the electronic component from its symbol",
+  "presentationEmoji": "🔌",
+  "presentationColorHex": "#457B9D",
+  "cards": [
+    {
+      "id": "resistor",
+      "frontText": "",
+      "backText": "Resistor",
+      "frontImage": "media/37499afe2323096416dc8b9d3c145d3ab1be8212a7c4ae04245b78f2080b713a.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "variable-resistor",
+      "frontText": "",
+      "backText": "Variable resistor",
+      "frontImage": "media/c78b0394bc78564714ea4f13de202a4d0368e31ba1b4e7f6164975260d5bd59b.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "potentiometer",
+      "frontText": "",
+      "backText": "Potentiometer",
+      "frontImage": "media/9f4956d057275b419d6d803d070a8d647c23d712fe78a2b1bcad61b559dd23bb.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "light-dependent-resistor-ldr",
+      "frontText": "",
+      "backText": "Light-dependent resistor (LDR)",
+      "frontImage": "media/d27bd16a08471d9aa521509598e048cff8c22356ddbcae82934fc8a1705dcac6.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "capacitor",
+      "frontText": "",
+      "backText": "Capacitor",
+      "frontImage": "media/fd664ae475d0f1db721b88045d93574936972712c7b79dc829131e17b27b69f9.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "electrolytic-capacitor",
+      "frontText": "",
+      "backText": "Electrolytic capacitor",
+      "frontImage": "media/9a4ad68e1886f038980d0a4a5762d60a3a0d825b90b09cea591810b2e26fa672.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "inductor",
+      "frontText": "",
+      "backText": "Inductor",
+      "frontImage": "media/213bed4ddfe54b43e35edc871fa50049bdabdd89b01349dbd1d7bb9d10807579.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "transformer",
+      "frontText": "",
+      "backText": "Transformer",
+      "frontImage": "media/abb6f1bc43a6031b2af4dceddd0a6e6b53d9fbde03c732441f27df66d0dbd2a3.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "diode",
+      "frontText": "",
+      "backText": "Diode",
+      "frontImage": "media/2d9dab5742fea87cd87d8ae4696973cf59ae95749c162d96e656c0a27110627e.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "light-emitting-diode-led",
+      "frontText": "",
+      "backText": "Light-emitting diode (LED)",
+      "frontImage": "media/17c51e4b394ee89a8b4f22f064ade511be74fdd723364008eb4bcdbf2d2d84bd.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "photodiode",
+      "frontText": "",
+      "backText": "Photodiode",
+      "frontImage": "media/2dd1aa447d1ce90fea8b4007a127ac15db8b71d4db9aa9fa57f4f5ddcf5d70ad.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "zener-diode",
+      "frontText": "",
+      "backText": "Zener diode",
+      "frontImage": "media/22e29af022817ddb13b1e9b0953f0c645663c812ae978986c77b3571b09f8d78.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "npn-transistor",
+      "frontText": "",
+      "backText": "NPN transistor",
+      "frontImage": "media/466b23799c42a0cc2e1ea1bcc9eefbba88ae795a906554a51e5d3829b119c5a9.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "pnp-transistor",
+      "frontText": "",
+      "backText": "PNP transistor",
+      "frontImage": "media/476b403374b1b82d0513cd0b65f99434b716cb7e6a25c535411cd30eabe77308.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "n-channel-mosfet",
+      "frontText": "",
+      "backText": "N-channel MOSFET",
+      "frontImage": "media/4f07d009956aa2dfba81e485e254d1a912d9d306ea3f76f8d24187486befea45.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "cell",
+      "frontText": "",
+      "backText": "Cell",
+      "frontImage": "media/6e719c681570d30d33b64f850f9fa5c5e7ad940378b3bd851596e550b4a4b5e7.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "battery",
+      "frontText": "",
+      "backText": "Battery",
+      "frontImage": "media/0516f4809e8a6ff04b1bf2adcb0bc03c92bb110c976b422e774d3b2fa0e6ca26.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "ac-source",
+      "frontText": "",
+      "backText": "AC source",
+      "frontImage": "media/b88038d8c4e481e56744e298d3884297de67de47aa4e103084bdca1a8a956653.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "ground-earth",
+      "frontText": "",
+      "backText": "Ground (earth)",
+      "frontImage": "media/cb4d02113166590560214c9041d0561e1db525db5dbdb7242ce55bc3226a37bb.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "fuse",
+      "frontText": "",
+      "backText": "Fuse",
+      "frontImage": "media/18d0d6776ec1c18365f5be12b3711748b8722dd3cc8256688f98a18c72ac0e9d.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "lamp",
+      "frontText": "",
+      "backText": "Lamp",
+      "frontImage": "media/4a43ccc042aafb1afe2f6b39662dc2d72e0f3acb49133057b3c8475aaffc7b5d.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "switch-open",
+      "frontText": "",
+      "backText": "Switch (open)",
+      "frontImage": "media/1aebe32e9e6884e797856c89d40e7f41b1178afb02f78ac0048fd9b98dfb9fa6.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "push-button",
+      "frontText": "",
+      "backText": "Push button",
+      "frontImage": "media/26870d379fcd5084b0a8b0f4762f1c45165e862803b0100ff26d37dcf9cfa79b.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "voltmeter",
+      "frontText": "",
+      "backText": "Voltmeter",
+      "frontImage": "media/f0a794aceaa121a74710fee248911228527bbaac8fd8a101985a7a354e7dc9a5.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "ammeter",
+      "frontText": "",
+      "backText": "Ammeter",
+      "frontImage": "media/50592fee9a164d9438e39aeb6445be453ce80226c94a9e1f7cb9faca22d65efa.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "ohmmeter",
+      "frontText": "",
+      "backText": "Ohmmeter",
+      "frontImage": "media/b94249d66e9198eab4f4cbb6e1351b2c0d8cddeec972c4db00b25dcbf0dfe81d.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "motor",
+      "frontText": "",
+      "backText": "Motor",
+      "frontImage": "media/9d5c39e2a88a18427924e3deb17bf142c2e2454ca8f632e604802cd17f0d69f1.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "loudspeaker",
+      "frontText": "",
+      "backText": "Loudspeaker",
+      "frontImage": "media/28eac86fe0aaa3347fb9a5cf0d91ae354dd88d16691724c903e344359e7120e3.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "microphone",
+      "frontText": "",
+      "backText": "Microphone",
+      "frontImage": "media/f9e344dbff9a964336fe478ccae94052147dc6a1e520c42244807bf3e682ba81.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "antenna",
+      "frontText": "",
+      "backText": "Antenna",
+      "frontImage": "media/4627e3d38c5f167fa7d420a89f39bda94bfbbb396ea02b19887c86108b583490.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "operational-amplifier",
+      "frontText": "",
+      "backText": "Operational amplifier",
+      "frontImage": "media/aa1ecba2920ea848254b82c12deb9bf8a7c79cf936d3a4cf9911f9cea2f10cef.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "not-gate",
+      "frontText": "",
+      "backText": "NOT gate",
+      "frontImage": "media/b698950b241d688816ed9033b9a0d8e2a0e069d9a982c0b7b424a370d84c845e.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "and-gate",
+      "frontText": "",
+      "backText": "AND gate",
+      "frontImage": "media/fff4b03efb2d4029dcfbad162b50962d1408dab03a1b630c598c3ec997f614a9.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "nand-gate",
+      "frontText": "",
+      "backText": "NAND gate",
+      "frontImage": "media/94edd63a86c368774e461e3f4fcee7bf12efa58c7ed0a76bd3959c96830c4ac3.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "or-gate",
+      "frontText": "",
+      "backText": "OR gate",
+      "frontImage": "media/c070f142b012cde65b65569dd22911e8cd95782e008e1d4a5a0aa9af296b4fe8.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "nor-gate",
+      "frontText": "",
+      "backText": "NOR gate",
+      "frontImage": "media/9aee06e2e5f9493c345604ed6a9274f98d3c8bd80d2b1d8d30560a31a71760a0.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    },
+    {
+      "id": "xor-gate",
+      "frontText": "",
+      "backText": "XOR gate",
+      "frontImage": "media/4c33a4f0424e5442bb1e7e11008c95d24fd13513a7b4714c970e0c1926cf1030.jpg",
+      "frontImageAlt": "An electronic circuit symbol"
+    }
+  ]
+}

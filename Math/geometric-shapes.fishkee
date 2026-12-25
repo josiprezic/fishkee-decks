@@ -1,0 +1,291 @@
+{
+  "formatVersion": 2,
+  "id": "geometric-shapes",
+  "version": 1,
+  "name": "Geometric Shapes",
+  "description": "Name flat shapes and solids; equal sides carry equal marks",
+  "presentationEmoji": "🔷",
+  "presentationColorHex": "#E0476B",
+  "cards": [
+    {
+      "id": "circle",
+      "frontText": "",
+      "backText": "Circle",
+      "frontImage": "media/678e790d7670e43a3be92a99922d68d33a4adfb7721894fc50a0465f3de07ee5.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "ellipse",
+      "frontText": "",
+      "backText": "Ellipse",
+      "frontImage": "media/5972e811653420282bdef42da386d0fae9b73fac598406f8f982f00c17321d40.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "equilateral-triangle",
+      "frontText": "",
+      "backText": "Equilateral triangle",
+      "frontImage": "media/eb622567c77c4fcb1ad59a4e70b1b75712f46603062ac218656009088ae0fbcf.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "isosceles-triangle",
+      "frontText": "",
+      "backText": "Isosceles triangle",
+      "frontImage": "media/d9f7f03d64549a8703b2173580d3a23bd7ec6b66f1f31f482e0f9ac0a2c861e1.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "right-triangle",
+      "frontText": "",
+      "backText": "Right triangle",
+      "frontImage": "media/e1adc55fd9d91fb7664861e7501a8ee381a6a8637c5b0b47807f6420e2314f1f.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "scalene-triangle",
+      "frontText": "",
+      "backText": "Scalene triangle",
+      "frontImage": "media/800dd2452adbbe84d64b595e62542d508489ecff0463ae8cfa6bc9efce67bbf8.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "square",
+      "frontText": "",
+      "backText": "Square",
+      "frontImage": "media/334729cb4445c8ac3ae9ff24e4dbf240bf98efe6cc0dea53d1272ade2cd35968.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "rectangle",
+      "frontText": "",
+      "backText": "Rectangle",
+      "frontImage": "media/2b36e6c110b9e7720ac733c33f7e51540a556b6775bf5dfbaf440b77d9c7bec6.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "parallelogram",
+      "frontText": "",
+      "backText": "Parallelogram",
+      "frontImage": "media/5fc02f7b2f9488ed947561771005c27106c669547b7b979ccc7c86cccf75e88a.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "rhombus",
+      "frontText": "",
+      "backText": "Rhombus",
+      "frontImage": "media/391d8e0c3308a263884f015f018d4190246dad865af44f4aa8627250162aab71.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "trapezoid",
+      "frontText": "",
+      "backText": "Trapezoid",
+      "frontImage": "media/95e67b5e06879940293fe6efea242b883ac07ae9c0c988213a5e679b7c19366d.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "kite",
+      "frontText": "",
+      "backText": "Kite",
+      "frontImage": "media/168b261a662d45c7c7a8eeed534f5f40fd92802f10e84c2f4b89a4caeac2a9cb.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "pentagon",
+      "frontText": "",
+      "backText": "Pentagon",
+      "frontImage": "media/344ff9dc235f0a9e4a4be4ae0289108334d21e0381a1e839724f28c24c7f8045.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "hexagon",
+      "frontText": "",
+      "backText": "Hexagon",
+      "frontImage": "media/08e965ae8af03409dc996c0f0f7134ed06899b00f227d8592e02e4ee3191061c.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "heptagon",
+      "frontText": "",
+      "backText": "Heptagon",
+      "frontImage": "media/3238da4b63085398495d6ed9340ae490bb9e14efcdb4b3795200df8edf0d4906.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "octagon",
+      "frontText": "",
+      "backText": "Octagon",
+      "frontImage": "media/e327f6ed44c468f6bc83ad52fce33f652bd381a32a342bf624df10083d75322e.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "nonagon",
+      "frontText": "",
+      "backText": "Nonagon",
+      "frontImage": "media/e93aa4d61e383bb540ce5672d0a8c03ecf2118b2ff0a4326d9b2e140d7933322.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "decagon",
+      "frontText": "",
+      "backText": "Decagon",
+      "frontImage": "media/7f46bc229c076d4756a1f4c1943ef7828e8663bde43e82a0bba489738a718bd2.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "dodecagon",
+      "frontText": "",
+      "backText": "Dodecagon",
+      "frontImage": "media/4e9d2015e8db2725988f9dae02ceaea4309f67d205bbc939c057b8fe29b3641b.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "star",
+      "frontText": "",
+      "backText": "Star",
+      "frontImage": "media/d905ecc544661ae9c8a0aced8a169c6d999d2adbc54008268f89b3adbe1a1b0c.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "semicircle",
+      "frontText": "",
+      "backText": "Semicircle",
+      "frontImage": "media/294a57e9ca6be7e13d27a7da6188521e279d36f396a371dade502340c4d855d4.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "sector",
+      "frontText": "",
+      "backText": "Sector",
+      "frontImage": "media/a9c104fbf4b59946bbf25f8a1b2256fac008f6e3f72433f0c0b281d552322e76.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "circular-segment",
+      "frontText": "",
+      "backText": "Circular segment",
+      "frontImage": "media/29edc0d407382a59e61eaae4d92a7561f5373462572f27d4b4db3acf4a7ac64e.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "ring-annulus",
+      "frontText": "",
+      "backText": "Ring (annulus)",
+      "frontImage": "media/f4c9f90e3623206ba5845d3570442aa947cfe9132a1f14c0af19c3fc1057a484.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "crescent",
+      "frontText": "",
+      "backText": "Crescent",
+      "frontImage": "media/3a5fb8e1c062d505267cbf6b47f44f4d7de8e5bf3c629b660b208d70a641db47.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "cube",
+      "frontText": "",
+      "backText": "Cube",
+      "frontImage": "media/5b9e6b0ee162399083f090c556a9dab7eaaf03b49561d1dd9bd35c42f7392ce5.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "cuboid",
+      "frontText": "",
+      "backText": "Cuboid",
+      "frontImage": "media/208250348f34d0df073ef20d1a85f3926ef54335012667aee71c723dfddde2a4.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "triangular-prism",
+      "frontText": "",
+      "backText": "Triangular prism",
+      "frontImage": "media/fb586a244a08204e7fef78f07407d2af2800b10b58154d234c28a4399ea3b17d.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "hexagonal-prism",
+      "frontText": "",
+      "backText": "Hexagonal prism",
+      "frontImage": "media/5ad5e94fcab272b069a480c3204472180b813417470e3bd6d9cddb0c802b46ab.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "square-pyramid",
+      "frontText": "",
+      "backText": "Square pyramid",
+      "frontImage": "media/6d696c2c8a312d0e6c4dfece8a30ec89f7434c34712feed0cfdc441a873faca7.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "tetrahedron",
+      "frontText": "",
+      "backText": "Tetrahedron",
+      "frontImage": "media/000dc897a28d3fab9973994273807f3000fdb925f4f548dd786f8e0d0d2dccf3.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "octahedron",
+      "frontText": "",
+      "backText": "Octahedron",
+      "frontImage": "media/24ac6fffd4573e054b4429be9debc4dc3595ea7a673c7fcde090d76c3c52ac15.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "dodecahedron",
+      "frontText": "",
+      "backText": "Dodecahedron",
+      "frontImage": "media/302d2c89ea576285086c8936c0280f0d69962de9fde5e29fd5c5afcd019668fc.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "icosahedron",
+      "frontText": "",
+      "backText": "Icosahedron",
+      "frontImage": "media/d1772b22d3ff9a121da3c3edad81c5921f0cf0d0c8c0014ca2b1c5c57a507b7f.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "sphere",
+      "frontText": "",
+      "backText": "Sphere",
+      "frontImage": "media/88c1cf14e51e2fc2be6a6703399b209b6a8d84460ce6568c18848638229e1e36.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "cylinder",
+      "frontText": "",
+      "backText": "Cylinder",
+      "frontImage": "media/f8b3a3505405d9240ef041ff599330ae6eca04d81d836330216bb0ad2231fb7b.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "cone",
+      "frontText": "",
+      "backText": "Cone",
+      "frontImage": "media/b1b063f6ae896bd6837889ad74ac6df5ece043556f06897d06134a666a675ffd.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "truncated-cone-frustum",
+      "frontText": "",
+      "backText": "Truncated cone (frustum)",
+      "frontImage": "media/6801631a61c28922f765521615151c380c11d35c642f7445b49601591970b718.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "hemisphere",
+      "frontText": "",
+      "backText": "Hemisphere",
+      "frontImage": "media/2674b8207c79da0bfe43ed790bca6c02bb4d28b8ff81c8f1abf5e2a997a431ca.jpg",
+      "frontImageAlt": "A geometric shape"
+    },
+    {
+      "id": "torus",
+      "frontText": "",
+      "backText": "Torus",
+      "frontImage": "media/1f56dd58013fa142f5b8c1a2bb4df5529069584e389851f94df39f6052cedfc8.jpg",
+      "frontImageAlt": "A geometric shape"
+    }
+  ]
+}

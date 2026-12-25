@@ -1,0 +1,193 @@
+{
+  "formatVersion": 2,
+  "id": "braille",
+  "version": 1,
+  "name": "Braille Alphabet",
+  "description": "Read the raised dots of the braille letters",
+  "presentationEmoji": "⠃",
+  "presentationColorHex": "#5E60CE",
+  "cards": [
+    {
+      "id": "a",
+      "frontText": "",
+      "backText": "A",
+      "frontImage": "media/6fd61fbafe86ae5ee4d7ad693d8ff7f2820ef5a24c5e3f9bd35d8f17679103b0.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "b",
+      "frontText": "",
+      "backText": "B",
+      "frontImage": "media/afd8b28eab5e7caa813905e2cc473263a852962bebb2d34d4e12837d6b6abe1c.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "c",
+      "frontText": "",
+      "backText": "C",
+      "frontImage": "media/4efdbf770625ac95f3bd08bcc70c8adf0bcc7acf8a03bdd24f8dafae53a8d42a.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "d",
+      "frontText": "",
+      "backText": "D",
+      "frontImage": "media/d4115f8edf3d2949d1734441dec16872914a6dab7da626273e8b0a7b87d9c840.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "e",
+      "frontText": "",
+      "backText": "E",
+      "frontImage": "media/dc9ead5b6fc2dfcf03cd0a7bc1a557e32ac6fd875add0b40fdefd45f252ddb64.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "f",
+      "frontText": "",
+      "backText": "F",
+      "frontImage": "media/55f01a78883f2882dbf6333e0cc908b953ca340f59b6ef05fece729c82f90baa.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "g",
+      "frontText": "",
+      "backText": "G",
+      "frontImage": "media/12692e6c4d9cf07eea6e5e68bbccbf752d7f89c3d8187f8913d49b1f33e1a81c.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "h",
+      "frontText": "",
+      "backText": "H",
+      "frontImage": "media/1b7a98e6c3f6adc053a8d9c8810d49d4a4497d216ac3a168fb64883faba60a5d.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "i",
+      "frontText": "",
+      "backText": "I",
+      "frontImage": "media/b45a44d2dad177715c1c1aee090bb25f285f50067a153ea5794f3b04249bd91a.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "j",
+      "frontText": "",
+      "backText": "J",
+      "frontImage": "media/c9001c4142f45b4b01d926c5742334dc9c03c2a78a19d491af41fef0cdc63896.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "k",
+      "frontText": "",
+      "backText": "K",
+      "frontImage": "media/44cdab4a4d1acd687dd9e3651a62142c7a45e15cc4f93afb091bb522498fb86f.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "l",
+      "frontText": "",
+      "backText": "L",
+      "frontImage": "media/9c277641316647cb3e3b8f2473d4e8fd58ce60eeb5dea5970ab164331675df01.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "m",
+      "frontText": "",
+      "backText": "M",
+      "frontImage": "media/7e93cd91d30e99d5d63985c7313a6e44bb797cd5b09643852c58f05df91f8384.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "n",
+      "frontText": "",
+      "backText": "N",
+      "frontImage": "media/1d79d47d7719cfa0b544a5ae94c4d801131749a196b5256c0512ec41a774afa4.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "o",
+      "frontText": "",
+      "backText": "O",
+      "frontImage": "media/91d554a80612cc23988cf50b5ff9c8ab00d068412b9d1f699c3c7d0c076b0085.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "p",
+      "frontText": "",
+      "backText": "P",
+      "frontImage": "media/6cf2b5483cfe6d28e9cb78e8a298c0656d8abec81d09f1e09da222e0412004f6.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "q",
+      "frontText": "",
+      "backText": "Q",
+      "frontImage": "media/bd125efec2da794291fb194c0876e3769c6410d65fdcb127d4737ecb3c652a15.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "r",
+      "frontText": "",
+      "backText": "R",
+      "frontImage": "media/8290d8936129d9d7f26901f08ad7167bb4e79c1ab2d249de7fc667e7b97d66b4.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "s",
+      "frontText": "",
+      "backText": "S",
+      "frontImage": "media/c00cc427a40662298918e8847c25ae04d2be71d62ccc88d27bfc60ae2c6f374b.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "t",
+      "frontText": "",
+      "backText": "T",
+      "frontImage": "media/7a072c93385fb238d279490c9b2f89bbfa01d9e70f02101f24b04e9ddf0fdee7.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "u",
+      "frontText": "",
+      "backText": "U",
+      "frontImage": "media/480a4c3050dbc63946b041fb1d6c31319248cc2c0f939c2fe3d1be26dda0153c.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "v",
+      "frontText": "",
+      "backText": "V",
+      "frontImage": "media/d6e91e24239ce6146978ec5d5d9d670f7c87f150df740437bc6b63de2c7f233b.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "w",
+      "frontText": "",
+      "backText": "W",
+      "frontImage": "media/b223283dc8b321cdf6d1c237e4676ab4b569907c38e3c295e4f258c05deb60c2.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "x",
+      "frontText": "",
+      "backText": "X",
+      "frontImage": "media/d2ec0c95b79cd8acdc77f07c7d7d04e40c73c70ec1228a6b0497dafdd4b6cd0b.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "y",
+      "frontText": "",
+      "backText": "Y",
+      "frontImage": "media/09f6e7f372963439e6758df209445ea7c6a337ced8c6a8794dbfcdc99093e1c0.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    },
+    {
+      "id": "z",
+      "frontText": "",
+      "backText": "Z",
+      "frontImage": "media/4ea35ed6382415a408d2993c3317cbcabf37efdb30849e3a79813f84fcb46775.jpg",
+      "frontImageAlt": "A braille cell with raised dots marked dark"
+    }
+  ]
+}

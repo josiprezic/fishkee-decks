@@ -1,0 +1,249 @@
+{
+  "formatVersion": 2,
+  "id": "guitar-chords",
+  "version": 1,
+  "name": "Guitar Chords",
+  "description": "Name the chord from its finger positions",
+  "presentationEmoji": "🎸",
+  "presentationColorHex": "#C1440E",
+  "cards": [
+    {
+      "id": "c",
+      "frontText": "",
+      "backText": "C major",
+      "frontImage": "media/1ed2bd27e927434ec52c7949a7e1c93dea2be6fc467d41f749bfbe11d47543c8.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "d",
+      "frontText": "",
+      "backText": "D major",
+      "frontImage": "media/37fd0a84d5f0d7178cefeedf9a0635b74db7041a5aa1757cf2ddeb9e9f3d5ca9.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "e",
+      "frontText": "",
+      "backText": "E major",
+      "frontImage": "media/e463519f0067eb605c6f27dd72c676de5ee0134d7e4ce33648ead2cbf259e9fb.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "f",
+      "frontText": "",
+      "backText": "F major",
+      "frontImage": "media/fa9c8a82aeeae5114c92e07c28bdeca676410797fd8d41f9844ecad063d54350.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "g",
+      "frontText": "",
+      "backText": "G major",
+      "frontImage": "media/6609ebfe03d36b19bc2c52c9b5c28645bd1614033b692b0bcac95ecc54dd1d9f.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "a",
+      "frontText": "",
+      "backText": "A major",
+      "frontImage": "media/5c2b1d44a82355df604afcd68f8c3137c1ddf7b7ff8dc4b7055476c4a753f210.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "b",
+      "frontText": "",
+      "backText": "B major",
+      "frontImage": "media/002c4b5243b9fd67557d71e9c224926a0e9c8d37a8aef30e94f6050bd63feee1.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "cm",
+      "frontText": "",
+      "backText": "C minor",
+      "frontImage": "media/c3ac11442075afe22e0dbc4140d6dade706827e1cdc3658117a40afb07f45827.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "dm",
+      "frontText": "",
+      "backText": "D minor",
+      "frontImage": "media/46bbf825da6555faa66723681dc19ac7294542b9cef67bddbb691ac8b8e8aecd.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "em",
+      "frontText": "",
+      "backText": "E minor",
+      "frontImage": "media/d8a800373082b6534fa02579846ef9240ce4694de68e8e97afaac6521a237269.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "fm",
+      "frontText": "",
+      "backText": "F minor",
+      "frontImage": "media/b8d7b055c8af40a2b75e76184bdead674d267a39ccc78a749b841df5b36000a2.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "gm",
+      "frontText": "",
+      "backText": "G minor",
+      "frontImage": "media/eb94bd6187f19ee53ac82adbe4d8ef6c50c0d54c5fe623239c4c0f62ee4707ad.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "am",
+      "frontText": "",
+      "backText": "A minor",
+      "frontImage": "media/3a6e6fc13615318eec9260bb431ae21533e9152463ea8bcc72d437e2080b7ee1.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "bm",
+      "frontText": "",
+      "backText": "B minor",
+      "frontImage": "media/2aac4a885cd68da54550d9b12a124927084a76be111b2e1887393f9b45d6cfb5.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "f-sharp-m",
+      "frontText": "",
+      "backText": "F♯ minor",
+      "frontImage": "media/83583610c5361001889fb1cc0cd61e830d8349046d4256e21fe7ab7744291abb.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "c7",
+      "frontText": "",
+      "backText": "C7",
+      "frontImage": "media/d7481f1044e7b5b69adba015543665928066e8ecdb6b5ec8637a1475f8d276c6.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "d7",
+      "frontText": "",
+      "backText": "D7",
+      "frontImage": "media/d65b18ecd6246d530582bcbb1350f7b75ab79c4287a7d8bc46657125d14a518f.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "e7",
+      "frontText": "",
+      "backText": "E7",
+      "frontImage": "media/5f43a8d16d203ebb7d5796fee9abb6ae8a2552bce1360789ae3c4d8a3176138c.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "g7",
+      "frontText": "",
+      "backText": "G7",
+      "frontImage": "media/fa48c10ff3ca53daf64ec879eb0211c512e96cae672dd012b270060a26aee7df.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "a7",
+      "frontText": "",
+      "backText": "A7",
+      "frontImage": "media/628d2b0a48576c5f4996130b572a059e25b59f5d099ed9c5044af6dbed51b078.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "b7",
+      "frontText": "",
+      "backText": "B7",
+      "frontImage": "media/e36606be8da50e270d627db216a3a756d9a1f3d6a62aba5623de10b4a9ab2599.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "cmaj7",
+      "frontText": "",
+      "backText": "Cmaj7",
+      "frontImage": "media/3b841b4ffe0e3abc8d5b07c220629398130d2ce68cc9b7dad2cb9a6410452d8f.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "dmaj7",
+      "frontText": "",
+      "backText": "Dmaj7",
+      "frontImage": "media/7520c7c92a2c27c406646f01b162793aa08c6621e70b8032ec615f235d277f9c.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "fmaj7",
+      "frontText": "",
+      "backText": "Fmaj7",
+      "frontImage": "media/5ea243da9fd8b90f42715267567515b43a35eb8fadb03bd831cee6f0021068f6.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "gmaj7",
+      "frontText": "",
+      "backText": "Gmaj7",
+      "frontImage": "media/db482f161d84a182a5d106e9e508aa2c05bd51b2af972610b79474a75031d7e4.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "amaj7",
+      "frontText": "",
+      "backText": "Amaj7",
+      "frontImage": "media/714d356c802b01fafa90de3e689b4f89e9f1a522c512fd6f8b8d83c8b5593158.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "am7",
+      "frontText": "",
+      "backText": "Am7",
+      "frontImage": "media/ce53f768133cee16037c7582edd3201d3fd015db15c77ad4c2341bca30cab72b.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "dm7",
+      "frontText": "",
+      "backText": "Dm7",
+      "frontImage": "media/7e674f649aa2c1c602a3bc2fffbb4242ab7b65fb3757109a496609ac509d51a9.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "em7",
+      "frontText": "",
+      "backText": "Em7",
+      "frontImage": "media/d0eb9c2b1932d591baf4f74c385cbaf1f4165f0eba488ad10b06916e60bcb0d0.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "dsus2",
+      "frontText": "",
+      "backText": "Dsus2",
+      "frontImage": "media/38957ad748754bfc7778f70ffcb7f6dc66b8adb94b86a71adf9c15146daf53ac.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "asus2",
+      "frontText": "",
+      "backText": "Asus2",
+      "frontImage": "media/bb7fd29d50a899cddc897eedc08b6647317d7a7c83102973e971fc1d8e4f09c9.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "dsus4",
+      "frontText": "",
+      "backText": "Dsus4",
+      "frontImage": "media/5702f13708ae9929a85acc5ec925429467b5660028ceb3533cc766a31d789aba.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "asus4",
+      "frontText": "",
+      "backText": "Asus4",
+      "frontImage": "media/5c7be9db17bce5ee9d217bd6ce056066fc6dbb3e1b6a96a62768d064acca4c0a.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    },
+    {
+      "id": "esus4",
+      "frontText": "",
+      "backText": "Esus4",
+      "frontImage": "media/eabeff68cebabaea25eb38373a4d17a98d20bd9adb3ecf7eb951c879056224d6.jpg",
+      "frontImageAlt": "Guitar chord diagram with strings, frets and finger positions"
+    }
+  ]
+}

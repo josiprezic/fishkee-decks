@@ -11,19 +11,24 @@ collection's `media/` folder. In the app you can add a single deck, a whole coll
 | Food | Fruits & Vegetables |
 | Geography | Africa on the Map, African Capitals, Asia on the Map, Asian Capitals, Continents, Europe on the Map, European Capitals, Flags of Africa, Flags of Asia, Flags of Europe, Flags of Oceania, Flags of the Americas, North & Central American Capitals, Oceania Capitals, South America Countries, South American Capitals, The Americas on the Map, US States & Capitals, US States on the Map, World Landmarks |
 | Chemistry | Common Ions & Charges, Periodic Table Atomic Numbers, Periodic Table |
-| Physics | Physical Constants, SI Units |
+| Physics | Circuit Symbols, Physical Constants, SI Units |
 | Astronomy | Constellations, Planets & Moons, Space Missions |
 | Animals | Animals, Birds, Dog Breeds |
 | Human Body | Bones, Organs, Muscles |
-| Music | Reading Music |
+| Music | Guitar Chords, Piano Chords, Reading Music |
 | Art | Famous Paintings |
-| Math | Math Formulas, Multiplication Table, Roman Numerals, Squares & Square Roots |
+| Codes & Signals | Braille Alphabet, Flag Semaphore, Morse Code, Nautical Signal Flags |
+| Games | Chess Openings |
+| Math | Function Graphs, Geometric Shapes, Math Formulas, Multiplication Table, Roman Numerals, Squares & Square Roots |
 | Computer Science | Big-O Complexity, Computer Science History, Git Commands, HTTP Status Codes, macOS Keyboard Shortcuts, Programming Definitions |
 
 Paintings, animal photos, bird plates, space photos, food photos and body drawings are public domain or CC0; see `Animals/SOURCES.md`, `Art/SOURCES.md`, `Astronomy/SOURCES.md`, `Food/SOURCES.md` and `Human Body/SOURCES.md`.
 
 Maps are drawn from [Natural Earth](https://www.naturalearthdata.com) data, which is in the public domain. Some borders
 are disputed; the maps are simplified for learning and don't express a view on them.
+
+Chess boards, chord diagrams, code signals, circuit symbols, shapes and graphs are drawn for this catalog; the chess
+pieces come from the free font DejaVu Sans, see `Games/SOURCES.md`.
 
 Music symbols are drawn with the open font Bravura; see `Music/SOURCES.md`.
 

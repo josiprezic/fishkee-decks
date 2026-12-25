@@ -1,0 +1,193 @@
+{
+  "formatVersion": 2,
+  "id": "flag-semaphore",
+  "version": 1,
+  "name": "Flag Semaphore",
+  "description": "Read the letter from the position of the two flags",
+  "presentationEmoji": "🚩",
+  "presentationColorHex": "#D7263D",
+  "cards": [
+    {
+      "id": "a",
+      "frontText": "",
+      "backText": "A",
+      "frontImage": "media/b96f4df9d5794e3af456f3699b2bb14914f76c7ce38221c6766bc2c9d755637f.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "b",
+      "frontText": "",
+      "backText": "B",
+      "frontImage": "media/819e1a927015352b338b23a3e58acbfda547e4fc0982e8d9e1356373a40e312a.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "c",
+      "frontText": "",
+      "backText": "C",
+      "frontImage": "media/eb6717977187053e7cc082361f2ad5cf9e5043463dae868063508f114d708f2d.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "d",
+      "frontText": "",
+      "backText": "D",
+      "frontImage": "media/91e689387dd0a4945d09c434de1311fc1bff65e5b6ece802e8e8de57d9f4dc3b.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "e",
+      "frontText": "",
+      "backText": "E",
+      "frontImage": "media/b274a0272c428c15c0bbe899d77e6dfae88738998c0776ee2055b948cf33f3c5.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "f",
+      "frontText": "",
+      "backText": "F",
+      "frontImage": "media/5152e0ff47e21445822d4ac9eedee15d2e7b2cbab61f83db639b9d5463e5a7c6.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "g",
+      "frontText": "",
+      "backText": "G",
+      "frontImage": "media/422f3368faa0c3730ec27630b60ca3aed730e50ede62f8a76c74a5ce9e1acc67.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "h",
+      "frontText": "",
+      "backText": "H",
+      "frontImage": "media/54aee5988936125b94ee0ff69034ac6ba3b10dee9214d9531f902c14e20098d0.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "i",
+      "frontText": "",
+      "backText": "I",
+      "frontImage": "media/ce5cc72bf83d09923865d18d2acc44d5ae3e4187d6f984f571711237263945b2.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "j",
+      "frontText": "",
+      "backText": "J",
+      "frontImage": "media/5a516d405b9ff44e2e15b57e1de6d846cebdd687a71f56cd359c93d897625efd.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "k",
+      "frontText": "",
+      "backText": "K",
+      "frontImage": "media/cb485b80a3da29313d3ff0a1ebe3715b3c2b7c22144cf88e1f792e677a80626d.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "l",
+      "frontText": "",
+      "backText": "L",
+      "frontImage": "media/767b0095db1a7d1043072a66fc371b66c69eb4384101c16f33377506cd793a72.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "m",
+      "frontText": "",
+      "backText": "M",
+      "frontImage": "media/2f4109e66e78e2f19909fda85e7063f14882cd4158f632e8edc89af3d54405a8.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "n",
+      "frontText": "",
+      "backText": "N",
+      "frontImage": "media/90cf021cf2862e68a3aaa0f80492e8dd38a4d18f67572dd0774119d0b897a5ad.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "o",
+      "frontText": "",
+      "backText": "O",
+      "frontImage": "media/dbd3307d129ffde5d2fa3bf22d940b2fb11b8d39db7b1d613bfd560912af0309.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "p",
+      "frontText": "",
+      "backText": "P",
+      "frontImage": "media/39f10d85c7bd04ad61cefcbc0baf44a17c9925e55f322c40289658abf8c7bf94.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "q",
+      "frontText": "",
+      "backText": "Q",
+      "frontImage": "media/54195cf36ed9f8e1e024a6b4006ba8dd8363779d82bee8adcbccac9ec9b1317a.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "r",
+      "frontText": "",
+      "backText": "R",
+      "frontImage": "media/5a855ddc062e46694208c7012cb8c2ad3c4a79d76302b22678b2e5917efb3fe9.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "s",
+      "frontText": "",
+      "backText": "S",
+      "frontImage": "media/80c5a4a09d7e64a95723c2e0abc39dd8611664a788baa8b2bf607ec63fb3405d.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "t",
+      "frontText": "",
+      "backText": "T",
+      "frontImage": "media/805a8e2e3be8566f0fa1ef2801d7c13644d6d3f79449e5e3c975f12c022b19a9.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "u",
+      "frontText": "",
+      "backText": "U",
+      "frontImage": "media/b856e045bc08664c030ba1f94757920c80bb73582e270a2754f89d33d27a9a6b.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "v",
+      "frontText": "",
+      "backText": "V",
+      "frontImage": "media/8e877f18596ff36dc4dc227c47d0161e207654488e445faeecb68e7b8bea3ca3.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "w",
+      "frontText": "",
+      "backText": "W",
+      "frontImage": "media/6ce13be23de84a637ed7645386c041c41c67e55afdb96bac53102e6ef12016c7.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "x",
+      "frontText": "",
+      "backText": "X",
+      "frontImage": "media/550439a7395d8488b31e9a42cd1d8db2d98126e39b5220b27ef0eca505a5bb52.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "y",
+      "frontText": "",
+      "backText": "Y",
+      "frontImage": "media/ded299d7272c4d0a63b441e049ba35e20e4f2a530d9f292b4886d2a96e0ce70d.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    },
+    {
+      "id": "z",
+      "frontText": "",
+      "backText": "Z",
+      "frontImage": "media/b0c0f0d65e74c1e0fe4111e887e403adca6b0bc892d215c95bcda5f32f9dfb47.jpg",
+      "frontImageAlt": "A signaller holding two flags"
+    }
+  ]
+}

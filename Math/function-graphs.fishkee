@@ -1,0 +1,221 @@
+{
+  "formatVersion": 2,
+  "id": "function-graphs",
+  "version": 1,
+  "name": "Function Graphs",
+  "description": "Match the curve to its equation",
+  "presentationEmoji": "📈",
+  "presentationColorHex": "#0A9396",
+  "cards": [
+    {
+      "id": "line",
+      "frontText": "",
+      "backText": "y = x",
+      "frontImage": "media/20790b55b72545563f49f9cde8b6af05bb17e92dc7255a08c0ea01bb6f5f721e.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "constant",
+      "frontText": "",
+      "backText": "y = 2",
+      "frontImage": "media/0decf4168c5a2f35c7f55cc584a80b863b9ae65f86d72b486ba90b105997fe44.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "parabola",
+      "frontText": "",
+      "backText": "y = x²",
+      "frontImage": "media/f27b7041c25ee5bd117987818a34907bf0dcb6fcad12e5dcb9df148a1aec6b0a.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "neg-parabola",
+      "frontText": "",
+      "backText": "y = −x²",
+      "frontImage": "media/7ee1d94b260e9b2fa99a3a0a8bd488451b9f70cc71bf8e111f0b96f723df1239.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "cubic",
+      "frontText": "",
+      "backText": "y = x³",
+      "frontImage": "media/f5daca75694bb41146dad425da62b5cdba429a90aa257e354284c2f739162c39.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "sqrt",
+      "frontText": "",
+      "backText": "y = √x",
+      "frontImage": "media/15694d60c2b7e513ac87db14136c4e6265a45a6073da0406d62d46edf66808d3.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "cbrt",
+      "frontText": "",
+      "backText": "y = ∛x",
+      "frontImage": "media/7f1242f40373f1394d2d0c84fad7064f1c572c2958797b4b5b2fdf33bf2849db.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "abs",
+      "frontText": "",
+      "backText": "y = |x|",
+      "frontImage": "media/d48fe797e20180d17a6571cf780cccd21d2710da766cd415044e7e9c7b5d3ad5.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "reciprocal",
+      "frontText": "",
+      "backText": "y = 1/x",
+      "frontImage": "media/806123678c6ddb15953eca21accdf038098086761dd3c19ff8a6ac573a160437.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "reciprocal-square",
+      "frontText": "",
+      "backText": "y = 1/x²",
+      "frontImage": "media/febe6a53118ceba15886c00d2e1d05162fdfb7fb54614c22cc1e9f8134de55d1.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "exp",
+      "frontText": "",
+      "backText": "y = eˣ",
+      "frontImage": "media/b2a10e8df6177e8a50eb0bb3fbb5a4c388b1075ece65f2638c91bf82cbaa92bb.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "exp-neg",
+      "frontText": "",
+      "backText": "y = e⁻ˣ",
+      "frontImage": "media/c73aaad13d21363d4adfcadc0457fb9612c3ea005c4b74168d88996de7773f12.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "ln",
+      "frontText": "",
+      "backText": "y = ln x",
+      "frontImage": "media/922cd93fd6a990e36ff5760b328064c264da3c97c05136e31061380c158eaaa2.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "sin",
+      "frontText": "",
+      "backText": "y = sin x",
+      "frontImage": "media/49375cccc59a7569ca3fd58edf9e96690feed64cbbc0c7f0cc0217753850f188.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "cos",
+      "frontText": "",
+      "backText": "y = cos x",
+      "frontImage": "media/ccdc7f0f92f89a343ea3e845c2c7ca64a1f697dd31f7aefcd7fd264379298a94.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "tan",
+      "frontText": "",
+      "backText": "y = tan x",
+      "frontImage": "media/c6e63e572ce8d7715bd7b748b38a2d46799d4e60b64bd862074d6238b2389d97.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "arcsin",
+      "frontText": "",
+      "backText": "y = arcsin x",
+      "frontImage": "media/caf0d8bb71711a38a39f685aa43ff8b268930f7388b57938492f9a7e0309f4c8.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "arccos",
+      "frontText": "",
+      "backText": "y = arccos x",
+      "frontImage": "media/bd2532825be35fe42df6318ec79b2401da1e4b17c6df84fc1ace9db8eefc955e.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "arctan",
+      "frontText": "",
+      "backText": "y = arctan x",
+      "frontImage": "media/3c8162447f49b5dc47df405b22db49178531fba24c826dbd0ecd43f8978018b1.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "sinh",
+      "frontText": "",
+      "backText": "y = sinh x",
+      "frontImage": "media/d64a84fe263b544e09df6c6d4853eded2930c4c7a09ee844c354747c133581ff.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "cosh",
+      "frontText": "",
+      "backText": "y = cosh x",
+      "frontImage": "media/e8b7cef8b349e55b8053301f7a7b40c56d5b9505283305e8d0e97b2a5d213c6a.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "tanh",
+      "frontText": "",
+      "backText": "y = tanh x",
+      "frontImage": "media/94397bf60f123642694c5a6222b977d394d3ccfac71f2322e8554cd521a4a070.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "gaussian",
+      "frontText": "",
+      "backText": "y = e^(−x²)",
+      "frontImage": "media/25f90eb28057e39dc64fb5c6afbe4a84a0cd9d42841ee58cbacae09aa291ba90.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "logistic",
+      "frontText": "",
+      "backText": "y = 1/(1 + e⁻ˣ)",
+      "frontImage": "media/6d4eb27946ffc6d7a254c390cff2707d66c25f0720e87a7a8a81891acc04e7ac.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "floor",
+      "frontText": "",
+      "backText": "y = ⌊x⌋ (floor)",
+      "frontImage": "media/7dc3d21dd20f05e77da0ae0c356333d7de6299591c9452d2b4dda500f4285138.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "sign",
+      "frontText": "",
+      "backText": "y = sgn x (sign)",
+      "frontImage": "media/a6cec664844576ad0a661be54652060a17fae5327944051fdc2ddf34eec67619.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "circle",
+      "frontText": "",
+      "backText": "x² + y² = 9",
+      "frontImage": "media/42be24aade7c409435180387716a84b714865854b3bdfade47385aa0510602ba.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "ellipse",
+      "frontText": "",
+      "backText": "x²/16 + y²/4 = 1",
+      "frontImage": "media/ae19879b5188592b5d16c47b4ba84526c83bc59fa5a6cc393afb1cd7633c92e5.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "hyperbola",
+      "frontText": "",
+      "backText": "x² − y² = 1",
+      "frontImage": "media/ff5bba06fd2275836a89311bb4afc3e683b4ca7e3fb882dddcee247f447d8746.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    },
+    {
+      "id": "sideways-parabola",
+      "frontText": "",
+      "backText": "x = y²",
+      "frontImage": "media/a4dacbdba13d957fe787caf9e10e2bc0ebfb0b478ef282754732f9f026586c91.jpg",
+      "frontImageAlt": "Graph of a curve on a grid with x and y axes"
+    }
+  ]
+}

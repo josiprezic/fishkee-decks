@@ -1,0 +1,263 @@
+{
+  "formatVersion": 2,
+  "id": "chess-openings",
+  "version": 1,
+  "name": "Chess Openings",
+  "description": "Name the opening from the position on the board",
+  "presentationEmoji": "♟️",
+  "presentationColorHex": "#B58863",
+  "cards": [
+    {
+      "id": "italian-game",
+      "frontText": "",
+      "backText": "Italian Game",
+      "frontImage": "media/d38795518b0757b75b4ab13ee8cce0cba5b4df41e277b3722d4e8c9fd2f9b332.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "ruy-lopez",
+      "frontText": "",
+      "backText": "Ruy Lopez",
+      "frontImage": "media/1a8747fa358a12c0e2d899ea811aadb977e6314e38cb529567fcd25eb477e9c4.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "scotch-game",
+      "frontText": "",
+      "backText": "Scotch Game",
+      "frontImage": "media/c0cdd26350dfee1103501414c5d2703697bf2c8743b0d02634f6e6a88b7a7237.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "four-knights-game",
+      "frontText": "",
+      "backText": "Four Knights Game",
+      "frontImage": "media/b2d92846ae9a1002511460eeddc074b00cb28f0e9343cb702cf708eb56dd19c5.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "two-knights-defense",
+      "frontText": "",
+      "backText": "Two Knights Defense",
+      "frontImage": "media/76d9a899787ec3d482c28ca10f9ffbdb00424c4a4f80fbaf88f7162d1294f6b3.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "evans-gambit",
+      "frontText": "",
+      "backText": "Evans Gambit",
+      "frontImage": "media/a5415332e7314af03981f7941e0aac66af1c4b4a66640cc0f97a09fc82bfa7fd.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "petrov-s-defense",
+      "frontText": "",
+      "backText": "Petrov’s Defense",
+      "frontImage": "media/3aa471a2b4e0ca8955e54079374a0e76a93f9994e10b7ac7b6650252de47c2ef.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "philidor-defense",
+      "frontText": "",
+      "backText": "Philidor Defense",
+      "frontImage": "media/9cfbbb32d0b2332a8ffe9c282eb809657432141b4e4c6a11690a24096c615314.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "king-s-gambit",
+      "frontText": "",
+      "backText": "King’s Gambit",
+      "frontImage": "media/5307b431d5d283903e2a29c86561322bf4333b4a5f056d7bf18b28731976a100.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "vienna-game",
+      "frontText": "",
+      "backText": "Vienna Game",
+      "frontImage": "media/5277c64c516b8db8334658f383ed165856f30b23f1dc4f89d4c512fe76295312.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "bishop-s-opening",
+      "frontText": "",
+      "backText": "Bishop’s Opening",
+      "frontImage": "media/78cfe8a7204ca0143d6fa93bc572e6b7ce103a8fdcbfc681e2a1e539f9a1a7a3.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "center-game",
+      "frontText": "",
+      "backText": "Center Game",
+      "frontImage": "media/9525520ef3c820febe875bad8799c8389b3b9c607005f905f5edb56c7d2b51cc.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "sicilian-defense",
+      "frontText": "",
+      "backText": "Sicilian Defense",
+      "frontImage": "media/dc1f047a7d74e72d8528e86ed5b76438192cc48104234737065a9539807abdd3.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "sicilian-najdorf",
+      "frontText": "",
+      "backText": "Sicilian, Najdorf",
+      "frontImage": "media/d8f717ca242cabb2171b9661d7316a835943ee585875572c3a7d1f48495173e5.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "sicilian-dragon",
+      "frontText": "",
+      "backText": "Sicilian, Dragon",
+      "frontImage": "media/b91bd7cced3842bc067537843a8ee2a22fd5b1ee5480877d73ec0242fbe5236d.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "french-defense",
+      "frontText": "",
+      "backText": "French Defense",
+      "frontImage": "media/df3060f965924ea0686ba5774fb39ce1843509d0640f896de4b1cf071e32fda7.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "caro-kann-defense",
+      "frontText": "",
+      "backText": "Caro-Kann Defense",
+      "frontImage": "media/5a2f19dc18f286252d8e4b6844e1ef2cde7aca8cac027ba60951b15b8fa0c757.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "scandinavian-defense",
+      "frontText": "",
+      "backText": "Scandinavian Defense",
+      "frontImage": "media/69cb278097dc31a30743cd6cba429712fa7e90d9d821a525101a01721977ecde.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "alekhine-s-defense",
+      "frontText": "",
+      "backText": "Alekhine’s Defense",
+      "frontImage": "media/48870270b136319538334c3ccc03d3f9ff01967f9b9800f00cc451f6efa254c7.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "pirc-defense",
+      "frontText": "",
+      "backText": "Pirc Defense",
+      "frontImage": "media/ee7e34ffa427cb0fa6f3d746852261aeccc00d6b925575572d899115ce3cf878.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "modern-defense",
+      "frontText": "",
+      "backText": "Modern Defense",
+      "frontImage": "media/a24f39d75c62024955d6c0cb0168ff2d718994225495f7e7ea14d7a011116645.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "queen-s-gambit",
+      "frontText": "",
+      "backText": "Queen’s Gambit",
+      "frontImage": "media/d7a64bb545273a446be5a54b0df01382047edc01dac38852ede3d7fda8307acf.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "queen-s-gambit-accepted",
+      "frontText": "",
+      "backText": "Queen’s Gambit Accepted",
+      "frontImage": "media/1bebc510624551a2b1af2d88bcd5374c250ca69244dbcdb92b3cc692145391c0.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "queen-s-gambit-declined",
+      "frontText": "",
+      "backText": "Queen’s Gambit Declined",
+      "frontImage": "media/79fb3bb5c7a764e8c2b6f03f9ed61555d63d7740eee818e83e23eaf97d6cc082.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "slav-defense",
+      "frontText": "",
+      "backText": "Slav Defense",
+      "frontImage": "media/d8037f9dee775bfbfa4717db99d736e2e9b48b2a12c8f846dff1309926d20403.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "king-s-indian-defense",
+      "frontText": "",
+      "backText": "King’s Indian Defense",
+      "frontImage": "media/a8c3ba21d2fb052b970bbf500f473b30b7765cd902c14a7413a1ea91ce1ed839.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "grunfeld-defense",
+      "frontText": "",
+      "backText": "Grünfeld Defense",
+      "frontImage": "media/88d9dcdf0edfd1120527fb7300f1c9f5f45c574feddd0f0094bf044722d07740.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "nimzo-indian-defense",
+      "frontText": "",
+      "backText": "Nimzo-Indian Defense",
+      "frontImage": "media/abadfeb9ace0bdc7f0d435c6eac30ca1f3745ad94b6649c026968940c5fcc808.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "queen-s-indian-defense",
+      "frontText": "",
+      "backText": "Queen’s Indian Defense",
+      "frontImage": "media/65ae90d93e81d8ab272bd07cfb246d1ce23e002697ef451989bb3bdccffad30b.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "benoni-defense",
+      "frontText": "",
+      "backText": "Benoni Defense",
+      "frontImage": "media/81978cbdceab840f2434b640f82ff630f0a234f4ad7b518e7bc403904c2da7aa.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "catalan-opening",
+      "frontText": "",
+      "backText": "Catalan Opening",
+      "frontImage": "media/6570224531085a92e785299014bd17c40cbd2a4a9c90d58d8a9b0dfdccbcd488.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "dutch-defense",
+      "frontText": "",
+      "backText": "Dutch Defense",
+      "frontImage": "media/b1ab7dd4beb3e9fd90b26b57492c549dd4bf97f8c3312c7c14f894e0563d2f06.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "london-system",
+      "frontText": "",
+      "backText": "London System",
+      "frontImage": "media/b63dc0de1149dfb6433bb7c49c90eec29addc370e07ab76239db6cf55b71514b.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "english-opening",
+      "frontText": "",
+      "backText": "English Opening",
+      "frontImage": "media/ef77edd61efb4a3578ca0a83eb5e91850a1dcd449b48e13f4d2e6374ae87b84a.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "reti-opening",
+      "frontText": "",
+      "backText": "Réti Opening",
+      "frontImage": "media/b8bc27aef8eb23aa0b518c88b0c5cc2e4b4dd1de2e56016c9e3a8c9f51913b8c.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    },
+    {
+      "id": "bird-s-opening",
+      "frontText": "",
+      "backText": "Bird’s Opening",
+      "frontImage": "media/c1b069aebd07080199678270507ba06da8d51fc1bd314ab0fc4edf7fbcc8f156.jpg",
+      "frontImageAlt": "Chessboard after the first moves, with the last move highlighted"
+    }
+  ]
+}

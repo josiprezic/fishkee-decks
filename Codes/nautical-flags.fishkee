@@ -1,0 +1,193 @@
+{
+  "formatVersion": 2,
+  "id": "nautical-flags",
+  "version": 1,
+  "name": "Nautical Signal Flags",
+  "description": "Name the letter each ship signal flag stands for",
+  "presentationEmoji": "⚓️",
+  "presentationColorHex": "#1B4DA8",
+  "cards": [
+    {
+      "id": "a",
+      "frontText": "",
+      "backText": "A (Alfa)",
+      "frontImage": "media/8819ab2b34bc8d700073c67f5c9ce3f0c19fde2f972c93fa413e3068fc10a40d.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "b",
+      "frontText": "",
+      "backText": "B (Bravo)",
+      "frontImage": "media/057957839bf2884eb7c438a02e59263b5af5b76875697325ce1347d5e777bf22.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "c",
+      "frontText": "",
+      "backText": "C (Charlie)",
+      "frontImage": "media/b44d4eabfc1ec1c07078ec37c67f98aa2ccc797e569bfda99e9093ea9ae3f4ea.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "d",
+      "frontText": "",
+      "backText": "D (Delta)",
+      "frontImage": "media/3b4f3980ec257ae671b46dfc9980ec179d39f97f253c739cdd0d215528815d84.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "e",
+      "frontText": "",
+      "backText": "E (Echo)",
+      "frontImage": "media/d7808fee87c5d50e15b5d870cbd810694a8b40baf596417423f9a95b88f968e4.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "f",
+      "frontText": "",
+      "backText": "F (Foxtrot)",
+      "frontImage": "media/47ede142071b9201ac9f6f55a522235ef7a99ceb5ededf6ad01f326fe60afb34.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "g",
+      "frontText": "",
+      "backText": "G (Golf)",
+      "frontImage": "media/250d3d75750293bbc90737f8f6fc04c8e542505795f8257744d287f417ce4aa5.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "h",
+      "frontText": "",
+      "backText": "H (Hotel)",
+      "frontImage": "media/d23c46794afa71755f3cc185a11b7f00eebc31df3b31c7fc287abdd1ccb7bc41.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "i",
+      "frontText": "",
+      "backText": "I (India)",
+      "frontImage": "media/efadd0dae204cbad04335020b59a88e385914ccf5c1ed1081a2ac88426588464.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "j",
+      "frontText": "",
+      "backText": "J (Juliett)",
+      "frontImage": "media/5c209648200cf7181c8e5f9ab4158844ac958d523ec94f733ad7f3f6c00935bd.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "k",
+      "frontText": "",
+      "backText": "K (Kilo)",
+      "frontImage": "media/23422346eb81f2eb0395b0cc70b6d42e59d291bf2f5554f9b6d51d644e948950.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "l",
+      "frontText": "",
+      "backText": "L (Lima)",
+      "frontImage": "media/49a6f81dadd6a0f75aa99396cf1e24548b75294337a9be0b1fe7e8e7e7a3199e.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "m",
+      "frontText": "",
+      "backText": "M (Mike)",
+      "frontImage": "media/41c32ca70af50298163193cdfee7e8bc8c73858d02e44020217e75793cd22467.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "n",
+      "frontText": "",
+      "backText": "N (November)",
+      "frontImage": "media/5574b8b183a49b321ad7da1153cbb5ad5b2f14724bdff0b7837a99281c07da6a.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "o",
+      "frontText": "",
+      "backText": "O (Oscar)",
+      "frontImage": "media/309fbcdc1b4f15fef37ceb44a16e365a544b447755323567891e14f47f719dd9.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "p",
+      "frontText": "",
+      "backText": "P (Papa)",
+      "frontImage": "media/5d185777c35d065eaf21c505ecf2fc704d453236e5c6eb30c3c2c1c513ace400.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "q",
+      "frontText": "",
+      "backText": "Q (Quebec)",
+      "frontImage": "media/3339b911e17ae23f657c7520ec491e518b174e782f5609780c469b6b057a607e.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "r",
+      "frontText": "",
+      "backText": "R (Romeo)",
+      "frontImage": "media/c7ae36717160edd6debd26c0507973ec48eddfddc08354628b1cd3880de47695.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "s",
+      "frontText": "",
+      "backText": "S (Sierra)",
+      "frontImage": "media/32cf2670e0dc6975f81b0227c229873e132e654931c8b2552dc6bd2351c93d3a.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "t",
+      "frontText": "",
+      "backText": "T (Tango)",
+      "frontImage": "media/0ceff80cf77cb0c0cb44fc532ae747fe8845ad89c6cd8d4619b82ece2e6b3a5b.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "u",
+      "frontText": "",
+      "backText": "U (Uniform)",
+      "frontImage": "media/7b1a238f3ef993c38bacfca9a9447c87b8029487a6cf6c1d29963e2d70ccc7a2.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "v",
+      "frontText": "",
+      "backText": "V (Victor)",
+      "frontImage": "media/649badce24ef88565ccb6459e4f0f8607fa35200d2c695b42ad57e397a8ec15d.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "w",
+      "frontText": "",
+      "backText": "W (Whiskey)",
+      "frontImage": "media/d7cdadc3ce36dfff6c4552b9c9fd48a40ff3cbdedd0efcf4233fb0f224415117.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "x",
+      "frontText": "",
+      "backText": "X (X-ray)",
+      "frontImage": "media/94c813a31dc2815e64fd0519f30645f75a8be3ce870cc5afeea330172d464a83.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "y",
+      "frontText": "",
+      "backText": "Y (Yankee)",
+      "frontImage": "media/111e7d1ad8644c67bc96ac9094e33dd9bf13777190e580a3bfd92e8bbedf7954.jpg",
+      "frontImageAlt": "A ship signal flag"
+    },
+    {
+      "id": "z",
+      "frontText": "",
+      "backText": "Z (Zulu)",
+      "frontImage": "media/0bea8140efae53501fde39e4dbe55a3f60ff2b1b21239a624036345a3c2fd751.jpg",
+      "frontImageAlt": "A ship signal flag"
+    }
+  ]
+}

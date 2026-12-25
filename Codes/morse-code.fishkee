@@ -1,0 +1,263 @@
+{
+  "formatVersion": 2,
+  "id": "morse-code",
+  "version": 1,
+  "name": "Morse Code",
+  "description": "Read the dots and dashes: letters and numbers",
+  "presentationEmoji": "📟",
+  "presentationColorHex": "#3A506B",
+  "cards": [
+    {
+      "id": "a",
+      "frontText": "",
+      "backText": "A",
+      "frontImage": "media/aea1d33fa5d29eaf6138b25985b70c8824e0cbc8a5e564bdff1b9e71fd01dac2.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "b",
+      "frontText": "",
+      "backText": "B",
+      "frontImage": "media/24f3d8854c9326cee1871242539066f9e91ef62cfd27b06baacc81b757714689.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "c",
+      "frontText": "",
+      "backText": "C",
+      "frontImage": "media/e1d586ef07d640e260d5c511ac76407e5dba7964382ebc7caca267eaf9ee1130.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "d",
+      "frontText": "",
+      "backText": "D",
+      "frontImage": "media/ded7de8d22629f86e0acf3d06cb05ba7516ee13aef2dfe4d1180eb8fced7ef98.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "e",
+      "frontText": "",
+      "backText": "E",
+      "frontImage": "media/3f9105c3cd086114ea60ca7710fef00b37c1b73dda215f9c85b3f4bd1e4ef913.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "f",
+      "frontText": "",
+      "backText": "F",
+      "frontImage": "media/22fb7257281e1ffe3e2e20347e31176e4e925c136938fb65a2270fd8a592218a.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "g",
+      "frontText": "",
+      "backText": "G",
+      "frontImage": "media/e4961afe6677b62da5585460332c3cc539d11aedebd458a64b5d6f6f23ecfa9c.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "h",
+      "frontText": "",
+      "backText": "H",
+      "frontImage": "media/1496f2007018ffbf45f83f5e29612fae4839cb072dec88271777eccc6f63c557.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "i",
+      "frontText": "",
+      "backText": "I",
+      "frontImage": "media/36c6122458bca0db1ac296a42456fa9dc62f5111745de9a20b9c98c1d941a00c.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "j",
+      "frontText": "",
+      "backText": "J",
+      "frontImage": "media/156560a173a6bb7d272a660e68b8da1996ce6a2eb6c2841403538c9629d3ec6b.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "k",
+      "frontText": "",
+      "backText": "K",
+      "frontImage": "media/f0d77959fe02f74008e98b5599bad2039ede370f5474eed194f6206698db179c.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "l",
+      "frontText": "",
+      "backText": "L",
+      "frontImage": "media/b122cd985c101a3edc8c38f79518d6bd996d32812230a579557622bb74d27496.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "m",
+      "frontText": "",
+      "backText": "M",
+      "frontImage": "media/6b7f9699ed482638f35256b9f033ec99bc1c551999dc4fbdf1e6f261725610f4.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "n",
+      "frontText": "",
+      "backText": "N",
+      "frontImage": "media/5e2ad6ece0c7e0256d8b4a1db4b8c269a60be42dafe8fb5f0f96303cf7c574b3.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "o",
+      "frontText": "",
+      "backText": "O",
+      "frontImage": "media/ae92b29e5106c4028708f1bafcc801da4558dab53cd0f73ee228f86724076eae.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "p",
+      "frontText": "",
+      "backText": "P",
+      "frontImage": "media/cb781b116e1cf57a2684d7a4ca0dd7dae284ea7586b9932fd0c732899a4d34c0.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "q",
+      "frontText": "",
+      "backText": "Q",
+      "frontImage": "media/dcce9faf9621270ae74da6a50c02776bb64683437708eb0034536234fd149e25.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "r",
+      "frontText": "",
+      "backText": "R",
+      "frontImage": "media/6fd98fba9870325b75be02128e9696264c7f4791038933d251beae6eefe2098c.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "s",
+      "frontText": "",
+      "backText": "S",
+      "frontImage": "media/94004ac3abed1a3218caea0a6d68fb6498b1ea3388927a747e9ef9a05a9492fa.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "t",
+      "frontText": "",
+      "backText": "T",
+      "frontImage": "media/23ceae2e264ff65dc597e163b0a94af0f206cdf3f2a067fed7fa25055cbb0e15.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "u",
+      "frontText": "",
+      "backText": "U",
+      "frontImage": "media/cc3f8f92216bb5a5ccff045533222e52e1a57f8b652a5439e66159a3e624ae8e.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "v",
+      "frontText": "",
+      "backText": "V",
+      "frontImage": "media/2c02be880b9e215e5459fbdc889dba582ecc2b1edf12cf7e803a171fbb394a8a.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "w",
+      "frontText": "",
+      "backText": "W",
+      "frontImage": "media/a3baba00f3770641d02ad95d1d6041cc83c1dc6bdeca83efb022315d8bdb3ba0.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "x",
+      "frontText": "",
+      "backText": "X",
+      "frontImage": "media/d235ff1bcd9195101877bfa1dcbf37080f744299a8a70f94f2100accd37d9e57.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "y",
+      "frontText": "",
+      "backText": "Y",
+      "frontImage": "media/6afda294400a59692c965a81d6722c61d8c7928f62d2a9d9b9a9883098a520ca.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "z",
+      "frontText": "",
+      "backText": "Z",
+      "frontImage": "media/bf957bc393de38ad021799aa6b75b6051bfc1425afc62493992869fe012edb7f.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "0",
+      "frontText": "",
+      "backText": "0",
+      "frontImage": "media/c9ab616fef132edf5690687137149018a0b5e5122b96c77b97851b610b122f4e.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "1",
+      "frontText": "",
+      "backText": "1",
+      "frontImage": "media/ee16ebefd3183150f25c0fa55d19dd4de0f0557d221d5a5e9eed5bca8f087581.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "2",
+      "frontText": "",
+      "backText": "2",
+      "frontImage": "media/b4e24c5655d7b487a457e0c05076f0edcf6791b075a880eda8f26222bfa47983.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "3",
+      "frontText": "",
+      "backText": "3",
+      "frontImage": "media/4151723f2fe8748432a4cbe4262806b83364dfac7e7c26316316f552eb653eda.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "4",
+      "frontText": "",
+      "backText": "4",
+      "frontImage": "media/826a77b99e7888b1d0e08c19389a1f7b99e09206c34fcfd097434914e07cb70a.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "5",
+      "frontText": "",
+      "backText": "5",
+      "frontImage": "media/6fb49bb40d956e7ed716596fa354ce2a5cbab9242e2167cb18dc119e10f234c5.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "6",
+      "frontText": "",
+      "backText": "6",
+      "frontImage": "media/78dea60abef45ac6b4f0cdd6c8a63c19c998d3efefce025d5a31b18dc44e3194.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "7",
+      "frontText": "",
+      "backText": "7",
+      "frontImage": "media/9dda908648b27f26d9474c78b9099515cfb2ea1ac83e16381bc59760467b9702.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "8",
+      "frontText": "",
+      "backText": "8",
+      "frontImage": "media/793e6e527de089703aee91818714a0a9a71c2eda2019225255f6efc09bd377f7.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    },
+    {
+      "id": "9",
+      "frontText": "",
+      "backText": "9",
+      "frontImage": "media/dfda25ced9e72a999ae1448c2ead84409eeaf04929307368ae89c975d35b4b13.jpg",
+      "frontImageAlt": "A Morse code signal of dots and dashes"
+    }
+  ]
+}
